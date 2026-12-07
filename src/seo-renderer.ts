@@ -2445,8 +2445,8 @@ Object.entries(BLOG_ARTICLES_DATA).forEach(([key, art]) => {
     title = `${title} | Rainbow Aquafresh Blog`;
   }
   ROUTE_SEO_CONFIG[routePath] = {
-    title,
-    description: `${art.excerpt.slice(0, 90)}... Read expert guide at Rainbow Aquafresh Systems Hyderabad.`,
+    title: art.seoTitle || title,
+    description: art.seoDescription || `${art.excerpt.slice(0, 90)}... Read expert guide at Rainbow Aquafresh Systems Hyderabad.`,
     keywords: `${art.title}, Water Purifier Blog, RO Advice Hyderabad, Water Science`,
     canonical: `https://www.rainbowafs.com/blog/${art.slug}`,
     h1: art.title,
@@ -2476,7 +2476,7 @@ Object.entries(BLOG_ARTICLES_DATA).forEach(([key, art]) => {
             </ul>
           </section>
 
-          <section style="margin-bottom: 40px;">
+          ${art.serviceLinks ? `<section style="margin-bottom: 40px;"><h2>Related services</h2><ul>${art.serviceLinks.map(link => `<li><a href="${link.href}">${link.label}</a></li>`).join("")}</ul></section>` : `<section style="margin-bottom: 40px;">
             <h2 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 14px;">Expert Water Care Advice for Hyderabad Residents</h2>
             <p style="color: #334155; margin-bottom: 12px;">
               Because water quality across Hyderabad varies drastically depending on whether your home is connected to HMWSSB river supplies or deep underground borewells, regular 6-month filter inspections and periodic digital TDS testing are essential.
@@ -2484,7 +2484,7 @@ Object.entries(BLOG_ARTICLES_DATA).forEach(([key, art]) => {
             <p style="color: #334155; margin: 0;">
               Rainbow Aquafresh Systems provides doorstep water quality audits, genuine replacement spares, and emergency breakdown repair across all Hyderabad localities within 90 minutes. Call our technical helpline at <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a> for expert assistance.
             </p>
-          </section>
+          </section>`}
 
           ${art.faqs && art.faqs.length > 0 ? `
             <section style="margin-bottom: 40px;">
