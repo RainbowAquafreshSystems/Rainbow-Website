@@ -113,6 +113,8 @@ export const BlogArticlePage: React.FC<BlogArticlePageProps> = ({ articleKey }) 
             ))}
           </div>
 
+          {article.serviceLinks && <section className="mt-8 space-y-3"><h2 className="text-xl font-bold">Related services</h2><ul className="space-y-2">{article.serviceLinks.map(link => <li key={link.href}><a className="text-blue-700 underline" href={link.href}>{link.label}</a></li>)}</ul></section>}
+
           {/* FAQs if present */}
           {article.faqs && article.faqs.length > 0 && (
             <div className="mt-12 pt-8 border-t border-slate-100">
