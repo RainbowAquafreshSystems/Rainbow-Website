@@ -140,7 +140,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner.jpg",
     "@id": "https://www.rainbowafs.com/#organization",
     "url": "https://www.rainbowafs.com/ro-filter-replacement-hyderabad",
-    "telephone": "+918341256965",
+    "telephone": "+918885556965",
     "priceRange": "₹350 - ₹2500",
     "address": {
       "@type": "PostalAddress",

@@ -41,8 +41,8 @@ const COMMON_FOOTER = `
   <h2 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Rainbow Aquafresh Systems — Hyderabad Customer Support</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; font-size: 14px; color: #475569; line-height: 1.6;">
     <div>
-      <p style="margin-bottom: 8px;"><strong>Primary Phone:</strong> <a href="tel:+918341256965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8341256965</a></p>
-      <p style="margin-bottom: 8px;"><strong>Alternate Support:</strong> <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a></p>
+      <p style="margin-bottom: 8px;"><strong>Primary Phone:</strong> <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a></p>
+      <p style="margin-bottom: 8px;"><strong>Alternate Support:</strong> <a href="tel:+918341256965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8341256965</a></p>
       <p style="margin-bottom: 8px;"><strong>WhatsApp Support:</strong> <a href="https://wa.me/918885556965" style="color: #16a34a; font-weight: bold; text-decoration: none;">Chat with RO Expert</a></p>
       <p style="margin-bottom: 0;"><strong>Customer Support Email:</strong> support@rainbowafs.com</p>
     </div>
@@ -376,7 +376,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918341256965",
+          "telephone": "+918885556965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -884,7 +884,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
           "foundingDate": "2004",
-          "telephone": "+918341256965",
+          "telephone": "+918885556965",
           "email": "rainbow.afs@gmail.com",
           "url": "https://www.rainbowafs.com/",
           "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner_1782197155821.jpg",
@@ -1134,12 +1134,12 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px;">
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Primary Service Helpline</h3>
-              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918341256965" style="color: #2563eb; text-decoration: none;">+91 8341256965</a></p>
+              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918885556965" style="color: #2563eb; text-decoration: none;">+91 8885556965</a></p>
               <p style="font-size: 13px; color: #64748b; margin: 0;">Instant technician dispatch & booking</p>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Alternate Helpline</h3>
-              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918885556965" style="color: #2563eb; text-decoration: none;">+91 8885556965</a></p>
+              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918341256965" style="color: #2563eb; text-decoration: none;">+91 8341256965</a></p>
               <p style="font-size: 13px; color: #64748b; margin: 0;">Commercial plant sales & AMC renewal</p>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
@@ -1344,7 +1344,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918341256965",
+          "telephone": "+918885556965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -1713,7 +1713,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918341256965",
+          "telephone": "+918885556965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -2033,7 +2033,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": `Rainbow Aquafresh Systems - ${loc.name}`,
-        "telephone": "+918341256965",
+        "telephone": "+918885556965",
         "url": `https://www.rainbowafs.com/${loc.slug}`,
         "address": {
           "@type": "PostalAddress",
@@ -2178,7 +2178,7 @@ Object.entries(SPECIALIZED_SERVICES_DATA).forEach(([key, srv]) => {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918341256965",
+          "telephone": "+918885556965",
           "url": "https://www.rainbowafs.com/"
         },
         "areaServed": [
