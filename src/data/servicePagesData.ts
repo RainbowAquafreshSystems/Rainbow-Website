@@ -45,7 +45,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Post-carbon, mineral cartridge balance and taste verification"
     ],
     pricingRange: "₹1,400 - ₹2,400 (Includes Membrane + Fitting)",
-    warranty: "6 to 12 Months Replacement Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     overviewParagraphs: [
       "The Reverse Osmosis (RO) membrane is the biological and chemical purification heart of your water purifier. Operating at a microscopic porosity of 0.0001 microns (0.1 nanometers), the thin-film composite (TFC) polyamide sheet eliminates up to 99% of dissolved salts, toxic heavy metals (lead, arsenic, mercury, fluoride), industrial chemicals, micro-plastics, and pathogenic microorganisms.",
       "In Greater Hyderabad, deep borewell groundwater in neighborhoods like Kukatpally, Gachibowli, Miyapur, LB Nagar, Dilsukhnagar, and Manikonda frequently exceeds 1,200 to 2,500 PPM TDS with severe calcium and magnesium hardness. Over 18 to 36 months of continuous operation, hard mineral scale, silica, and bio-foulants crystallize inside the tightly wound membrane spirals. This causes purified water output to reduce to an agonizing drip while wastewater drains non-stop into the sink.",
@@ -113,7 +113,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Vibration dampening rubber pad fitting"
     ],
     pricingRange: "₹1,200 - ₹2,200",
-    warranty: "1 Year Comprehensive Motor Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why is my RO pump making loud noise?", answer: "Loud noise is caused by worn bearings, scale buildup in the pump head, or trapped airlock bubbles. We repair or replace the diaphragm head on-site." }
     ],
@@ -143,7 +143,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Overload and short-circuit safety testing"
     ],
     pricingRange: "₹450 - ₹950",
-    warranty: "6 Months Replacement Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why did my RO power supply stop working?", answer: "Voltage spikes, loose wall sockets, or pump overload can blow the internal SMPS fuse and rectifier. We replace it with a surge-resistant industrial adapter." }
     ],
@@ -172,7 +172,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Display touch panel responsiveness check"
     ],
     pricingRange: "₹650 - ₹1,800",
-    warranty: "6 Months Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Can smart digital RO boards be repaired instead of replaced?", answer: "Yes, minor sensor faults and relay issues can be repaired on-site; damaged main microcontrollers are replaced with original brand boards." }
     ],
@@ -201,7 +201,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Leak-tight silicone O-ring sealing on UV barrel"
     ],
     pricingRange: "₹450 - ₹950",
-    warranty: "6 Months Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "How often should UV lamp be changed?", answer: "Even if the lamp still emits blue light, germicidal UV-C intensity degrades after 12 months (approx 8,000 hours). Annual replacement is recommended." }
     ],
@@ -230,7 +230,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Taste verification and pH strip test (optimal 7.2–8.0 pH)"
     ],
     pricingRange: "₹300 - ₹650",
-    warranty: "30 Days Taste & TDS Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "What is the healthiest TDS level for drinking water?", answer: "WHO and BIS standards recommend a TDS between 80 mg/L and 150 mg/L for optimal taste, hydration, and mineral absorption." }
     ],
@@ -244,7 +244,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
     title: "RO Water Leakage Repair Service Hyderabad",
     shortTitle: "Water Leakage Repair",
     category: "component-repair",
-    badge: "Same-Day Emergency Response",
+    badge: "Service subject to availability",
     description: "Internal and external water leaks can damage kitchen cabinets, short-circuit electronic adapters, and waste hundreds of liters of water. We carry heavy-duty food-grade push-fit connectors, pressure regulators, and replacement bowls to stop leaks permanently.",
     symptoms: [
       "Water pooling on kitchen counter or under-sink cabinet",
@@ -259,7 +259,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Solenoid valve auto shut-off verification"
     ],
     pricingRange: "₹250 - ₹650",
-    warranty: "90 Days Leak-Free Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why is reject water flowing even when the purifier is switched off?", answer: "This happens when the Solenoid Valve (SV) gets stuck in the open position. Replacing the 24V SV stops the continuous drain flow." }
     ],
@@ -290,7 +290,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Storage tank sanitization & float valve check"
     ],
     pricingRange: "₹300 (Complete Checkup)",
-    warranty: "30 Days Service Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "How long does a complete RO maintenance visit take?", answer: "Our experienced technician completes the full 12-point inspection, sanitization, and calibration in approximately 30 to 45 minutes." }
     ],
@@ -320,7 +320,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Fresh mineral balance and microbial test"
     ],
     pricingRange: "₹350 - ₹550",
-    warranty: "100% Odor-Free Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Is chemical used in tank cleaning safe for children?", answer: "Yes, we strictly use 100% certified food-grade, non-toxic sanitizing agents that leave zero residual chemicals or odor." }
     ],
@@ -350,7 +350,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Full startup pressure and leak testing"
     ],
     pricingRange: "₹450 - ₹850 (Uninstallation + Reinstallation)",
-    warranty: "Installation Guarantee Included",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Do you provide extra piping and plumbing fittings during shifting?", answer: "Yes, our technicians carry extra 1/4-inch and 3/8-inch food-grade pipes, diverter valves, Teflon tape, and heavy-duty wall anchors." }
     ],
@@ -490,7 +490,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Complete electrical and leak check"
     ],
     pricingRange: "₹300 Service Fee",
-    warranty: "6 Months Warranty on Replaced Spares",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "How soon can you service my Livpure purifier?", answer: "Our mobile teams in Hyderabad reach your doorstep subject to technician availability." }
     ],
@@ -519,7 +519,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Tank sanitization and leak inspection"
     ],
     pricingRange: "₹300 Service Fee",
-    warranty: "Original Manufacturer Specs Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why did my Pureit purifier stop dispensing water?", answer: "Pureit purifiers feature an automatic shut-off mechanism when the Germkill Kit expires. Replacing the GKK kit restores water flow immediately." }
     ],

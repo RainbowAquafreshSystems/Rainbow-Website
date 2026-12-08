@@ -241,7 +241,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
             <span className="text-blue-600 font-bold text-xs uppercase tracking-wider font-mono">Certified Consumables</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">3. Genuine RO Membranes, Booster Pumps & Spare Parts</h2>
             <p className="text-slate-600 text-sm mt-2 max-w-3xl">
-              We supply and install only 100% genuine, factory-certified consumables to guarantee optimal water rejection, taste, and electrical safety.
+              We supply and install only 100% genuine,  consumables to guarantee optimal water rejection, taste, and electrical safety.
             </p>
           </div>
 
@@ -280,14 +280,14 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
           </div>
         </section>
 
-        {/* Section 4: Certified RO Technicians & Support */}
+        {/* Section 4: RO Technicians & Support */}
         <section className="bg-gradient-to-br from-slate-900 to-blue-950 text-white p-8 sm:p-12 rounded-3xl shadow-xl relative overflow-hidden">
           <div className="max-w-3xl space-y-6 relative z-10">
             <span className="bg-blue-500/20 text-blue-300 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider font-mono">
               Hyderabad Field Team
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold leading-tight">
-              4. Our Certified RO Technicians & Technical Support
+              4. Our RO Technicians & Technical Support
             </h2>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               When you book a service or order a spare part from Rainbow Aquafresh Systems, you receive support from background-verified, uniformed water purification engineers with over 10+ years of technical experience across Hyderabad and Secunderabad.
@@ -297,7 +297,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
                 <div className="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center shrink-0">
                   <Award className="w-4 h-4 text-blue-400" />
                 </div>
-                <span className="text-sm font-medium">4-Hour SLA Emergency Response</span>
+                <span className="text-sm font-medium">Service by appointment</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center shrink-0">

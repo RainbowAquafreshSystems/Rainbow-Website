@@ -63,7 +63,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
       { label: "Service Frequency", value: "Monthly Scheduled Visits + Emergency Call-Outs" },
       { label: "Chemical Descaling", value: "Periodic CIP (Clean-In-Place) Acid & Alkaline Flushing" },
       { label: "Media Renewal", value: "Annual Silica Sand & Activated Carbon Media Replacements" },
-      { label: "SLA Response", value: "Guaranteed 4 to 6 Hour On-Site Emergency Attendance" }
+      { label: "SLA Response", value: "Attendance subject to technician availability" }
     ],
     engineeringHighlights: [
       "Quarterly water laboratory testing reports for regulatory compliance",

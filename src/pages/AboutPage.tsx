@@ -322,7 +322,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="text-xl font-bold text-slate-900">Factory-Sealed Spares & Warranty</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  We procure original components directly from certified manufacturers. Every replacement—from booster pumps to TFC membranes—comes with a clear applicable product-specific warranty terms for your peace of mind.
+                  We procure original components directly from suppliers. Every replacement—from booster pumps to TFC membranes—comes with a clear applicable product-specific warranty terms for your peace of mind.
                 </p>
               </div>
             </div>

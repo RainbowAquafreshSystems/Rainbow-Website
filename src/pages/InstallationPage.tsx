@@ -118,11 +118,11 @@ export const InstallationPage: React.FC<InstallationPageProps> = ({ onOpenBookin
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-green-400 shrink-0 mt-0.5" />
-                <span><strong>Zero Water Leakage Guarantee:</strong> High-pressure threaded joints sealed with food-grade Teflon tape.</span>
+                <span><strong>Leak inspection:</strong> High-pressure threaded joints sealed with food-grade Teflon tape.</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-green-400 shrink-0 mt-0.5" />
-                <span><strong>4-Hour On-Site SLA:</strong> Technicians available across Malakpet, Dilsukhnagar, Banjara Hills, Gachibowli, Kukatpally, and all Hyderabad areas.</span>
+                <span><strong>On-site service booking:</strong> Technicians available across Malakpet, Dilsukhnagar, Banjara Hills, Gachibowli, Kukatpally, and all Hyderabad areas.</span>
               </li>
             </ul>
           </div>

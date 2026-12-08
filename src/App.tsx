@@ -917,7 +917,7 @@ export default function App() {
                 </div>
 
                 <div className="bg-blue-50/50 p-6 rounded-2xl border border-blue-100 space-y-2">
-                  <h4 className="font-extrabold text-blue-900 text-base">Same-Day Doorstep Service & Diagnostic Repairs</h4>
+                  <h4 className="font-extrabold text-blue-900 text-base">Doorstep service by appointment & Diagnostic Repairs</h4>
                   <p className="text-xs text-slate-600 leading-relaxed font-normal">
                     If your water purifier suffers from reduced water flow, continuous wastewater discharge, abnormal booster pump noise, power supply adapter trip, or taste variations, our experienced technicians arrive subject to technician availability across Malakpet, Dilsukhnagar, LB Nagar, Jubilee Hills, Secunderabad, and surrounding areas. We stock 100% genuine spares including 100GPD copper booster pumps, Food-Grade ABS filter housings, and USA Filmtec membranes.
                   </p>

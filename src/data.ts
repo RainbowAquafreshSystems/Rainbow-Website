@@ -467,7 +467,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'commercial-amc',
     title: 'Commercial RO Maintenance',
-    description: 'Dedicated business service for 25 LPH up to 10k LPH heavy skids. Involves antiscalant dosing, membrane backwashing, SS pump servicing, and prompt 4-hour SLA reaction times in Hyderabad.',
+    description: 'Dedicated business service for 100–10,000 LPH heavy skids. Involves antiscalant dosing, membrane backwashing, SS pump servicing, and scheduled service support in Hyderabad.',
     iconName: 'Settings',
     priceRange: 'Custom quotation on-site',
     commonSigns: ['Office RO system failure', 'Flow rate drops in commercial line', 'Weekly compliance safety testing']

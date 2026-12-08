@@ -129,7 +129,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
                   </div>
                   <div>
                     <h2 className="text-lg font-bold text-slate-900">Book {loc.name} Service</h2>
-                    <p className="text-xs text-slate-500">Same-Day Doorstep Service</p>
+                    <p className="text-xs text-slate-500">Doorstep service by appointment</p>
                   </div>
                 </div>
 
@@ -215,7 +215,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
               <h3 className="text-base font-bold text-slate-900 mb-1">Recommended Tech</h3>
               <p className="text-sm font-bold text-slate-800 mb-2">RO + UV + UF + Alkaline + Copper</p>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Multi-stage purification guarantees 100% microbial safety and restores natural sweetness with essential minerals.
+                Purifier suitability depends on source water, system configuration and maintenance.
               </p>
             </div>
           </div>

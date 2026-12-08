@@ -318,7 +318,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="lg:col-span-4">
               <div className="bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl border border-slate-100 relative">
                 <div className="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl rounded-tr-3xl uppercase tracking-wider">
-                  Same Day Booking
+                  Request booking
                 </div>
                 
                 <div className="flex items-center gap-2 mb-2">
@@ -339,7 +339,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                   </div>
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Guaranteed Support:</span>
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Service support:</span>
                     <p className="font-bold text-slate-800">Free Digital TDS Check + 1-Yr Spare Warranty</p>
                   </div>
 
@@ -443,7 +443,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">100% Genuine Spare Guarantee</h3>
+              <h3 className="text-base font-bold text-slate-900">Spare part compatibility</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 We strictly install food-grade ABS filter housings, high-rejection USA Filmtec RO membranes, 100 GPD copper booster pumps, and original SMPS power supplies with 1-year warranty cards.
               </p>
@@ -906,11 +906,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8 relative z-10">
           
           <span className="bg-blue-500/20 text-blue-300 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider inline-block border border-blue-400/30">
-            Pure Water Guarantee Across Kothapet
+            RO Service Across Kothapet
           </span>
 
           <h2 className="text-3xl sm:text-4xl font-black text-white tracking-tight leading-tight">
-            Schedule Same-Day RO Water Purifier Service in Kothapet Today!
+            Request RO Water Purifier Service in Kothapet Today!
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-normal">

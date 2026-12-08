@@ -221,7 +221,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
 
             <div className="flex items-center justify-between text-[11px] text-slate-500 pt-2 border-t border-slate-100">
               <span className="flex items-center gap-1">
-                <Clock className="w-3.5 h-3.5 text-blue-600" /> 2-Hour Doorstep Visit
+                <Clock className="w-3.5 h-3.5 text-blue-600" /> Doorstep visit by appointment
               </span>
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> 100% Genuine Spares

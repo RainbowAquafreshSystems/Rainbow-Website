@@ -100,7 +100,7 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
             <span className="text-blue-600 font-bold text-xs uppercase tracking-wider">Targeted Repair Solutions</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Specialized RO Component Repairs in Hyderabad</h2>
             <p className="text-slate-600 text-sm mt-2 max-w-3xl">
-              Need a specific spare replacement? We carry certified 100% original OEM parts with comprehensive warranty:
+              Need a specific spare replacement? Contact us for compatible parts and applicable warranty terms:
             </p>
           </div>
 
@@ -231,7 +231,7 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
               </li>
               <li className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">4</span>
-                <span><strong>Genuine Parts & Warranty:</strong> We install factory-sealed spare parts backed by our official replacement warranty.</span>
+                <span><strong>Genuine Parts & Warranty:</strong> Confirm the applicable replacement warranty before service.</span>
               </li>
             </ol>
           </div>

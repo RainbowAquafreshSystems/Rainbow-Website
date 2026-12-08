@@ -309,7 +309,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             <div className="lg:col-span-4">
               <div className="bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl border border-slate-100 relative">
                 <div className="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl rounded-tr-3xl uppercase tracking-wider">
-                  Same Day Booking
+                  Request booking
                 </div>
                 
                 <div className="flex items-center gap-2 mb-2">
@@ -437,7 +437,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">100% Genuine Spare Guarantee</h3>
+              <h3 className="text-base font-bold text-slate-900">Spare part compatibility</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 We strictly fit food-grade ABS housings, USA Filmtec RO membranes, 100 GPD 100% copper booster pumps, and original SMPS power supplies backed by written 1-year replacement warranties.
               </p>
@@ -800,7 +800,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               Areas We Serve Across Hyderabad & Secunderabad
             </h2>
             <p className="text-slate-600 text-sm">
-              Our mobile service units provide 30-to-90-minute doorstep RO assistance across all major Hyderabad zones:
+              Our mobile service units provide doorstep RO assistance subject to availability across all major Hyderabad zones:
             </p>
           </div>
 

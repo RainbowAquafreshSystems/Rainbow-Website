@@ -47,7 +47,7 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
       "Sanitization and final pressure calibration"
     ],
     pricingRange: "₹300 Inspection Fee | Transparent Spare Costs",
-    warranty: "6 to 12 Months Replacement Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "How soon can a technician attend to this service?", answer: "Our experienced technicians reach your doorstep subject to technician availability anywhere in Hyderabad." }
     ],
@@ -350,7 +350,7 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                 Doorstep Service Coverage in Hyderabad
               </h2>
-              <p className="text-xs text-slate-500 mt-1">60 to 90-minute mobile dispatch to your doorstep:</p>
+              <p className="text-xs text-slate-500 mt-1">Doorstep service subject to availability:</p>
             </div>
             <div className="flex flex-wrap justify-center gap-2">
               {srv.coverageAreas.map((area, idx) => (

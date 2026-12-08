@@ -103,7 +103,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <ul style="list-style-type: disc; padding-left: 24px; color: #334155; margin-bottom: 20px; line-height: 1.8;">
             <li><strong>Domestic RO Purifier Sales & Fitting:</strong> Modern multi-stage RO+UV+UF systems equipped with copper alkaline and mineral replenishment cartridges.</li>
             <li><strong>Doorstep Breakdown Repair & Troubleshooting:</strong> Resolving water leakages, low output flow, foul taste, vibrating booster pumps, and electrical power failures subject to technician availability.</li>
-            <li><strong>Authentic Filter & Membrane Replacement:</strong> Original USA Filmtec and NSF-certified 75/80/100 GPD high-rejection TFC membranes, spun sediment pre-filters, and activated carbon blocks.</li>
+            <li><strong>Authentic Filter & Membrane Replacement:</strong> Original USA Filmtec and  75/80/100 GPD high-rejection TFC membranes, spun sediment pre-filters, and activated carbon blocks.</li>
             <li><strong>Annual Maintenance Contracts (AMC):</strong> Comprehensive 365-day protection plans with coverage and pricing confirmed before enrollment.</li>
             <li><strong>Commercial & Industrial RO Plants:</strong> Custom-engineered stainless steel and FRP skids from 100–10,000 LPH for institutions, hostels, and gated communities.</li>
           </ul>
@@ -232,7 +232,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-service-hyderabad": {
     title: "RO Service Hyderabad | RO Purifier Repair & Maintenance",
-    description: "Top-rated RO water purifier service in Hyderabad. Doorstep technician in 90 mins. All brands Kent, Aquaguard, Pureit, Livpure. Call +91 8885556965.",
+    description: "Top-rated RO water purifier service in Hyderabad. Doorstep service subject to availability. All brands Kent, Aquaguard, Pureit, Livpure. Call +91 8885556965.",
     keywords: "RO Service Hyderabad, Water Purifier Repair Hyderabad, RO Maintenance Hyderabad, RO Technician Hyderabad, Kent Service Hyderabad, Aquaguard Service Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-service-hyderabad",
     h1: "RO Water Purifier Service & Repair in Hyderabad",
@@ -768,8 +768,8 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             <li><strong>Full-Time Certified In-House Technicians:</strong> We never outsource service requests to unvetted gig workers. Every technician is a permanent employee trained in electro-mechanical diagnostics and water chemistry.</li>
             <li><strong>Honest Digital Diagnostics:</strong> We measure TDS and system pressure before and after every repair in front of the customer, ensuring 100% transparency.</li>
             <li><strong>No Unnecessary Part Replacements:</strong> If a clogged valve or loose elbow is the root cause, we repair it rather than selling expensive unneeded components.</li>
-            <li><strong>Factory-Direct Spares & Written Warranty:</strong> We source original factory-sealed spares directly from certified manufacturers, backing all replacements with clear applicable product-specific warranty terms.</li>
-            <li><strong>60 to 90-Minute Emergency Dispatch:</strong> Mobile technician service hubs located strategically across Central, East, West, North, and South Hyderabad.</li>
+            <li><strong>Factory-Direct Spares & Written Warranty:</strong> We source original factory-sealed spares directly from suppliers, backing all replacements with clear applicable product-specific warranty terms.</li>
+            <li><strong>Doorstep Service Booking:</strong> Mobile technician service hubs located strategically across Central, East, West, North, and South Hyderabad.</li>
           </ul>
         </section>
 
@@ -1184,7 +1184,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <section style="margin-bottom: 40px;">
           <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">KENT RO Service & Repair in Hyderabad</h1>
           <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Get prompt, independent doorstep <strong>KENT RO service and repair across Greater Hyderabad</strong>. Our certified multi-brand technicians arrive at your home subject to technician availability with calibrated digital TDS meters, replacement filter kits, and genuine compatible spare parts for all Kent models.
+            Get prompt, independent doorstep <strong>KENT RO service and repair across Greater Hyderabad</strong>. Our multi-brand technicians arrive at your home subject to technician availability with calibrated digital TDS meters, replacement filter kits, and genuine compatible spare parts for all Kent models.
           </p>
           <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
             Whether your Kent purifier is beeping with a UV fail alarm or filter change alarm, experiencing slow water flow into the storage tank, suffering from internal push-fit leaks, or producing water with high TDS and bitter taste, our technicians troubleshoot the exact root cause and provide clear upfront quotes before starting any work.
@@ -1581,7 +1581,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
               <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">4. Genuine TFC Membrane Fitting</h3>
-              <p style="font-size: 14px; color: #475569; margin: 0;">We unseal a brand-new 75 GPD, 80 GPD, or 100 GPD factory-certified high-rejection polyamide membrane with verified security seals right in front of you.</p>
+              <p style="font-size: 14px; color: #475569; margin: 0;">We unseal a brand-new 75 GPD, 80 GPD, or 100 GPD  high-rejection polyamide membrane with verified security seals right in front of you.</p>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
               <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">5. Flow Restrictor (FR) Matching</h3>
@@ -1739,7 +1739,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
   const routePath = `/${loc.slug}`;
   ROUTE_SEO_CONFIG[routePath] = {
     title: `RO Service & Repair in ${loc.name}, Hyderabad | Rainbow`,
-    description: `Doorstep RO service & repair in ${loc.name}, Hyderabad. Fast 90-min technician arrival, genuine filter replacement & AMC. Call +91 8885556965.`,
+    description: `Doorstep RO service & repair in ${loc.name}, Hyderabad. Doorstep service subject to availability, genuine filter replacement & AMC. Call +91 8885556965.`,
     keywords: `RO Service ${loc.name}, Water Purifier Repair ${loc.name}, RO Filter Replacement ${loc.name}, Kent Service ${loc.name}, Aquaguard Service ${loc.name}, RO Repair Hyderabad`,
     canonical: `https://www.rainbowafs.com/${loc.slug}`,
     h1: `RO Water Purifier Service & Repair in ${loc.name}, Hyderabad`,
@@ -1960,7 +1960,7 @@ Object.entries(SPECIALIZED_SERVICES_DATA).forEach(([key, srv]) => {
         <section style="margin-bottom: 40px;">
           <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">What is Included in Our ${srv.shortTitle} Service</h2>
           <ul style="list-style-type: disc; padding-left: 24px; color: #334155; margin-bottom: 20px; line-height: 1.8;">
-            ${srv.serviceInclusions.map(inc => `<li><strong>${inc}</strong>: Performed by our certified field engineer using calibrated digital equipment.</li>`).join('')}
+            ${srv.serviceInclusions.map(inc => `<li><strong>${inc}</strong>: Performed by our service technician using calibrated digital equipment.</li>`).join('')}
           </ul>
         </section>
 
@@ -2108,7 +2108,7 @@ Object.entries(COMMERCIAL_PLANTS_DATA).forEach(([key, plant]) => {
         <section style="margin-bottom: 40px;">
           <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Turnkey Commissioning & AMC Maintenance</h2>
           <p style="color: #475569; margin-bottom: 16px;">
-            Every commercial plant includes 1 year of comprehensive warranty, routine chemical Cleaning-In-Place (CIP) descaling, media backwashing schedules, and 24-hour breakdown support across Greater Hyderabad.
+            Discuss plant-specific warranty terms, maintenance schedules and breakdown support before purchase.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;">
             <a href="/commercial-ro-plants" style="display: inline-block; padding: 6px 14px; background: #eff6ff; color: #2563eb; border-radius: 6px; font-size: 14px; text-decoration: none; font-weight: 600;">All Commercial RO Plants</a>
