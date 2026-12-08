@@ -372,7 +372,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "@type": "Service",
         "name": "RO AMC Service in Hyderabad",
         "serviceType": "Water Purifier Annual Maintenance Contract",
-        "description": "Comprehensive Annual Maintenance Contracts (AMC) for domestic RO purifiers and commercial RO plants across Hyderabad. Covers preventive maintenance checkups, free consumable filter replacements, genuine membrane protection, and unlimited zero-charge emergency repairs.",
+        "description": "Annual maintenance contracts for domestic and commercial RO systems in Hyderabad. Contact us for visit schedules, parts coverage and pricing.",
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
@@ -392,296 +392,20 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           { "@type": "City", "name": "Secunderabad" }
         ],
         "url": "https://www.rainbowafs.com/ro-amc-service"
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the difference between Comprehensive AMC and Basic AMC?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our Basic (Silver) AMC covers routine scheduled maintenance visits, free sediment/carbon filter replacements, and zero-charge breakdown calls. Our Comprehensive (Gold & Platinum) AMC additionally includes free replacement of the expensive Reverse Osmosis (RO) membrane and electrical components like the booster pump and 24V SMPS power adapter if they malfunction."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does your AMC cover non-Rainbow purifiers like Kent, Aquaguard, Pureit, and Livpure?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Rainbow Aquafresh Systems provides annual maintenance contracts for all major domestic water purifier brands in Hyderabad, including Kent, Eureka Forbes Aquaguard, Pureit, Livpure, AO Smith, Havells, Blue Star, and custom assembled RO systems."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How often will a technician visit for scheduled preventive maintenance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under our AMC contracts, our service team proactively schedules 3 to 4 periodic maintenance visits per year (every 90 to 120 days). During each visit, our technician inspects filters, measures input and output TDS, sanitizes the water storage tank, and tests operating pump pressure."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the RO membrane really replaced free under Gold and Platinum plans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If your water purifier's output TDS increases or the flow drops due to scaling during the contract period, we install a 100% brand-new, genuine high-rejection TFC membrane with zero charges for parts or labor."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if my water purifier breaks down between scheduled service visits?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "AMC members receive unlimited emergency breakdown visits. When you call or WhatsApp our helpline, an experienced technician is dispatched to your doorstep subject to technician availability anywhere in Greater Hyderabad with zero visiting or labor charges."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you provide Commercial RO Plant AMC in Hyderabad?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We offer customized commercial RO plant AMC contracts for residential gated communities, hospitals, schools, corporate offices, and restaurants with plant capacities from 100–10,000 LPH, covering high-pressure pumps, multi-port valves, media vessels, and industrial 4040/8040 membranes."
-            }
-          }
-        ]
       }
     ]),
     contentHtml: `
       ${COMMON_HEADER}
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: sans-serif; line-height: 1.7; color: #1e293b;">
-        <!-- Breadcrumb Navigation -->
-        <nav aria-label="Breadcrumb" style="font-size: 13px; color: #64748b; margin-bottom: 24px;">
-          <a href="/" style="color: #2563eb; text-decoration: none;">Home</a>
-          <span style="margin: 0 8px; color: #94a3b8;">/</span>
-          <a href="/ro-service-hyderabad" style="color: #2563eb; text-decoration: none;">Services</a>
-          <span style="margin: 0 8px; color: #94a3b8;">/</span>
-          <span style="color: #0f172a; font-weight: 600;">RO AMC Service</span>
-        </nav>
-
-        <section style="margin-bottom: 40px;">
-          <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">RO AMC Service in Hyderabad</h1>
-          <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Rainbow Aquafresh Systems offers <strong>RO AMC Service in Hyderabad</strong> for planned maintenance. Contact our team for current coverage, inclusions and pricing.
-          </p>
-          <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
-            In Greater Hyderabad, deep borewell groundwater frequently carries elevated Total Dissolved Solids (TDS) exceeding 1,200 to 2,500 PPM alongside severe calcium and magnesium hardness. Without structured preventative maintenance, scale chokes delicate RO membranes, pre-filters clog within months, and booster pumps burn out under backpressure. Our AMC packages guarantee scheduled filter changes, proactive chemical descaling, and priority emergency technician response.
-          </p>
-          <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
-            <p style="margin: 0 0 8px 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Direct Doorstep AMC Enrollment & Inquiries: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Alternate Support: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
-            </p>
-            <p style="margin: 0; font-size: 14px; color: #1e3a8a;">
-              Instant Booking via WhatsApp: <a href="https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20am%20interested%20in%20an%20RO%20AMC%20Plan%20in%20Hyderabad" style="color: #16a34a; font-weight: bold; text-decoration: underline;">Chat with our AMC Manager</a> (availability-based response across Hyderabad)
-            </p>
-          </div>
-        </section>
-
-        <!-- Domestic RO AMC Plans -->
-        <section style="margin-bottom: 40px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Domestic Water Purifier AMC Packages</h2>
-          <p style="color: #475569; margin-bottom: 20px;">
-            Choose from three transparent maintenance tiers designed for municipal tap water, tanker supply, or deep borewell water sources:
-          </p>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-bottom: 24px;">
-            <div style="border: 2px solid #e2e8f0; padding: 28px; border-radius: 12px; background: #ffffff;">
-              <span style="background: #f1f5f9; color: #475569; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase;">Essential Plan</span>
-              <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-top: 12px; margin-bottom: 6px;">Silver Care AMC</h3>
-              <p style="font-size: 28px; font-weight: 800; color: #2563eb; margin-bottom: 12px;">₹1,999 <span style="font-size: 14px; font-weight: 400; color: #64748b;">/ Year</span></p>
-              <p style="font-size: 13px; color: #64748b; margin-bottom: 16px;">Recommended for municipal water with low to moderate TDS levels (&lt;800 PPM).</p>
-              <ul style="padding-left: 20px; font-size: 14px; color: #475569; line-height: 1.8;">
-                <li>3 Scheduled Preventive Maintenance Visits (every 120 days)</li>
-                <li>Free Spun Polypropylene Sediment Pre-Filters (2 Sets)</li>
-                <li>Free Granular Activated Carbon (GAC) Filter Replacement (1 Set)</li>
-                <li>Unlimited Emergency Breakdown Service Calls</li>
-                <li>Zero Labor & Zero Visiting Charges on all calls</li>
-                <li>Digital TDS Testing & Storage Tank Chemical Sanitization</li>
-              </ul>
-            </div>
-
-            <div style="border: 2px solid #2563eb; padding: 28px; border-radius: 12px; background: #eff6ff; position: relative;">
-              <div style="position: absolute; top: -12px; right: 20px; background: #2563eb; color: #fff; font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 20px; text-transform: uppercase;">Most Popular</div>
-              <span style="background: #dbeafe; color: #1e40af; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase;">Comprehensive Plan</span>
-              <h3 style="font-size: 22px; font-weight: 800; color: #1e3a8a; margin-top: 12px; margin-bottom: 6px;">Gold Total Secure AMC</h3>
-              <p style="font-size: 28px; font-weight: 800; color: #2563eb; margin-bottom: 12px;">₹2,999 <span style="font-size: 14px; font-weight: 400; color: #64748b;">/ Year</span></p>
-              <p style="font-size: 13px; color: #1e40af; margin-bottom: 16px;">Recommended for Hyderabad borewell water up to 2,000 PPM TDS.</p>
-              <ul style="padding-left: 20px; font-size: 14px; color: #1e3a8a; line-height: 1.8;">
-                <li><strong>Includes 1 Brand New Genuine TFC RO Membrane Replacement</strong></li>
-                <li>4 Scheduled Periodic Maintenance Visits (every 90 days)</li>
-                <li>Full Filter Cartridge Kit Replacement (Sediment + Pre-Carbon + Post-Carbon)</li>
-                <li>Unlimited Emergency Breakdown Service Calls with Priority SLA</li>
-                <li>Solenoid Valve (SV) & Auto-Cutoff Float Switch Replacement Coverage</li>
-                <li>Zero Labor & Zero Spare Part Charges</li>
-              </ul>
-            </div>
-
-            <div style="border: 2px solid #e2e8f0; padding: 28px; border-radius: 12px; background: #ffffff;">
-              <span style="background: #f3e8ff; color: #7e22ce; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase;">All-Inclusive VIP</span>
-              <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-top: 12px; margin-bottom: 6px;">Platinum VIP Total Care</h3>
-              <p style="font-size: 28px; font-weight: 800; color: #2563eb; margin-bottom: 12px;">₹4,499 <span style="font-size: 14px; font-weight: 400; color: #64748b;">/ Year</span></p>
-              <p style="font-size: 13px; color: #64748b; margin-bottom: 16px;">Total bumper-to-bumper protection including electrical motors and adapters.</p>
-              <ul style="padding-left: 20px; font-size: 14px; color: #475569; line-height: 1.8;">
-                <li><strong>Includes Free Booster Pump Head / Motor Replacement</strong></li>
-                <li><strong>Includes Free 24V/36V SMPS Power Adapter Replacement</strong></li>
-                <li><strong>Includes Brand New High-Rejection RO Membrane</strong></li>
-                <li>4 Scheduled Maintenance Visits + Comprehensive Annual Water Quality Audit</li>
-                <li>UV Chamber, Ballast & Germicidal Lamp Coverage</li>
-                <li>Priority 2-Hour Guaranteed Emergency Response</li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <!-- What is Covered Section -->
-        <section style="margin-bottom: 40px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">What Our Comprehensive RO AMC Plans Cover</h2>
-          <p style="color: #475569; margin-bottom: 16px;">
-            Our maintenance contracts are designed with zero ambiguity. When you sign up for an AMC with Rainbow Aquafresh Systems, our engineers inspect and safeguard every critical component of your purification system:
-          </p>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 20px;">
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">1. Consumable Pre-Filters & Carbon</h3>
-              <p style="font-size: 14px; color: #475569; margin: 0;">Regular replacement of 5-micron spun polypropylene sediment filters, extruded carbon blocks, and coconut-shell post-carbon cartridges to trap silt and chlorine.</p>
-            </div>
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">2. RO Membrane Inspection & Change</h3>
-              <p style="font-size: 14px; color: #475569; margin: 0;">Laboratory-standard salt rejection verification. If TDS rejection drops below 85% or pores foul with scale, we install a genuine 75/80/100 GPD TFC membrane at zero cost under Gold/Platinum plans.</p>
-            </div>
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">3. Pump & Electrical Checks</h3>
-              <p style="font-size: 14px; color: #475569; margin: 0;">Voltage testing of the 24V SMPS adapter, solenoid valve continuity, auto-cut micro-switches, and diaphragm booster pump pressure (80–120 PSI) to prevent dry runs.</p>
-            </div>
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">4. Leakage & Plumbing Inspection</h3>
-              <p style="font-size: 14px; color: #475569; margin: 0;">Examination of high-pressure Teflon tubing, push-fit connectors, diverter valves, and storage tank auto-cutoff floats to prevent cabinet or countertop water damage.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Commercial RO Plant AMC -->
-        <section style="margin-bottom: 40px; background: #f8fafc; border: 1px solid #e2e8f0; padding: 32px; border-radius: 12px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Commercial & Institutional RO Plant AMC in Hyderabad</h2>
-          <p style="color: #475569; margin-bottom: 16px;">
-            In addition to residential purifiers, Rainbow Aquafresh Systems manages annual maintenance contracts for <a href="/commercial-ro-plants" style="color: #2563eb; font-weight: 600;">Commercial RO Plants</a> operating in schools, colleges, multi-specialty hospitals, hotels, software parks, and gated communities across Hyderabad.
-          </p>
-          <p style="color: #475569; margin-bottom: 20px;">
-            Commercial plants ranging from <strong>50 LPH, 250 LPH, 500 LPH, to 2,000 LPH</strong> demand specialized preventive care. Our commercial AMC agreements include scheduled sand and activated carbon media backwashing, antiscalant dosing pump calibration, raw vs pure water flow meter audits, high-pressure pump servicing, and industrial 4040/8040 membrane chemical cleaning (CIP). Contact our commercial engineering desk for custom plant evaluations.
-          </p>
-          <a href="/commercial-ro-plants" style="display: inline-block; background: #2563eb; color: #fff; font-weight: 700; font-size: 14px; padding: 10px 20px; border-radius: 8px; text-decoration: none;">Explore Commercial RO Plant Solutions →</a>
-        </section>
-
-        <!-- Cost Comparison: AMC vs Pay Per Visit -->
-        <section style="margin-bottom: 40px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">RO AMC vs. Paying Per Visit: Real Cost Comparison</h2>
-          <p style="color: #475569; margin-bottom: 20px;">
-            Many homeowners wonder if paying an annual contract is genuinely more economical than calling a technician on-demand. Here is how the actual costs compare across 12 months in Hyderabad:
-          </p>
-          <div style="overflow-x: auto; margin-bottom: 20px;">
-            <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
-              <thead>
-                <tr style="background: #0f172a; color: #ffffff;">
-                  <th style="padding: 14px; border: 1px solid #334155;">Service Event</th>
-                  <th style="padding: 14px; border: 1px solid #334155;">Without AMC (Pay-Per-Visit)</th>
-                  <th style="padding: 14px; border: 1px solid #334155;">With Rainbow Aquafresh AMC (Gold)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style="background: #ffffff;">
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; font-weight: 600;">Periodic Checkups (3 to 4 visits)</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #dc2626;">₹800 – ₹1,200 (Visiting fees)</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">₹0 (Included)</td>
-                </tr>
-                <tr style="background: #f8fafc;">
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; font-weight: 600;">Pre-Filter & Carbon Replacements (2 sets)</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #dc2626;">₹1,200 – ₹1,600</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">₹0 (Included)</td>
-                </tr>
-                <tr style="background: #ffffff;">
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; font-weight: 600;">RO Membrane Replacement</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #dc2626;">₹1,600 – ₹2,400</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">₹0 (Included in Gold)</td>
-                </tr>
-                <tr style="background: #f8fafc;">
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; font-weight: 600;">Emergency Breakdown Visit</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #dc2626;">₹350 + Labor per visit</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">₹0 (Unlimited visits)</td>
-                </tr>
-                <tr style="background: #eff6ff; font-weight: 800;">
-                  <td style="padding: 14px; border: 1px solid #93c5fd; color: #1e3a8a;">Estimated Annual Total</td>
-                  <td style="padding: 14px; border: 1px solid #93c5fd; color: #dc2626;">₹3,950 – ₹5,550+</td>
-                  <td style="padding: 14px; border: 1px solid #93c5fd; color: #16a34a; font-size: 16px;">Only ₹2,999 All-Inclusive</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p style="font-size: 14px; color: #64748b; font-style: italic;">
-            * An AMC not only saves up to 40% in direct cash expenses, but also ensures your water purifier never delivers contaminated water due to delayed filter changes.
-          </p>
-        </section>
-
-        <!-- Multi-Brand AMC Coverage -->
-        <section style="margin-bottom: 40px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Multi-Brand RO Purifiers Supported Under AMC</h2>
-          <p style="color: #475569; margin-bottom: 16px;">
-            Our experienced technicians carry multi-brand diagnostic kits and genuine compatible components. We actively maintain:
-          </p>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px;">
-            <a href="/kent-ro-service-repair-hyderabad" style="padding: 8px 16px; background: #eff6ff; color: #1d4ed8; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 13px;">Kent RO AMC</a>
-            <span style="padding: 8px 16px; background: #f8fafc; color: #334155; border: 1px solid #e2e8f0; border-radius: 8px; font-weight: 600; font-size: 13px;">Aquaguard Eureka Forbes AMC</span>
-            <span style="padding: 8px 16px; background: #f8fafc; color: #334155; border: 1px solid #e2e8f0; border-radius: 8px; font-weight: 600; font-size: 13px;">Pureit Water Purifier AMC</span>
-            <span style="padding: 8px 16px; background: #f8fafc; color: #334155; border: 1px solid #e2e8f0; border-radius: 8px; font-weight: 600; font-size: 13px;">Livpure RO AMC</span>
-            <span style="padding: 8px 16px; background: #f8fafc; color: #334155; border: 1px solid #e2e8f0; border-radius: 8px; font-weight: 600; font-size: 13px;">AO Smith RO AMC</span>
-            <span style="padding: 8px 16px; background: #f8fafc; color: #334155; border: 1px solid #e2e8f0; border-radius: 8px; font-weight: 600; font-size: 13px;">Havells & Blue Star AMC</span>
-            <a href="/products/" style="padding: 8px 16px; background: #eff6ff; color: #1d4ed8; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 13px;">Rainbow Aquafresh Models</a>
-          </div>
-        </section>
-
-        <!-- FAQs Section -->
-        <section style="margin-bottom: 40px;">
-          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Frequently Asked Questions About RO AMC in Hyderabad</h2>
-          <div style="display: flex; flex-direction: column; gap: 16px;">
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">What is the difference between Comprehensive AMC and Basic AMC?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Our Basic (Silver) AMC covers routine scheduled maintenance visits, free sediment/carbon filter replacements, and zero-charge breakdown calls. Our Comprehensive (Gold & Platinum) AMC additionally includes free replacement of the expensive Reverse Osmosis (RO) membrane and electrical components like the booster pump and 24V SMPS power adapter if they malfunction.</p>
-            </div>
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Does your AMC cover non-Rainbow purifiers like Kent, Aquaguard, Pureit, and Livpure?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Yes, Rainbow Aquafresh Systems provides annual maintenance contracts for all major domestic water purifier brands in Hyderabad, including Kent, Eureka Forbes Aquaguard, Pureit, Livpure, AO Smith, Havells, Blue Star, and custom assembled RO systems.</p>
-            </div>
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">How often will a technician visit for scheduled preventive maintenance?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Under our AMC contracts, our service team proactively schedules 3 to 4 periodic maintenance visits per year (every 90 to 120 days). During each visit, our technician inspects filters, measures input and output TDS, sanitizes the water storage tank, and tests operating pump pressure.</p>
-            </div>
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Is the RO membrane really replaced free under Gold and Platinum plans?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Yes. If your water purifier's output TDS increases or the flow drops due to scaling during the contract period, we install a 100% brand-new, genuine high-rejection TFC membrane with zero charges for parts or labor.</p>
-            </div>
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">What happens if my water purifier breaks down between scheduled service visits?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">AMC members receive unlimited emergency breakdown visits. When you call or WhatsApp our helpline, an experienced technician is dispatched to your doorstep subject to technician availability anywhere in Greater Hyderabad with zero visiting or labor charges.</p>
-            </div>
-            <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
-              <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Do you provide Commercial RO Plant AMC in Hyderabad?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Yes. We offer customized commercial RO plant AMC contracts for residential gated communities, hospitals, schools, corporate offices, and restaurants with plant capacities from 100–10,000 LPH, covering high-pressure pumps, multi-port valves, media vessels, and industrial 4040/8040 membranes.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Internal Links Section -->
-        <section style="margin-bottom: 40px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
-          <h2 style="font-size: 20px; font-weight: 700; color: #0f172a; margin-bottom: 14px;">Explore Related Water Purifier Services:</h2>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            <a href="/ro-repair-hyderabad" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">RO Repair Hyderabad</a>
-            <a href="/ro-service-hyderabad" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">RO Service Hub Hyderabad</a>
-            <a href="/ro-membrane-replacement-service-hyderabad" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">RO Membrane Replacement</a>
-            <a href="/ro-filter-replacement-hyderabad" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">RO Filter Replacement</a>
-            <a href="/kent-ro-service-repair-hyderabad" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">Kent RO Service & Repair</a>
-            <a href="/commercial-ro-plants" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">Commercial RO Plants</a>
-            <a href="/products/" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">Products & Purifiers Catalog</a>
-            <a href="/contact" style="padding: 8px 14px; background: #f1f5f9; color: #1e293b; border-radius: 6px; font-size: 13px; text-decoration: none; font-weight: 600;">Contact & Helpline</a>
-          </div>
-        </section>
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: sans-serif; line-height: 1.7;">
+        <nav><a href="/">Home</a> / <a href="/ro-service-hyderabad">Services</a> / RO AMC</nav>
+        <h1>RO AMC Service in Hyderabad</h1>
+        <p>Rainbow Aquafresh Systems offers annual maintenance contracts for domestic RO water purifiers and commercial RO plants. Contact our team to discuss maintenance requirements, visit schedules, replacement parts, exclusions and current pricing before enrollment.</p>
+        <p><a href="tel:+918885556965">88855 56965</a> | <a href="tel:+918341256965">83412 56965</a> | <a href="https://wa.me/918885556965">WhatsApp enquiry</a></p>
+        <h2>Domestic RO maintenance</h2><p>Discuss preventive servicing, filter and membrane inspection, leakage checks and replacement needs based on your purifier and source water.</p>
+        <h2>Commercial RO plant AMC</h2><p>For commercial systems from 100–10,000 LPH, discuss plant condition, usage, maintenance frequency and spare parts with our team.</p>
+        <h2>What should I confirm before selecting an AMC?</h2><p>Confirm the number of visits, parts and labour coverage, exclusions, breakdown arrangements and contract price. Exact terms depend on the agreed plan.</p>
+        <h2>Related RO services</h2>
+        <p><a href="/ro-repair-hyderabad">RO repair</a> | <a href="/ro-filter-replacement-hyderabad">Filter replacement</a> | <a href="/ro-membrane-replacement-service-hyderabad">Membrane replacement</a> | <a href="/kent-ro-service-repair-hyderabad">Kent RO service</a> | <a href="/commercial-ro-plants">Commercial RO plants</a> | <a href="/products/">Products</a> | <a href="/contact">Contact us</a></p>
         ${COMMON_FOOTER}
       </main>
     `
@@ -1434,7 +1158,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             "name": "Do you offer Annual Maintenance Contracts (AMC) for Kent RO?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, we offer comprehensive and basic annual maintenance contracts for Kent purifiers starting from ₹1,999/year, covering periodic filter changes, free breakdown visits, and membrane replacement."
+              "text": "Contact us for current AMC options, coverage and pricing for Kent purifiers."
             }
           }
         ]
@@ -1594,7 +1318,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
                 </tr>
                 <tr style="background: #f8fafc;">
                   <td style="padding: 12px; border: 1px solid #e2e8f0; font-weight: 600;">Kent Annual Maintenance Contract (AMC)</td>
-                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">₹1,999 – ₹2,999 / year</td>
+                  <td style="padding: 12px; border: 1px solid #e2e8f0; color: #16a34a; font-weight: 700;">Request quote</td>
                   <td style="padding: 12px; border: 1px solid #e2e8f0;">Includes 3-4 visits, free filter changes, free membrane (Gold), and zero repair charges</td>
                 </tr>
               </tbody>
@@ -1650,7 +1374,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             </div>
             <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Do you offer Annual Maintenance Contracts (AMC) for Kent RO?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Yes, we offer comprehensive and basic annual maintenance contracts for Kent purifiers starting from ₹1,999/year, covering periodic filter changes, free breakdown visits, and membrane replacement.</p>
+              <p style="color: #475569; margin: 0; font-size: 14px;">Contact us for current AMC options, coverage and pricing for Kent purifiers.</p>
             </div>
           </div>
         </section>

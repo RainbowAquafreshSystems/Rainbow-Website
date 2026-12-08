@@ -207,7 +207,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     },
     {
       question: "What is included in the Rainbow Aquafresh RO AMC plan in Kothapet?",
-      answer: "Our Comprehensive Annual Maintenance Contract (AMC) includes 3 mandatory periodic preventative maintenance visits, 1 complete set of filter replacements (spun pre-filter, sediment filter, carbon block), membrane sanitization, unlimited emergency breakdown calls, and full coverage for electrical components like SMPS and booster pump."
+      answer: "Contact our team to confirm AMC visit schedules, parts coverage, exclusions and pricing before enrollment."
     },
     {
       question: "Do you supply genuine spare parts and copper booster pumps in Kothapet?",
@@ -565,16 +565,16 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Annual Contract</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹1,999/yr</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">Request quote</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">4. RO Annual Maintenance Contract (AMC)</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Enjoy hassle-free pure water all year long with our comprehensive AMC contracts. Our plans cover 3 mandatory preventive service visits, free filter replacements, and unlimited emergency breakdown calls with zero additional labor fees. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
+                Contact us for current AMC coverage and pricing. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
               </p>
               <ul className="text-xs text-slate-700 space-y-1.5 font-medium">
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Maintenance Visits per Year</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Replacement of Spun, Sediment & Carbon Filters</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Spare Electrical Part Coverage (Comprehensive AMC)</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Discuss planned maintenance visits</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
               </ul>
             </div>
 
@@ -769,96 +769,12 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
       </section>
 
       {/* SECTION 7: AMC PLANS COMPARISON TABLE */}
-      <section className="py-16 bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          
-          <div className="max-w-3xl space-y-2">
-            <span className="text-blue-600 font-bold text-xs uppercase tracking-wider font-mono">Affordable Protection</span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              RO Annual Maintenance Contract (AMC) Plans in Kothapet
-            </h2>
-            <p className="text-slate-600 text-sm">
-              Protect your water purifier with our popular AMC plans tailored for Kothapet households:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            {/* AMC Plan 1 */}
-            <div className="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Basic Maintenance</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Basic RO Service Plan</h3>
-                <p className="text-xs text-slate-500 mt-1">Ideal for purifiers under 2 years old with good water pressure.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">₹1,999 <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Service Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 2 Free Spun Pre-Filter Replacements</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Sediment & Carbon Cleaning</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Breakdown Labor Charges</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Subscribe Basic AMC
-              </button>
-            </div>
-
-            {/* AMC Plan 2 */}
-            <div className="bg-gradient-to-b from-blue-900 to-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-blue-500/30 flex flex-col justify-between space-y-6 shadow-xl relative scale-[1.02]">
-              <div className="absolute top-0 right-8 bg-blue-500 text-white text-[10px] font-extrabold px-3 py-1 rounded-b-xl uppercase tracking-wider">
-                Most Popular
-              </div>
-              <div>
-                <span className="bg-blue-500/30 text-blue-300 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Comprehensive Coverage</span>
-                <h3 className="text-xl font-bold text-white mt-3">Comprehensive RO AMC</h3>
-                <p className="text-xs text-slate-300 mt-1">Complete peace of mind with full electrical part & membrane coverage.</p>
-                <div className="mt-4 text-2xl font-black text-white">₹3,499 <span className="text-xs font-normal text-slate-300">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-200 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> 3 Periodic Service Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> 1 Free Genuine RO Membrane Replacement</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Free Pre-Filter, Sediment & Carbon Filters</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Free Pump, SMPS & SV Electrical Repairs</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Unlimited Free Breakdown Calls</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 rounded-xl transition-all text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30"
-              >
-                Subscribe Comprehensive
-              </button>
-            </div>
-
-            {/* AMC Plan 3 */}
-            <div className="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Commercial Solutions</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Commercial RO AMC</h3>
-                <p className="text-xs text-slate-500 mt-1">Customized for 25 LPH, 50 LPH & 100 LPH plants in offices & hostels.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">Custom Quote <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Monthly Preventive Servicing Inspections</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Jumbo Filter Cartridge & Media Replacement</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Dosing Pump & Raw Water Pump Overhaul</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Guaranteed 4-Hour Emergency SLA Response</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Request Commercial Quote
-              </button>
-            </div>
-
-          </div>
-
+      <section className="py-16 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 space-y-4">
+          <h2 className="text-2xl font-extrabold">RO Annual Maintenance Contract (AMC)</h2>
+          <p>Contact us for current AMC pricing, visit schedules, parts coverage and exclusions based on your purifier or plant.</p>
+          <a href="/ro-amc-service" className="text-blue-700 font-bold">Explore RO AMC services →</a>
+          <button onClick={onOpenBooking} className="block bg-blue-600 text-white rounded-xl px-6 py-3">Request AMC quotation</button>
         </div>
       </section>
 

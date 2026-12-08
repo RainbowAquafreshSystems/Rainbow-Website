@@ -359,7 +359,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
             Need Fast RO Service in {loc.name}?
           </h2>
           <p className="text-sm text-blue-100 max-w-2xl mx-auto mb-6">
-            Call our helpline now for guaranteed same-day doorstep inspection by certified water purification engineers.
+            Call our helpline now for doorstep inspection subject to technician availability.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a

@@ -417,7 +417,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       { item: "Genuine Kent RO Membrane Replacement", price: "₹1,400 – ₹2,200", description: "75/80/100 GPD high-rejection TFC membrane with housing chemical sanitization." },
       { item: "Kent UV Lamp & Ballast Replacement", price: "₹650 – ₹1,200", description: "11W Phillips/Osram germicidal UV tube + electronic ballast with UV alarm reset." },
       { item: "Booster Pump Repair / Replacement", price: "₹1,200 – ₹2,200", description: "Heavy-duty 24V copper booster pump replacement or diaphragm repair with 1-year warranty." },
-      { item: "Kent Annual Maintenance Contract (AMC)", price: "₹1,999 – ₹2,999/yr", description: "Includes 3-4 visits, free filter changes, free membrane (Gold), and zero repair charges." }
+      { item: "Kent Annual Maintenance Contract (AMC)", price: "Request quote", description: "Confirm visit schedules, parts coverage and exclusions before enrollment." }
     ],
     coverageAreas: [
       "Malakpet", "Dilsukhnagar", "LB Nagar", "Kothapet", "Kukatpally", "Gachibowli", "Miyapur",
@@ -430,7 +430,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       { question: "Which Kent RO models do you service in Hyderabad?", answer: "We service all domestic Kent models including Kent Grand+, Kent Prime, Kent Pearl, Kent Sterling, Kent Maxx, Kent Supreme, Kent Elegant, Kent Pride, Kent Mineral RO, and Kent under-sink models." },
       { question: "How quickly can a technician visit my home in Hyderabad?", answer: "Our field technicians are located across East, West, North, and South Hyderabad, reaching your doorstep subject to technician availability." },
       { question: "Can you calibrate the TDS controller on Kent purifiers?", answer: "Yes, Kent Mineral RO purifiers feature an adjustable TDS controller valve. We use calibrated digital TDS meters to adjust the pure water TDS to the recommended 80–150 PPM range for balanced mineral content and pleasant taste." },
-      { question: "Do you offer Annual Maintenance Contracts (AMC) for Kent RO?", answer: "Yes, we offer comprehensive and basic annual maintenance contracts for Kent purifiers starting from ₹1,999/year, covering periodic filter changes, free breakdown visits, and membrane replacement." }
+      { question: "Do you offer Annual Maintenance Contracts (AMC) for Kent RO?", answer: "Contact us for current AMC options, coverage and pricing for Kent purifiers." }
     ],
     relatedServices: [
       { name: "RO Repair Service", slug: "/ro-repair-hyderabad" },

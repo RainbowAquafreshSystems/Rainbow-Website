@@ -50,7 +50,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
     faqs: [
       { question: "Why is water flowing slowly from my RO in LB Nagar?", answer: "High borewell mineral load frequently chokes the 5-micron pre-filter and scales the RO membrane. Our technician tests pump pressure and replaces exhausted filters on-site." },
       { question: "What is the service charge for RO inspection in LB Nagar?", answer: "Our general service and 12-point health inspection fee is ₹300, covering TDS testing, pipe leak checks, and electrical diagnostic." },
-      { question: "Do you provide RO AMC for apartments in LB Nagar?", answer: "Yes, we offer comprehensive Annual Maintenance Contracts starting at ₹1,999/year with 3 periodic services and filter replacements." }
+      { question: "Do you provide RO AMC for apartments in LB Nagar?", answer: "Contact us for current AMC options, visit schedules and pricing." }
     ]
   },
   "kukatpally": {

@@ -137,7 +137,7 @@ export const ContactPage: React.FC = () => {
                 <Shield className="w-5 h-5 text-blue-400" /> Hyderabad Service Jurisdiction
               </h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Our mobile technician teams are stationed across Malakpet, Dilsukhnagar, L.B. Nagar, Santosh Nagar, Kothapet, Uppal, Banjara Hills, Jubilee Hills, Gachibowli, Madhapur, Kukatpally, Kondapur, Begumpet, and Secunderabad for guaranteed 4-hour SLA response.
+                Our mobile technician teams are stationed across Malakpet, Dilsukhnagar, L.B. Nagar, Santosh Nagar, Kothapet, Uppal, Banjara Hills, Jubilee Hills, Gachibowli, Madhapur, Kukatpally, Kondapur, Begumpet, and Secunderabad for service enquiries, subject to technician availability.
               </p>
             </div>
           </div>
