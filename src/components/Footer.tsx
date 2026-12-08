@@ -53,7 +53,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenBlog, onOpenA
         'priceRange': '$$',
         'address': {
           '@type': 'PostalAddress',
-          'streetAddress': '16-10-27/109, 37-2RT, MCH Colony, Malakpet',
+          'streetAddress': '16-10-27/109, MCH Colony, Malakpet',
           'addressLocality': 'Hyderabad',
           'addressRegion': 'Telangana',
           'postalCode': '500036',
@@ -69,8 +69,8 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenBlog, onOpenA
           'dayOfWeek': [
             'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'
           ],
-          'opens': '00:00',
-          'closes': '23:59'
+          'opens': '06:00',
+          'closes': '21:00'
         },
         'sameAs': [
           `https://instagram.com/${CONTACT_INFO.instagram}`,

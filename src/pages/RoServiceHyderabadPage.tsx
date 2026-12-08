@@ -46,10 +46,10 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-service-hyderabad",
     "telephone": "+91 88855 56965",
-    "priceRange": "₹150 - ₹4500",
+    "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "16-10-27/109, 37-2RT, MCH Colony, Malakpet",
+      "streetAddress": "16-10-27/109, MCH Colony, Malakpet",
       "addressLocality": "Hyderabad",
       "addressRegion": "Telangana",
       "postalCode": "500036",
@@ -71,7 +71,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "areaServed": [
@@ -178,11 +178,11 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
   const faqList = [
     {
       question: "How fast can a Rainbow Aquafresh service engineer reach my home in Hyderabad?",
-      answer: "We operate localized service units across Central, East, West, North, and South Hyderabad. Upon receiving your service request or booking, our certified service technician usually arrives at your doorstep within 30 to 90 minutes anywhere in Greater Hyderabad, including IT corridors like Madhapur, Gachibowli, and Kondapur as well as residential hubs like Malakpet, Kothapet, Kukatpally, and Secunderabad."
+      answer: "We operate localized service units across Central, East, West, North, and South Hyderabad. Upon receiving your service request or booking, our certified service technician usually arrives at your doorstep subject to technician availability anywhere in Greater Hyderabad, including IT corridors like Madhapur, Gachibowli, and Kondapur as well as residential hubs like Malakpet, Kothapet, Kukatpally, and Secunderabad."
     },
     {
       question: "What is the inspection or diagnostic fee for RO service in Hyderabad?",
-      answer: "Our standard on-site door visit and diagnostic fee across Hyderabad is a flat ₹150. If you authorize any repair work, spare part replacement, or filter change during the technician's visit, this ₹150 diagnostic fee is completely waived! Routine minor servicing starts from ₹350–₹500."
+      answer: "Our standard on-site door visit and diagnostic fee across Hyderabad is a flat ₹300. Confirm applicable charges with our team before booking. Routine minor servicing starts from ₹350–₹500."
     },
     {
       question: "Do you service all brands of water purifiers in Hyderabad?",
@@ -259,7 +259,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             
             <div className="lg:col-span-8 space-y-6">
               <div className="inline-flex items-center gap-2 bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider backdrop-blur-md">
-                <MapPin className="w-3.5 h-3.5 text-blue-400" /> Hyderabad & Secunderabad • 30-Min Doorstep SLA
+                <MapPin className="w-3.5 h-3.5 text-blue-400" /> Hyderabad & Secunderabad • 30-Min Doorstep Service
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.15]">
@@ -273,7 +273,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-slate-200 pt-2">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                  <span>30-90 Min Response</span>
+                  <span>availability-based Response</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -281,7 +281,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Wrench className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>Flat ₹150 Visit Fee</span>
+                  <span>Flat ₹300 Visit Fee</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
@@ -326,7 +326,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
                     <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Doorstep Inspection Fee:</span>
-                    <p className="font-bold text-blue-700">Flat ₹150 (Waived on Repair Approval!)</p>
+                    <p className="font-bold text-blue-700">Flat ₹300</p>
                   </div>
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
@@ -427,9 +427,9 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold">
                 <Clock className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Express 30–90 Min Doorstep SLA</h3>
+              <h3 className="text-base font-bold text-slate-900">Express Doorstep Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                We maintain dedicated service engineers stationed across Central, East, West, North, and South Hyderabad. When you request a call, our technician reaches your home within 30 to 90 minutes.
+                We maintain dedicated service engineers stationed across Central, East, West, North, and South Hyderabad. When you request a call, our technician reaches your home subject to technician availability.
               </p>
             </div>
 
@@ -447,9 +447,9 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center font-bold">
                 <Wrench className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Flat ₹150 Diagnostic Fee</h3>
+              <h3 className="text-base font-bold text-slate-900">Flat ₹300 Diagnostic Fee</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                No hidden costs or bloated estimates. Our doorstep inspection fee is a flat ₹150. If you proceed with the repair or replacement, this diagnostic fee is completely waived!
+                No hidden costs or bloated estimates. Our doorstep inspection fee is a flat ₹300. Confirm applicable charges with our team before booking.
               </p>
             </div>
 
@@ -469,7 +469,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               </div>
               <h3 className="text-base font-bold text-slate-900">Multi-Brand Expertise</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Whether you own a Rainbow Aquafresh system, Kent, Aquaguard, Pureit, Livpure, A.O. Smith, Blue Star, LG, or custom assembled purifier, our certified technicians repair all models effortlessly.
+                Whether you own a Rainbow Aquafresh system, Kent, Aquaguard, Pureit, Livpure, A.O. Smith, Blue Star, LG, or custom assembled purifier, our experienced technicians repair all models effortlessly.
               </p>
             </div>
 
@@ -508,7 +508,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fast Repair</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹150</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">From ₹300</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">1. Emergency RO Repair & Breakdown Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -983,7 +983,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
 
           <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/15 max-w-xl mx-auto space-y-3 text-xs sm:text-sm text-slate-200">
             <div className="font-bold text-white text-base">Rainbow Aquafresh Systems</div>
-            <p>16-10-27/109, 37-2RT, MCH Colony, Malakpet, Hyderabad – 500036</p>
+            <p>16-10-27/109, MCH Colony, Malakpet, Hyderabad – 500036</p>
             <p className="font-mono text-emerald-300 font-bold">Helpline: +91 88855 56965 | +91 83412 56965</p>
           </div>
 

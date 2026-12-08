@@ -44,7 +44,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
       { name: "Secunderabad", slug: "/ro-service-secunderabad" }
     ],
     faqs: [
-      { question: `How fast can a technician reach my home in ${locationKey}?`, answer: `Our mobile technicians reach any address within 60 to 90 minutes of booking.` },
+      { question: `How fast can a technician reach my home in ${locationKey}?`, answer: `Our mobile technicians reach any address subject to technician availability.` },
       { question: `Do you service all RO purifier brands?`, answer: `Yes, we service Kent, Aquaguard, Pureit, Livpure, AO Smith, and all domestic/commercial models.` }
     ]
   };
@@ -80,17 +80,17 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
                 RO Water Purifier Service & Repair in <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-200">{loc.name}</span>, Hyderabad
               </h1>
               <p className="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed">
-                Expert doorstep RO repair, genuine filter replacements, new installation, and AMC for all major brands across <strong className="text-white">{loc.name} (PIN: {loc.pincode})</strong>. Certified technicians at your doorstep within 90 minutes.
+                Expert doorstep RO repair, genuine filter replacements, new installation, and AMC for all major brands across <strong className="text-white">{loc.name} (PIN: {loc.pincode})</strong>. Experienced technicians at your doorstep subject to technician availability.
               </p>
 
               {/* Trust Metric Badges */}
               <div className="grid grid-cols-3 gap-3 mb-8">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 text-center">
-                  <div className="text-xl sm:text-2xl font-black text-sky-400">90 Mins</div>
+                  <div className="text-xl sm:text-2xl font-black text-sky-400">By availability</div>
                   <div className="text-[11px] text-slate-300 font-medium">Doorstep Arrival</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 text-center">
-                  <div className="text-xl sm:text-2xl font-black text-emerald-400">₹299</div>
+                  <div className="text-xl sm:text-2xl font-black text-emerald-400">₹300</div>
                   <div className="text-[11px] text-slate-300 font-medium">Service Charge</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 text-center">
@@ -160,7 +160,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
                     Schedule Service Call <ArrowRight className="w-4 h-4" />
                   </button>
                   <p className="text-center text-[11px] text-slate-400 mt-2.5">
-                    Operating Hours: Mon–Sun 8:00 AM – 9:00 PM
+                    Operating Hours: Mon–Sun 6:00 AM – 9:00 PM
                   </p>
                 </div>
               </div>
@@ -190,10 +190,10 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
               <div className="w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center font-bold mb-4">
                 <Droplets className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900 mb-1">Average Raw TDS</h3>
-              <p className="text-2xl font-black text-blue-600 mb-2">{loc.tdsRange}</p>
+              <h3 className="text-base font-bold text-slate-900 mb-1">Source-water TDS</h3>
+              <p className="text-2xl font-black text-blue-600 mb-2">Varies by source</p>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Raw groundwater in {loc.name} carries dissolved calcium, magnesium carbonates, and salts that must be reduced to 80-120 PPM.
+                Water quality varies by building and source. Testing helps determine suitable treatment; TDS alone does not establish drinking-water safety.
               </p>
             </div>
 
@@ -280,7 +280,7 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
               </div>
               <h3 className="text-base font-bold text-slate-900 mb-2">Commercial RO Plants</h3>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                50 to 2000 LPH plants for gated communities, hostels, schools, hospitals, and corporate offices.
+                100–10,000 LPH plants for gated communities, hostels, schools, hospitals, and corporate offices.
               </p>
               <a href="/commercial-ro-plants" className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1">
                 Learn more <ArrowRight className="w-3.5 h-3.5" />

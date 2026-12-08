@@ -48,11 +48,11 @@ export const AmcPage: React.FC<AmcPageProps> = ({ onOpenBooking }) => {
     },
     {
       question: "What happens if my water purifier breaks down between scheduled service visits?",
-      answer: "AMC members receive unlimited emergency breakdown visits. When you call or WhatsApp our helpline, a certified technician is dispatched to your doorstep within 60 to 90 minutes anywhere in Greater Hyderabad with zero visiting or labor charges."
+      answer: "AMC members receive unlimited emergency breakdown visits. When you call or WhatsApp our helpline, an experienced technician is dispatched to your doorstep subject to technician availability anywhere in Greater Hyderabad with zero visiting or labor charges."
     },
     {
       question: "Do you provide Commercial RO Plant AMC in Hyderabad?",
-      answer: "Yes. We offer customized commercial RO plant AMC contracts for residential gated communities, hospitals, schools, corporate offices, and restaurants with plant capacities from 50 LPH to 2,000 LPH, covering high-pressure pumps, multi-port valves, media vessels, and industrial 4040/8040 membranes."
+      answer: "Yes. We offer customized commercial RO plant AMC contracts for residential gated communities, hospitals, schools, corporate offices, and restaurants with plant capacities from 100–10,000 LPH, covering high-pressure pumps, multi-port valves, media vessels, and industrial 4040/8040 membranes."
     },
     {
       question: "When is an AMC more economical than paying per visit?",
@@ -505,7 +505,7 @@ export const AmcPage: React.FC<AmcPageProps> = ({ onOpenBooking }) => {
               <h2 className="text-2xl font-bold text-slate-900">
                 Multi-Brand Water Purifiers Supported Under AMC
               </h2>
-              <p className="text-xs text-slate-500 mt-1">Our certified technicians maintain all domestic and commercial brands:</p>
+              <p className="text-xs text-slate-500 mt-1">Our experienced technicians maintain all domestic and commercial brands:</p>
             </div>
             <div className="flex flex-wrap justify-center gap-3">
               <a href="/kent-ro-service-repair-hyderabad" className="bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs px-4 py-2 rounded-xl transition border border-blue-100">
@@ -640,7 +640,7 @@ export const AmcPage: React.FC<AmcPageProps> = ({ onOpenBooking }) => {
               Enroll in Rainbow Aquafresh AMC Today
             </h2>
             <p className="text-sm sm:text-base text-blue-100 max-w-2xl mx-auto mb-8">
-              Guaranteed pure water 365 days a year. Instant technician dispatch within 60 to 90 minutes anywhere across Greater Hyderabad.
+              Guaranteed pure water 365 days a year. Instant technician dispatch subject to technician availability anywhere across Greater Hyderabad.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <button

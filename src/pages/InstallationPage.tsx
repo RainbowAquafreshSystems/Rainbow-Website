@@ -96,7 +96,7 @@ export const InstallationPage: React.FC<InstallationPageProps> = ({ onOpenBookin
               We Install & Re-Install All Leading RO Brands
             </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              Our certified technicians are trained on the wiring, hydraulic diagrams, and membrane configurations of every major water purifier brand in India.
+              Our experienced technicians are trained on the wiring, hydraulic diagrams, and membrane configurations of every major water purifier brand in India.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {["Kent RO", "Aquaguard", "Pureit (HUL)", "Livpure", "Havells", "Blue Star", "A.O. Smith", "Xiaomi Mi", "LG / Panasonic"].map((brand, idx) => (

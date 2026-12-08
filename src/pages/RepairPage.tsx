@@ -19,7 +19,7 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
             RO Water Purifier Repair Service in Hyderabad
           </h1>
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
-            Is your RO leaking, making loud vibrating noises, or running wastewater continuously? Rainbow Aquafresh Systems provides same-day emergency RO repair across all areas in Hyderabad. Honest diagnostic fee of just ₹150 — completely waived upon repair approval!
+            Is your RO leaking, making loud vibrating noises, or running wastewater continuously? Rainbow Aquafresh Systems provides same-day emergency RO repair across all areas in Hyderabad. Honest diagnostic fee of just ₹300.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <button
@@ -43,7 +43,7 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
             <span className="text-blue-600 font-bold text-xs uppercase tracking-wider">Fast Troubleshooting</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Common RO Purifier Problems We Fix Daily</h2>
             <p className="text-slate-600 text-sm mt-2 max-w-3xl">
-              Our technicians carry genuine multi-brand spare parts in their service kits to fix 95% of water purifier failures on the very first visit.
+              Our technicians carry genuine multi-brand spare parts in their service kits to fix repair needs can be assessed on site.
             </p>
           </div>
 
@@ -223,11 +223,11 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
               </li>
               <li className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">2</span>
-                <span><strong>360° Technical Inspection (₹150):</strong> Our technician tests water TDS, electrical voltage, pump pressure, and valve integrity.</span>
+                <span><strong>360° Technical Inspection (₹300):</strong> Our technician tests water TDS, electrical voltage, pump pressure, and valve integrity.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">3</span>
-                <span><strong>Upfront Estimate Approval:</strong> You receive an exact estimate before any repair work begins. When you approve, the ₹150 inspection fee is 100% waived!</span>
+                <span><strong>Upfront Estimate Approval:</strong> You receive an exact estimate before any repair work begins. Confirm applicable charges with our team before booking.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">4</span>

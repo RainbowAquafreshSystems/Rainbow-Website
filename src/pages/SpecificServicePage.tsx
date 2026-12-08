@@ -46,10 +46,10 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
       "Original spare parts replacement with warranty",
       "Sanitization and final pressure calibration"
     ],
-    pricingRange: "₹299 Inspection Fee | Transparent Spare Costs",
+    pricingRange: "₹300 Inspection Fee | Transparent Spare Costs",
     warranty: "6 to 12 Months Replacement Warranty",
     faqs: [
-      { question: "How soon can a technician attend to this service?", answer: "Our certified technicians reach your doorstep within 60 to 90 minutes anywhere in Hyderabad." }
+      { question: "How soon can a technician attend to this service?", answer: "Our experienced technicians reach your doorstep subject to technician availability anywhere in Hyderabad." }
     ],
     relatedServices: [
       { name: "RO Repair Service", slug: "/ro-repair-hyderabad" },
@@ -114,7 +114,7 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3.5 rounded-xl border border-white/10 col-span-2 sm:col-span-1">
                   <div className="text-xs text-slate-400 font-medium">Response SLA</div>
-                  <div className="text-base sm:text-lg font-black text-sky-400 mt-0.5">60-90 Mins</div>
+                  <div className="text-base sm:text-lg font-black text-sky-400 mt-0.5">availability-based</div>
                 </div>
               </div>
 

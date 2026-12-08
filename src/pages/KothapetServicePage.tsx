@@ -42,10 +42,10 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-water-purifier-service-kothapet-hyderabad",
     "telephone": "+91 88855 56965",
-    "priceRange": "₹150 - ₹4500",
+    "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "16-10-27/109, 37-2RT, MCH Colony, Malakpet",
+      "streetAddress": "16-10-27/109, MCH Colony, Malakpet",
       "addressLocality": "Hyderabad",
       "addressRegion": "Telangana",
       "postalCode": "500036",
@@ -67,7 +67,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "areaServed": [
@@ -187,11 +187,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
   const faqList = [
     {
       question: "How quickly can a service engineer reach my home in Kothapet, Hyderabad?",
-      answer: "Rainbow Aquafresh Systems operates a dedicated mobile service team based near Malakpet and LB Nagar. For requests from Kothapet, Chaitanyapuri, Doctors Colony, or Victoria Memorial Home area, our certified service technician usually arrives within 30 to 90 minutes after your booking."
+      answer: "Rainbow Aquafresh Systems operates a dedicated mobile service team based near Malakpet and LB Nagar. For requests from Kothapet, Chaitanyapuri, Doctors Colony, or Victoria Memorial Home area, our certified service technician usually arrives subject to technician availability after your booking."
     },
     {
       question: "What is the cost of an RO service visit in Kothapet?",
-      answer: "Our standard on-site diagnostic and visiting fee is a flat ₹150. If you proceed with any repair, filter replacement, or motor servicing during the visit, this diagnostic fee is completely waived! Basic routine servicing starts at ₹350–₹500."
+      answer: "Our standard on-site diagnostic and visiting fee is a flat ₹300. Confirm applicable charges with our team before booking. Basic routine servicing starts at ₹350–₹500."
     },
     {
       question: "Do you service all brands of water purifiers in Kothapet?",
@@ -282,7 +282,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-slate-200 pt-2">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                  <span>30-Min Doorstep SLA</span>
+                  <span>30-Min Doorstep Service</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -290,7 +290,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Wrench className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>Flat ₹150 Visit Fee</span>
+                  <span>Flat ₹300 Visit Fee</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
@@ -325,7 +325,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                   <Droplets className="w-6 h-6 text-blue-600" />
                   <h2 className="text-xl font-bold text-slate-900">Request Kothapet RO Call</h2>
                 </div>
-                <p className="text-xs text-slate-500 mb-6 font-medium">Certified technicians available in Kothapet right now.</p>
+                <p className="text-xs text-slate-500 mb-6 font-medium">Experienced technicians available in Kothapet right now.</p>
 
                 <div className="space-y-4 text-xs">
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
@@ -335,7 +335,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
                     <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Inspection Fee:</span>
-                    <p className="font-bold text-blue-700">₹150 (Waived on Repair Approval!)</p>
+                    <p className="font-bold text-blue-700">₹300</p>
                   </div>
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
@@ -433,9 +433,9 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold">
                 <Clock className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Express 30–90 Min Doorstep SLA</h3>
+              <h3 className="text-base font-bold text-slate-900">Express Doorstep Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our service vehicles are dispatched directly from Malakpet and LB Nagar branches. When you report an RO breakdown in Kothapet, our engineer reaches your location within 30 to 90 minutes.
+                Our service vehicles are dispatched directly from Malakpet and LB Nagar branches. When you report an RO breakdown in Kothapet, our engineer reaches your location subject to technician availability.
               </p>
             </div>
 
@@ -453,9 +453,9 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center font-bold">
                 <Wrench className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Transparent ₹150 Diagnostic Fee</h3>
+              <h3 className="text-base font-bold text-slate-900">Transparent ₹300 Diagnostic Fee</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                No hidden charges or inflated estimates. Our visiting diagnostic fee is just ₹150. If you authorize the service or replacement, the inspection fee is completely waived!
+                No hidden charges or inflated estimates. Our visiting diagnostic fee is just ₹300. Confirm applicable charges with our team before booking.
               </p>
             </div>
 
@@ -514,7 +514,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fast Repair</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹150</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">From ₹300</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">1. Emergency RO Repair & Troubleshooting</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -1004,7 +1004,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
           {/* Business contact card block */}
           <div className="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/10 max-w-2xl mx-auto space-y-4 text-xs">
             <div className="text-sky-300 font-mono uppercase font-bold text-xs">Rainbow Aquafresh Systems • Head Branch</div>
-            <p className="text-slate-200">16-10-27/109, 37-2RT, MCH Colony, Malakpet, Hyderabad – 500036</p>
+            <p className="text-slate-200">16-10-27/109, MCH Colony, Malakpet, Hyderabad – 500036</p>
             
             <div className="flex flex-col sm:flex-row justify-center gap-4 text-sm font-bold pt-2">
               <a 

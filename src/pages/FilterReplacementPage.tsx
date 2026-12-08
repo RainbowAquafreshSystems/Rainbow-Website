@@ -140,7 +140,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner.jpg",
     "@id": "https://www.rainbowafs.com/#organization",
     "url": "https://www.rainbowafs.com/ro-filter-replacement-hyderabad",
-    "telephone": "+91-8885556965",
+    "telephone": "+918341256965",
     "priceRange": "₹350 - ₹2500",
     "address": {
       "@type": "PostalAddress",
@@ -166,7 +166,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "sameAs": [
@@ -322,7 +322,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
             </p>
 
             <p>
-              To ensure that drinking water remains completely safe, palatable, and chemically balanced, thousands of households and businesses rely on Reverse Osmosis water purifiers. However, an RO purifier is only as effective as the physical and chemical condition of its filter cartridges. Over time, spun sediment pre-filters, activated carbon blocks, TFC Reverse Osmosis membranes, UV lamps, and post-carbon mineralizers become clogged with mud, rust particles, bio-film, chlorine residuals, and scale deposits. Scheduling timely <strong>RO Filter Replacement in Hyderabad</strong> with certified technicians is the single most important step in protecting your family from waterborne contaminants.
+              To ensure that drinking water remains completely safe, palatable, and chemically balanced, thousands of households and businesses rely on Reverse Osmosis water purifiers. However, an RO purifier is only as effective as the physical and chemical condition of its filter cartridges. Over time, spun sediment pre-filters, activated carbon blocks, TFC Reverse Osmosis membranes, UV lamps, and post-carbon mineralizers become clogged with mud, rust particles, bio-film, chlorine residuals, and scale deposits. Scheduling timely <strong>RO Filter Replacement in Hyderabad</strong> with experienced technicians is the single most important step in protecting your family from waterborne contaminants.
             </p>
 
             <div className="my-8 bg-blue-50/60 p-6 sm:p-8 rounded-2xl border border-blue-100 space-y-4">
@@ -386,7 +386,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
                   <Clock className="w-5 h-5 text-purple-600" /> Fast Same-Day Doorstep Service Across Hyderabad
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  At Rainbow Aquafresh Systems, our mobile <strong>RO Technician Hyderabad</strong> team carries factory-sealed genuine spare parts for all major brands. Whether you need an emergency <strong>Water Purifier Filter Replacement</strong>, an <strong>RO Membrane Replacement Hyderabad</strong>, or full <strong>RO Service Hyderabad</strong>, we arrive within 2 hours.
+                  At Rainbow Aquafresh Systems, our mobile <strong>RO Technician Hyderabad</strong> team carries factory-sealed genuine spare parts for all major brands. Whether you need an emergency <strong>Water Purifier Filter Replacement</strong>, an <strong>RO Membrane Replacement Hyderabad</strong>, or full <strong>RO Service Hyderabad</strong>, we arrive subject to technician availability.
                 </p>
               </div>
             </div>
@@ -713,7 +713,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
 
             <div className="bg-slate-800/70 p-6 rounded-2xl border border-slate-700 space-y-2">
               <ThumbsUp className="w-8 h-8 text-purple-400" />
-              <h3 className="text-lg font-bold text-white">1300+ Happy Customers</h3>
+              <h3 className="text-lg font-bold text-white">1300+ Customer Segments</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Consistently rated 5-stars for quick response, polite behavior, digital TDS testing, and clean service execution.
               </p>
@@ -768,7 +768,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span className="w-8 h-8 rounded-full bg-blue-600 text-white font-extrabold flex items-center justify-center text-sm mb-3">2</span>
               <h3 className="text-base font-extrabold text-slate-900">Step 2: Technician Arrival</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our certified technician arrives at your doorstep on time, equipped with background verification badges and sanitization protocols.
+                Our experienced technician arrives at your doorstep on time, equipped with background verification badges and sanitization protocols.
               </p>
             </div>
 
@@ -959,7 +959,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
                 {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-amber-400" />)}
               </div>
               <p className="text-xs text-slate-600 leading-relaxed italic">
-                "I called Rainbow Aquafresh for RO filter replacement at my flat in Gachibowli. Technician reached within 90 minutes with genuine Filmtec membrane and sediment filters. Water taste improved instantly and TDS was adjusted to 90 ppm. Highly recommended!"
+                "I called Rainbow Aquafresh for RO filter replacement at my flat in Gachibowli. Technician reached subject to technician availability with genuine Filmtec membrane and sediment filters. Water taste improved instantly and TDS was adjusted to 90 ppm. Highly recommended!"
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
                 <span className="font-extrabold text-slate-900">Srinivas Rao</span>
@@ -1140,7 +1140,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span>Service Hours & Website</span>
             </div>
             <p className="text-xs text-slate-600 leading-relaxed font-normal">
-              Working Hours: Monday – Sunday (8:00 AM – 9:00 PM)<br />
+              Working Hours: Monday – Sunday (6:00 AM – 9:00 PM)<br />
               Official Website: <a href="https://www.rainbowafs.com" target="_blank" rel="noreferrer" className="text-blue-600 font-bold hover:underline">www.rainbowafs.com</a><br />
               Emergency Response: 2 Hours Doorstep
             </p>

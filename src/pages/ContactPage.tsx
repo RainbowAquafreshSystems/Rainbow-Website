@@ -53,10 +53,10 @@ export const ContactPage: React.FC = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-blue-600/30 transition transform hover:-translate-y-0.5"
             >
-              <Phone className="w-5 h-5" /> Direct Helpline: +91 8885556965
+              <Phone className="w-5 h-5" /> Primary Helpline: +91 8341256965
             </a>
             <a
               href={`https://wa.me/918885556965?text=${encodeURIComponent('Hi Rainbow Aquafresh Systems, I want to book RO service in Hyderabad.')}`}
@@ -87,7 +87,7 @@ export const ContactPage: React.FC = () => {
                   <h3 className="font-bold text-slate-900 text-sm">Canonical Address</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-1">
                     <strong>Rainbow Aquafresh Systems</strong><br />
-                    16-10-27/109, 37-2RT, MCH Colony, Old Malakpet,<br />
+                    16-10-27/109, MCH Colony, Malakpet,<br />
                     Hyderabad, Telangana 500036
                   </p>
                 </div>
@@ -100,8 +100,8 @@ export const ContactPage: React.FC = () => {
                 <div>
                   <h3 className="font-bold text-slate-900 text-sm">Telephone Numbers</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-1 space-y-1">
-                    <a href="tel:+918885556965" className="block text-blue-600 font-bold hover:underline">📞 +91 8885556965</a>
                     <a href="tel:+918341256965" className="block text-blue-600 font-bold hover:underline">📞 +91 8341256965</a>
+                    <a href="tel:+918885556965" className="block text-blue-600 font-bold hover:underline">📞 +91 8885556965</a>
                   </p>
                 </div>
               </div>
@@ -204,11 +204,11 @@ export const ContactPage: React.FC = () => {
                       onChange={(e) => setService(e.target.value)}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:bg-white transition font-medium"
                     >
-                      <option value="RO Repair & Service">RO Repair & Service (₹150 Diagnostic)</option>
+                      <option value="RO Repair & Service">RO Repair & Service (₹300 Diagnostic)</option>
                       <option value="New Purifier Purchase">New Purifier Purchase & Demo</option>
                       <option value="RO Installation / Shifting">RO Installation / Re-Installation</option>
                       <option value="AMC Plan Enrollment">RO AMC Plan Enrollment</option>
-                      <option value="Commercial RO Plant">Commercial RO Plant (25 LPH - 2000 LPH)</option>
+                      <option value="Commercial RO Plant">Commercial RO Plant (100–10,000 LPH)</option>
                       <option value="Spare Parts & Membranes">Spare Membranes / Booster Pumps</option>
                     </select>
                   </div>

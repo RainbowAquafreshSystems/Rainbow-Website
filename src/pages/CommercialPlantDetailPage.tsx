@@ -31,7 +31,7 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
     slug: `commercial-ro-plant-${plantKey}-hyderabad`,
     title: `${plantKey.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())} in Hyderabad`,
     shortTitle: plantKey.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
-    capacityRange: "50 LPH to 2000 LPH",
+    capacityRange: "100–10,000 LPH",
     badge: "Turnkey Skid-Mounted Systems",
     description: "Rainbow Aquafresh Systems engineers, manufactures, and installs high-capacity commercial reverse osmosis plants across Hyderabad.",
     applications: [

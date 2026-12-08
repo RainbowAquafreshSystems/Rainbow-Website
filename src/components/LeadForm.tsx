@@ -177,12 +177,12 @@ export const LeadForm: React.FC<LeadFormProps> = ({
                 onChange={(e) => setService(e.target.value)}
                 className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 font-medium focus:outline-none focus:ring-2 focus:ring-blue-600 focus:bg-white transition"
               >
-                <option value="RO Repair & Service">RO Repair & General Service (₹150 Diagnostic)</option>
+                <option value="RO Repair & Service">RO Repair & General Service (₹300 Diagnostic)</option>
                 <option value="RO Filter Replacement">RO Filter & Membrane Replacement</option>
                 <option value="New Purifier Purchase">Buy New RO Water Purifier</option>
                 <option value="RO Installation / Shifting">RO Installation / Re-Installation</option>
                 <option value="RO AMC Maintenance">RO AMC Annual Maintenance Contract</option>
-                <option value="Commercial RO Plant">Commercial RO Plant (25 - 2000 LPH)</option>
+                <option value="Commercial RO Plant">Commercial RO Plant (100–10,000 LPH)</option>
               </select>
             </div>
 

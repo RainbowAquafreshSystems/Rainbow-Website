@@ -574,7 +574,7 @@ export default function App() {
 
     // Pure modal success feedback
     setGeneralContactForm({ name: '', mobile: '', email: '', message: '' });
-    alert('Thank you for contacting Rainbow Aquafresh! Our Hyderabad team is already processing your message and will call you within 2 hours.');
+    alert('Thank you for contacting Rainbow Aquafresh! Our Hyderabad team is already processing your message and will call you subject to technician availability.');
   };
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
@@ -821,9 +821,9 @@ export default function App() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <h4 className="font-extrabold text-slate-900 text-base">Same Day Service</h4>
-                  <p className="text-xs text-slate-500 leading-relaxed font-normal">Quick site assessment and immediate resolution. Most household repair works completed within 2 hours of arrival.</p>
+                  <p className="text-xs text-slate-500 leading-relaxed font-normal">Quick site assessment and immediate resolution. Most household repair works completed after diagnosis and subject to parts availability.</p>
                 </div>
-                <span className="text-[10px] uppercase font-bold text-blue-600 mt-5 tracking-wider font-mono">2-Hour Target</span>
+                <span className="text-[10px] uppercase font-bold text-blue-600 mt-5 tracking-wider font-mono">Contact to schedule</span>
               </div>
 
               <div className="bg-white p-7 rounded-3xl border border-blue-50/80 shadow-md shadow-blue-900/5 flex flex-col justify-between hover:shadow-xl hover:shadow-blue-900/10 hover:border-blue-100 transition-all cursor-default">
@@ -919,7 +919,7 @@ export default function App() {
                 <div className="bg-blue-50/50 p-6 rounded-2xl border border-blue-100 space-y-2">
                   <h4 className="font-extrabold text-blue-900 text-base">Same-Day Doorstep Service & Diagnostic Repairs</h4>
                   <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                    If your water purifier suffers from reduced water flow, continuous wastewater discharge, abnormal booster pump noise, power supply adapter trip, or taste variations, our certified technicians arrive within 2 hours across Malakpet, Dilsukhnagar, LB Nagar, Jubilee Hills, Secunderabad, and surrounding areas. We stock 100% genuine spares including 100GPD copper booster pumps, Food-Grade ABS filter housings, and USA Filmtec membranes.
+                    If your water purifier suffers from reduced water flow, continuous wastewater discharge, abnormal booster pump noise, power supply adapter trip, or taste variations, our experienced technicians arrive subject to technician availability across Malakpet, Dilsukhnagar, LB Nagar, Jubilee Hills, Secunderabad, and surrounding areas. We stock 100% genuine spares including 100GPD copper booster pumps, Food-Grade ABS filter housings, and USA Filmtec membranes.
                   </p>
                 </div>
               </div>
@@ -927,7 +927,7 @@ export default function App() {
               <div className="pt-2 border-t border-slate-100 space-y-2">
                 <h4 className="font-extrabold text-slate-900 text-base">Annual Maintenance Contracts (AMC) & Commercial Solutions</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  To guarantee year-round access to pure water, Rainbow Aquafresh Systems offers comprehensive Annual Maintenance Contracts (AMC). Our plans cover scheduled preventative servicing visits, quarterly filter cartridge replacement, free emergency breakdown calls, and zero hidden service charges. For educational institutions, hostels, restaurants, offices, and apartment complexes, we engineer turnkey Commercial RO Plants from 25 LPH to 2000 LPH with stainless steel skids and automated backwash valves.
+                  To guarantee year-round access to pure water, Rainbow Aquafresh Systems offers comprehensive Annual Maintenance Contracts (AMC). Our plans cover scheduled preventative servicing visits, quarterly filter cartridge replacement, free emergency breakdown calls, and zero hidden service charges. For educational institutions, hostels, restaurants, offices, and apartment complexes, we engineer turnkey Commercial RO Plants from 100–10,000 LPH with stainless steel skids and automated backwash valves.
                 </p>
               </div>
             </div>

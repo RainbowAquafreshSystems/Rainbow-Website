@@ -32,7 +32,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
             RO Water Purifiers, Commercial Plants & Spare Parts in Hyderabad
           </h1>
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8 font-normal">
-            Explore our complete range of 100% genuine domestic water purifiers, industrial skid-mounted commercial RO systems, heavy-duty copper booster pumps, high-rejection TFC membranes, and certified field technicians.
+            Explore our complete range of 100% genuine domestic water purifiers, industrial skid-mounted commercial RO systems, heavy-duty copper booster pumps, high-rejection TFC membranes, and experienced field technicians.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
@@ -191,7 +191,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
             <span className="text-blue-600 font-bold text-xs uppercase tracking-wider font-mono">Heavy Duty Institutional Systems ({COMMERCIAL_CAPACITIES.length} Capacities)</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">2. Commercial & Industrial RO Water Plants</h2>
             <p className="text-slate-600 text-sm mt-2 max-w-3xl">
-              Turnkey manufacturing, assembly, and maintenance of stainless steel and FRP skid commercial RO plants from 25 LPH to 2000 LPH for schools, hospitals, corporate tech parks, restaurants, and apartment complexes.
+              Turnkey manufacturing, assembly, and maintenance of stainless steel and FRP skid commercial RO plants from 100–10,000 LPH for schools, hospitals, corporate tech parks, restaurants, and apartment complexes.
             </p>
           </div>
 

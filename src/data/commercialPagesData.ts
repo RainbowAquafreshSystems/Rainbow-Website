@@ -14,9 +14,9 @@ export interface CommercialPlantData {
 export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
   "commercial-ro-plant-installation": {
     slug: "commercial-ro-plant-installation-hyderabad",
-    title: "Commercial RO Plant Installation in Hyderabad (50 to 2000 LPH)",
+    title: "Commercial RO Plant Installation in Hyderabad (100–10,000 LPH)",
     shortTitle: "Commercial RO Installation",
-    capacityRange: "50 LPH to 2000 LPH",
+    capacityRange: "100–10,000 LPH",
     badge: "Turnkey Skid-Mounted Engineering",
     description: "Rainbow Aquafresh Systems manufactures, customizes, and installs heavy-duty commercial reverse osmosis plants across Hyderabad. Featuring SS-304 stainless steel or FRP skids, high-pressure vertical multistage pumps, multi-port sand/carbon media filtration, and automated PLC panels for commercial establishments.",
     applications: [
