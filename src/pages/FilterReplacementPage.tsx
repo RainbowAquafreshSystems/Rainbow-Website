@@ -71,11 +71,11 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     },
     {
       q: "Do you use 100% genuine and original RO filters?",
-      a: "Yes, Rainbow Aquafresh Systems uses 100% factory-sealed, food-grade ABS filter housings, NSF-certified high-rejection TFC RO membranes (such as USA Filmtec & DuPont technology), and genuine activated carbon blocks to ensure maximum health and purity."
+      a: "Yes, Rainbow Aquafresh Systems uses 100% factory-sealed, food-grade ABS filter housings,  high-rejection TFC RO membranes (such as USA Filmtec & DuPont technology), and genuine activated carbon blocks to ensure maximum health and purity."
     },
     {
       q: "Do you provide same-day doorstep RO service in Hyderabad?",
-      a: "Yes! We offer 2-hour doorstep response for RO filter replacement across all major Hyderabad corridors including Malakpet, Dilsukhnagar, LB Nagar, Jubilee Hills, Gachibowli, Hitec City, Kukatpally, Miyapur, Kondapur, Secunderabad, and surrounding areas."
+      a: "Contact us to confirm technician availability and arrange a visit in Hyderabad."
     },
     {
       q: "Which water purifier brands do you service and repair?",
@@ -140,7 +140,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner.jpg",
     "@id": "https://www.rainbowafs.com/#organization",
     "url": "https://www.rainbowafs.com/ro-filter-replacement-hyderabad",
-    "telephone": "+91-8885556965",
+    "telephone": "+918885556965",
     "priceRange": "₹350 - ₹2500",
     "address": {
       "@type": "PostalAddress",
@@ -166,7 +166,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "sameAs": [
@@ -240,7 +240,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
                 </div>
                 <div className="bg-white/80 p-3 rounded-xl border border-blue-100 flex items-center gap-2 shadow-2xs">
                   <Clock className="w-4 h-4 text-blue-600 shrink-0" />
-                  <span>2-Hour Doorstep Service</span>
+                  <span>Doorstep service by appointment</span>
                 </div>
                 <div className="bg-white/80 p-3 rounded-xl border border-blue-100 flex items-center gap-2 shadow-2xs">
                   <Droplets className="w-4 h-4 text-cyan-600 shrink-0" />
@@ -295,7 +295,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
                 <div className="p-4 bg-blue-50/70 rounded-xl mt-3 flex items-center justify-between text-xs font-bold text-blue-900 border border-blue-100">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-5 h-5 text-blue-600" />
-                    <span>Certified Technician Visit</span>
+                    <span>Technician Visit</span>
                   </div>
                   <span className="text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-md text-[11px]">Active in Hyderabad</span>
                 </div>
@@ -322,7 +322,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
             </p>
 
             <p>
-              To ensure that drinking water remains completely safe, palatable, and chemically balanced, thousands of households and businesses rely on Reverse Osmosis water purifiers. However, an RO purifier is only as effective as the physical and chemical condition of its filter cartridges. Over time, spun sediment pre-filters, activated carbon blocks, TFC Reverse Osmosis membranes, UV lamps, and post-carbon mineralizers become clogged with mud, rust particles, bio-film, chlorine residuals, and scale deposits. Scheduling timely <strong>RO Filter Replacement in Hyderabad</strong> with certified technicians is the single most important step in protecting your family from waterborne contaminants.
+              To ensure that drinking water remains completely safe, palatable, and chemically balanced, thousands of households and businesses rely on Reverse Osmosis water purifiers. However, an RO purifier is only as effective as the physical and chemical condition of its filter cartridges. Over time, spun sediment pre-filters, activated carbon blocks, TFC Reverse Osmosis membranes, UV lamps, and post-carbon mineralizers become clogged with mud, rust particles, bio-film, chlorine residuals, and scale deposits. Scheduling timely <strong>RO Filter Replacement in Hyderabad</strong> with experienced technicians is the single most important step in protecting your family from waterborne contaminants.
             </p>
 
             <div className="my-8 bg-blue-50/60 p-6 sm:p-8 rounded-2xl border border-blue-100 space-y-4">
@@ -356,7 +356,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
               <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
                 <h4 className="font-extrabold text-slate-900 text-base flex items-center gap-2">
-                  <Droplets className="w-5 h-5 text-blue-600" /> Guaranteed Safe Drinking Water & Taste Enhancement
+                  <Droplets className="w-5 h-5 text-blue-600" /> Filter inspection and replacement
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Clogged or exhausted filters allow microscopic dissolved impurities, pesticides, and organic foul odors to pass into your drinking vessel. Replacing your water purifier cartridges restores 99.9% filtration efficiency, delivering sweet, odor-free, crystal-clear water every time you fill a glass.
@@ -383,10 +383,10 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
 
               <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
                 <h4 className="font-extrabold text-slate-900 text-base flex items-center gap-2">
-                  <Clock className="w-5 h-5 text-purple-600" /> Fast Same-Day Doorstep Service Across Hyderabad
+                  <Clock className="w-5 h-5 text-purple-600" /> Fast Doorstep service by appointment Across Hyderabad
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  At Rainbow Aquafresh Systems, our mobile <strong>RO Technician Hyderabad</strong> team carries factory-sealed genuine spare parts for all major brands. Whether you need an emergency <strong>Water Purifier Filter Replacement</strong>, an <strong>RO Membrane Replacement Hyderabad</strong>, or full <strong>RO Service Hyderabad</strong>, we arrive within 2 hours.
+                  At Rainbow Aquafresh Systems, our mobile <strong>RO Technician Hyderabad</strong> team carries factory-sealed genuine spare parts for all major brands. Whether you need an emergency <strong>Water Purifier Filter Replacement</strong>, an <strong>RO Membrane Replacement Hyderabad</strong>, or full <strong>RO Service Hyderabad</strong>, we arrive subject to technician availability.
                 </p>
               </div>
             </div>
@@ -681,7 +681,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
 
             <div className="bg-slate-800/70 p-6 rounded-2xl border border-slate-700 space-y-2">
               <ShieldCheck className="w-8 h-8 text-emerald-400" />
-              <h3 className="text-lg font-bold text-white">Certified Technicians</h3>
+              <h3 className="text-lg font-bold text-white">Service Technicians</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Our background-verified field engineers are rigorously trained on all domestic and commercial RO models.
               </p>
@@ -697,9 +697,9 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
 
             <div className="bg-slate-800/70 p-6 rounded-2xl border border-slate-700 space-y-2">
               <Clock className="w-8 h-8 text-amber-400" />
-              <h3 className="text-lg font-bold text-white">Same-Day Doorstep Service</h3>
+              <h3 className="text-lg font-bold text-white">Doorstep service by appointment</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Rapid 2-hour technician arrival across all Greater Hyderabad zones with fully equipped mobile service kits.
+                Technician visits across Hyderabad are subject to availability.
               </p>
             </div>
 
@@ -713,7 +713,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
 
             <div className="bg-slate-800/70 p-6 rounded-2xl border border-slate-700 space-y-2">
               <ThumbsUp className="w-8 h-8 text-purple-400" />
-              <h3 className="text-lg font-bold text-white">1300+ Happy Customers</h3>
+              <h3 className="text-lg font-bold text-white">1300+ Customer Segments</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Consistently rated 5-stars for quick response, polite behavior, digital TDS testing, and clean service execution.
               </p>
@@ -760,7 +760,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span className="w-8 h-8 rounded-full bg-blue-600 text-white font-extrabold flex items-center justify-center text-sm mb-3">1</span>
               <h3 className="text-base font-extrabold text-slate-900">Step 1: Book Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Schedule your appointment online or call +91 8885556965 to choose a convenient 2-hour arrival window anywhere in Hyderabad.
+                Schedule your appointment online or call +91 8885556965 to discuss a convenient appointment anywhere in Hyderabad.
               </p>
             </div>
 
@@ -768,7 +768,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span className="w-8 h-8 rounded-full bg-blue-600 text-white font-extrabold flex items-center justify-center text-sm mb-3">2</span>
               <h3 className="text-base font-extrabold text-slate-900">Step 2: Technician Arrival</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our certified technician arrives at your doorstep on time, equipped with background verification badges and sanitization protocols.
+                Our experienced technician arrives at your doorstep on time, equipped with background verification badges and sanitization protocols.
               </p>
             </div>
 
@@ -959,7 +959,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
                 {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-amber-400" />)}
               </div>
               <p className="text-xs text-slate-600 leading-relaxed italic">
-                "I called Rainbow Aquafresh for RO filter replacement at my flat in Gachibowli. Technician reached within 90 minutes with genuine Filmtec membrane and sediment filters. Water taste improved instantly and TDS was adjusted to 90 ppm. Highly recommended!"
+                "I called Rainbow Aquafresh for RO filter replacement at my flat in Gachibowli. Technician reached subject to technician availability with genuine Filmtec membrane and sediment filters. Water taste improved instantly and TDS was adjusted to 90 ppm. Highly recommended!"
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
                 <span className="font-extrabold text-slate-900">Srinivas Rao</span>
@@ -1072,12 +1072,12 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
         {/* 12. CALL TO ACTION SECTION */}
         <section className="bg-gradient-to-r from-blue-600 via-sky-600 to-blue-700 text-white p-8 sm:p-12 rounded-3xl shadow-xl text-center space-y-6 relative overflow-hidden">
           <div className="max-w-3xl mx-auto space-y-3 relative z-10">
-            <span className="bg-white/20 text-white text-xs font-black uppercase px-3.5 py-1.5 rounded-full font-mono">SAME-DAY HOME SERVICE</span>
+            <span className="bg-white/20 text-white text-xs font-black uppercase px-3.5 py-1.5 rounded-full font-mono">HOME SERVICE BY APPOINTMENT</span>
             <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
               Need RO Filter Replacement Today in Hyderabad?
             </h2>
             <p className="text-sky-100 text-sm leading-relaxed">
-              Call Rainbow Aquafresh Systems now for instant 2-hour doorstep service, genuine spare parts, and digital TDS calibration across all Hyderabad localities!
+              Call Rainbow Aquafresh Systems now for doorstep service enquiries, genuine spare parts, and digital TDS calibration across all Hyderabad localities!
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 pt-4">
@@ -1140,9 +1140,9 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span>Service Hours & Website</span>
             </div>
             <p className="text-xs text-slate-600 leading-relaxed font-normal">
-              Working Hours: Monday – Sunday (8:00 AM – 9:00 PM)<br />
+              Working Hours: Monday – Sunday (6:00 AM – 9:00 PM)<br />
               Official Website: <a href="https://www.rainbowafs.com" target="_blank" rel="noreferrer" className="text-blue-600 font-bold hover:underline">www.rainbowafs.com</a><br />
-              Emergency Response: 2 Hours Doorstep
+              Service appointments subject to availability
             </p>
           </div>
         </section>

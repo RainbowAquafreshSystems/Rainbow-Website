@@ -446,7 +446,7 @@ export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
     keyTakeaways: [
       "Always ask for brand certificates and warranties on RO membranes.",
       "Beware of cheap ₹500 duplicate membranes with zero salt rejection.",
-      "Annual AMC packages starting at ₹1,999 include all major filter changes."
+      "Ask which filter changes are included in the AMC quotation."
     ],
     relatedSlugs: [
       "why-annual-ro-amc-is-important",
@@ -482,25 +482,25 @@ export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
   },
   "why-annual-ro-amc-is-important": {
     slug: "why-annual-ro-amc-is-important",
-    title: "Why an Annual RO AMC Saves You Up to 40% on Maintenance Costs",
+    title: "How to Evaluate an Annual RO AMC",
     category: "Cost & Value",
     readTime: "5 min read",
     publishDate: "August 2026",
-    excerpt: "Compare on-demand repair costs with structured Annual Maintenance Contracts (AMC). Ensure uninterrupted clean drinking water for your family.",
+    excerpt: "Compare on-demand repair costs with annual maintenance contracts and confirm the scope before enrollment.",
     contentParagraphs: [
       {
         heading: "On-Demand Repairs vs. Structured AMC",
         text: "Waiting for your purifier to break down before calling a technician often leads to emergency service charges, spoiled membranes, and days without clean drinking water."
       },
       {
-        heading: "Financial & Health Benefits of an AMC",
-        text: "1) Cost Savings: Comprehensive AMC saves up to 40% compared to purchasing individual filters and paying separate visit fees. 2) Scheduled Proactive Visits: Technicians replace filters before they clog. 3) Free Emergency Calls: Zero labor charge for sudden leaks or pump glitches. 4) Guaranteed Genuine Spares with warranty."
+        heading: "Planning maintenance costs",
+        text: "Compare the quoted annual cost with expected service and replacement expenses. Confirm visit frequency, covered parts, labour and exclusions."
       }
     ],
     keyTakeaways: [
-      "An AMC pays for itself with just 2 filter changes and 1 service visit.",
-      "Comprehensive plans cover expensive parts like membranes and booster pumps.",
-      "Enjoy 365 days of guaranteed clean, pure drinking water."
+      "Compare the cost of an AMC with expected individual service visits.",
+      "Check whether membranes and booster pumps are included.",
+      "Schedule maintenance based on your system and source water."
     ],
     relatedSlugs: [
       "complete-ro-filter-replacement-cost-guide",
@@ -525,7 +525,7 @@ export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
       }
     ],
     keyTakeaways: [
-      "Choose certified service providers with a physical office and local presence.",
+      "Choose experienced service providers with a physical office and local presence.",
       "Demand on-the-spot digital TDS meter verification.",
       "Rainbow Aquafresh Systems has delivered trusted service in Hyderabad since 2004."
     ],

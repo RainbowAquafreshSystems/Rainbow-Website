@@ -154,7 +154,7 @@ export const BlogArticlePage: React.FC<BlogArticlePageProps> = ({ articleKey }) 
                   <span>Hyderabad RO Service Hub</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
-                <p className="text-xs text-slate-600 mt-1">Doorstep 90-min multi-brand service across all 30+ Hyderabad zones.</p>
+                <p className="text-xs text-slate-600 mt-1">Doorstep multi-brand service across all 30+ Hyderabad zones.</p>
               </a>
               <a
                 href="/ro-filter-replacement-hyderabad"

@@ -45,7 +45,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Post-carbon, mineral cartridge balance and taste verification"
     ],
     pricingRange: "₹1,400 - ₹2,400 (Includes Membrane + Fitting)",
-    warranty: "6 to 12 Months Replacement Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     overviewParagraphs: [
       "The Reverse Osmosis (RO) membrane is the biological and chemical purification heart of your water purifier. Operating at a microscopic porosity of 0.0001 microns (0.1 nanometers), the thin-film composite (TFC) polyamide sheet eliminates up to 99% of dissolved salts, toxic heavy metals (lead, arsenic, mercury, fluoride), industrial chemicals, micro-plastics, and pathogenic microorganisms.",
       "In Greater Hyderabad, deep borewell groundwater in neighborhoods like Kukatpally, Gachibowli, Miyapur, LB Nagar, Dilsukhnagar, and Manikonda frequently exceeds 1,200 to 2,500 PPM TDS with severe calcium and magnesium hardness. Over 18 to 36 months of continuous operation, hard mineral scale, silica, and bio-foulants crystallize inside the tightly wound membrane spirals. This causes purified water output to reduce to an agonizing drip while wastewater drains non-stop into the sink.",
@@ -113,7 +113,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Vibration dampening rubber pad fitting"
     ],
     pricingRange: "₹1,200 - ₹2,200",
-    warranty: "1 Year Comprehensive Motor Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why is my RO pump making loud noise?", answer: "Loud noise is caused by worn bearings, scale buildup in the pump head, or trapped airlock bubbles. We repair or replace the diaphragm head on-site." }
     ],
@@ -143,7 +143,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Overload and short-circuit safety testing"
     ],
     pricingRange: "₹450 - ₹950",
-    warranty: "6 Months Replacement Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why did my RO power supply stop working?", answer: "Voltage spikes, loose wall sockets, or pump overload can blow the internal SMPS fuse and rectifier. We replace it with a surge-resistant industrial adapter." }
     ],
@@ -172,7 +172,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Display touch panel responsiveness check"
     ],
     pricingRange: "₹650 - ₹1,800",
-    warranty: "6 Months Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Can smart digital RO boards be repaired instead of replaced?", answer: "Yes, minor sensor faults and relay issues can be repaired on-site; damaged main microcontrollers are replaced with original brand boards." }
     ],
@@ -201,7 +201,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Leak-tight silicone O-ring sealing on UV barrel"
     ],
     pricingRange: "₹450 - ₹950",
-    warranty: "6 Months Warranty",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "How often should UV lamp be changed?", answer: "Even if the lamp still emits blue light, germicidal UV-C intensity degrades after 12 months (approx 8,000 hours). Annual replacement is recommended." }
     ],
@@ -229,8 +229,8 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Active Bio-Alkaline copper post-filter balance",
       "Taste verification and pH strip test (optimal 7.2–8.0 pH)"
     ],
-    pricingRange: "₹299 - ₹650",
-    warranty: "30 Days Taste & TDS Guarantee",
+    pricingRange: "₹300 - ₹650",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "What is the healthiest TDS level for drinking water?", answer: "WHO and BIS standards recommend a TDS between 80 mg/L and 150 mg/L for optimal taste, hydration, and mineral absorption." }
     ],
@@ -244,7 +244,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
     title: "RO Water Leakage Repair Service Hyderabad",
     shortTitle: "Water Leakage Repair",
     category: "component-repair",
-    badge: "Same-Day Emergency Response",
+    badge: "Service subject to availability",
     description: "Internal and external water leaks can damage kitchen cabinets, short-circuit electronic adapters, and waste hundreds of liters of water. We carry heavy-duty food-grade push-fit connectors, pressure regulators, and replacement bowls to stop leaks permanently.",
     symptoms: [
       "Water pooling on kitchen counter or under-sink cabinet",
@@ -259,7 +259,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Solenoid valve auto shut-off verification"
     ],
     pricingRange: "₹250 - ₹650",
-    warranty: "90 Days Leak-Free Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why is reject water flowing even when the purifier is switched off?", answer: "This happens when the Solenoid Valve (SV) gets stuck in the open position. Replacing the 24V SV stops the continuous drain flow." }
     ],
@@ -289,10 +289,10 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "SMPS voltage & electrical wiring audit",
       "Storage tank sanitization & float valve check"
     ],
-    pricingRange: "₹299 (Complete Checkup)",
-    warranty: "30 Days Service Guarantee",
+    pricingRange: "₹300 (Complete Checkup)",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
-      { question: "How long does a complete RO maintenance visit take?", answer: "Our certified technician completes the full 12-point inspection, sanitization, and calibration in approximately 30 to 45 minutes." }
+      { question: "How long does a complete RO maintenance visit take?", answer: "Our experienced technician completes the full 12-point inspection, sanitization, and calibration in approximately 30 to 45 minutes." }
     ],
     relatedServices: [
       { name: "RO AMC Plans", slug: "/ro-amc-service" },
@@ -320,7 +320,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Fresh mineral balance and microbial test"
     ],
     pricingRange: "₹350 - ₹550",
-    warranty: "100% Odor-Free Guarantee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Is chemical used in tank cleaning safe for children?", answer: "Yes, we strictly use 100% certified food-grade, non-toxic sanitizing agents that leave zero residual chemicals or odor." }
     ],
@@ -350,7 +350,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Full startup pressure and leak testing"
     ],
     pricingRange: "₹450 - ₹850 (Uninstallation + Reinstallation)",
-    warranty: "Installation Guarantee Included",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Do you provide extra piping and plumbing fittings during shifting?", answer: "Yes, our technicians carry extra 1/4-inch and 3/8-inch food-grade pipes, diverter valves, Teflon tape, and heavy-duty wall anchors." }
     ],
@@ -382,13 +382,13 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Booster pump pressure test (60–100 PSI) and leak-free elbow replacement",
       "Digital TDS controller calibration for optimum taste and healthy minerals"
     ],
-    pricingRange: "₹299 Inspection Fee (Waived on Repair) | Transparent Spare Rates",
-    warranty: "6 to 12 Months Warranty on Parts",
+    pricingRange: "₹300 Inspection Fee | Transparent Spare Rates",
+    warranty: "applicable product-specific warranty terms on Parts",
     disclaimer: "Independent Service Provider Notice: Rainbow Aquafresh Systems is an independent multi-brand water purifier sales and service provider. We are not an authorized franchisee or official service center of Kent RO Systems Ltd. All product names, logos, and trademarks (such as 'Kent') are the property of their respective owners and are used here solely for descriptive and identification purposes.",
     overviewParagraphs: [
       "Rainbow Aquafresh Systems provides specialized, independent doorstep repair, scheduled servicing, and genuine spare replacement for all Kent RO domestic and commercial water purifiers across Greater Hyderabad. With more than two decades of dedicated water engineering experience, our technicians understand the unique micro-controller electronics, booster pump tolerances, and multi-stage mineral RO configurations inside Kent systems.",
       "Kent water purifiers are equipped with micro-controller PCBs designed to alert users through audio-visual beeps. Continuous 2 beeps indicate a UV fail alarm (UV lamp or ballast failure), while 4 beeps indicate a filter change alarm triggered by the programmed operational timer. Our technicians carry specialized PCB diagnostic tools to identify electronic versus physical faults, replace exhausted filters, and reset alarm timers correctly.",
-      "Whether your Kent purifier is vibrating loudly, leaking from push-fit internal elbows, failing to power on, delivering slow water flow, or producing water with high TDS or unpleasant taste, our mobile service units reach your home within 60 to 90 minutes. We provide upfront, transparent quotations before starting any work."
+      "Whether your Kent purifier is vibrating loudly, leaking from push-fit internal elbows, failing to power on, delivering slow water flow, or producing water with high TDS or unpleasant taste, our mobile service units reach your home subject to technician availability. We provide upfront, transparent quotations before starting any work."
     ],
     brandsOrModels: [
       "Kent Grand+", "Kent Grand Star", "Kent Prime+", "Kent Prime TC", "Kent Pearl", "Kent Pearl Star",
@@ -401,7 +401,7 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       { title: "High-Rejection Membrane Installation", desc: "Genuine 75 GPD and 100 GPD TFC RO membranes with up to 95% salt rejection for Hyderabad borewell and municipal supplies." },
       { title: "Booster Pump Pressure & Leak Repair", desc: "High-pressure pump diagnostics (70–110 PSI), pump head diaphragm replacement, and elimination of vibration noise." },
       { title: "TDS Controller Valve Calibration", desc: "Precision calibration of the patented Kent Mineral RO TDS controller valve to keep pure water TDS in the healthy 80–150 PPM zone." },
-      { title: "Doorstep 60–90 Min Dispatch", desc: "Technicians deployed throughout East, West, North, and South Hyderabad carrying all required spares and test meters." }
+      { title: "Doorstep availability-based Dispatch", desc: "Technicians deployed throughout East, West, North, and South Hyderabad carrying all required spares and test meters." }
     ],
     troubleshootingGuide: [
       { problem: "Kent RO beeping 2 times continuously", causes: "UV fail alarm: UV germicidal tube blown, quartz sleeve fouled, or UV ballast SMPS circuit damaged", solution: "Test ballast output voltage, replace 11W UV lamp, clean quartz glass sleeve, and reset PCB" },
@@ -412,12 +412,12 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       { problem: "Water leaking inside Kent body / base", causes: "Cracked push-fit quick-connect elbow, loose auto-cutoff valve, or damaged tubing", solution: "Pressure leak check, replace faulty push-fit fittings with food-grade locking clips" }
     ],
     priceTable: [
-      { item: "Doorstep Inspection & Diagnostic", price: "₹299 (Waived on Repair)", description: "Full electronic and water flow diagnostic, TDS audit, and upfront repair quote." },
+      { item: "Doorstep Inspection & Diagnostic", price: "₹300", description: "Full electronic and water flow diagnostic, TDS audit, and upfront repair quote." },
       { item: "Kent Filter Change Kit (Sediment + Pre-Carbon)", price: "₹750 – ₹1,100", description: "Genuine compatible inline filters + pre-filter candle + PCB alarm reset." },
       { item: "Genuine Kent RO Membrane Replacement", price: "₹1,400 – ₹2,200", description: "75/80/100 GPD high-rejection TFC membrane with housing chemical sanitization." },
       { item: "Kent UV Lamp & Ballast Replacement", price: "₹650 – ₹1,200", description: "11W Phillips/Osram germicidal UV tube + electronic ballast with UV alarm reset." },
       { item: "Booster Pump Repair / Replacement", price: "₹1,200 – ₹2,200", description: "Heavy-duty 24V copper booster pump replacement or diaphragm repair with 1-year warranty." },
-      { item: "Kent Annual Maintenance Contract (AMC)", price: "₹1,999 – ₹2,999/yr", description: "Includes 3-4 visits, free filter changes, free membrane (Gold), and zero repair charges." }
+      { item: "Kent Annual Maintenance Contract (AMC)", price: "Request quote", description: "Confirm visit schedules, parts coverage and exclusions before enrollment." }
     ],
     coverageAreas: [
       "Malakpet", "Dilsukhnagar", "LB Nagar", "Kothapet", "Kukatpally", "Gachibowli", "Miyapur",
@@ -428,9 +428,9 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       { question: "Why is my Kent RO purifier beeping continuously?", answer: "Kent purifiers have built-in micro-controller alarms: 2 short beeps indicate a UV lamp failure or faulty UV ballast; 4 short beeps indicate the filter life timer has reached its programmed limit. Our technicians diagnose the root cause, replace the failing component, and reset the PCB alarm sensor." },
       { question: "Are you an authorized Kent service center?", answer: "Rainbow Aquafresh Systems is an independent multi-brand water purification sales and service provider. We are not an authorized franchise of Kent RO Systems Ltd. We specialize in post-warranty doorstep servicing, transparent pricing, and genuine compatible spare parts across Hyderabad." },
       { question: "Which Kent RO models do you service in Hyderabad?", answer: "We service all domestic Kent models including Kent Grand+, Kent Prime, Kent Pearl, Kent Sterling, Kent Maxx, Kent Supreme, Kent Elegant, Kent Pride, Kent Mineral RO, and Kent under-sink models." },
-      { question: "How quickly can a technician visit my home in Hyderabad?", answer: "Our field technicians are located across East, West, North, and South Hyderabad, reaching your doorstep within 60 to 90 minutes of booking." },
+      { question: "How quickly can a technician visit my home in Hyderabad?", answer: "Our field technicians are located across East, West, North, and South Hyderabad, reaching your doorstep subject to technician availability." },
       { question: "Can you calibrate the TDS controller on Kent purifiers?", answer: "Yes, Kent Mineral RO purifiers feature an adjustable TDS controller valve. We use calibrated digital TDS meters to adjust the pure water TDS to the recommended 80–150 PPM range for balanced mineral content and pleasant taste." },
-      { question: "Do you offer Annual Maintenance Contracts (AMC) for Kent RO?", answer: "Yes, we offer comprehensive and basic annual maintenance contracts for Kent purifiers starting from ₹1,999/year, covering periodic filter changes, free breakdown visits, and membrane replacement." }
+      { question: "Do you offer Annual Maintenance Contracts (AMC) for Kent RO?", answer: "Contact us for current AMC options, coverage and pricing for Kent purifiers." }
     ],
     relatedServices: [
       { name: "RO Repair Service", slug: "/ro-repair-hyderabad" },
@@ -460,8 +460,8 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Biocontrol and Mineral Guard cartridge renewal",
       "Sanitization of storage chamber and faucet"
     ],
-    pricingRange: "₹299 Service | Spares at Fair Prices",
-    warranty: "6 to 12 Months Warranty",
+    pricingRange: "₹300 Service | Spares at Fair Prices",
+    warranty: "applicable product-specific warranty terms",
     faqs: [
       { question: "Do you supply original Aquaguard filter cartridges?", answer: "Yes, we use certified high-rejection cartridges compatible with Eureka Forbes models that deliver superior water clarity." }
     ],
@@ -489,10 +489,10 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "Taste enhancer and mineralizer tuning",
       "Complete electrical and leak check"
     ],
-    pricingRange: "₹299 Service Fee",
-    warranty: "6 Months Warranty on Replaced Spares",
+    pricingRange: "₹300 Service Fee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
-      { question: "How soon can you service my Livpure purifier?", answer: "Our mobile teams in Hyderabad reach your doorstep within 60 to 90 minutes of booking." }
+      { question: "How soon can you service my Livpure purifier?", answer: "Our mobile teams in Hyderabad reach your doorstep subject to technician availability." }
     ],
     relatedServices: [
       { name: "Pureit Service", slug: "/pureit-ro-service-repair-hyderabad" },
@@ -518,8 +518,8 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "TDS and copper level test",
       "Tank sanitization and leak inspection"
     ],
-    pricingRange: "₹299 Service Fee",
-    warranty: "Original Manufacturer Specs Warranty",
+    pricingRange: "₹300 Service Fee",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
       { question: "Why did my Pureit purifier stop dispensing water?", answer: "Pureit purifiers feature an automatic shut-off mechanism when the Germkill Kit expires. Replacing the GKK kit restores water flow immediately." }
     ],
@@ -547,8 +547,8 @@ export const SPECIALIZED_SERVICES_DATA: Record<string, ServiceDetailData> = {
       "High recovery membrane replacement",
       "Pressure regulator and electronic board repair"
     ],
-    pricingRange: "₹299 Inspection Fee",
-    warranty: "6 to 12 Months Warranty",
+    pricingRange: "₹300 Inspection Fee",
+    warranty: "applicable product-specific warranty terms",
     faqs: [
       { question: "Can you fix the hot water function in AO Smith Z8/Z9?", answer: "Yes, our technicians diagnose thermal cutoffs, heating elements, and thermostat sensors to restore hot water dispensing." }
     ],

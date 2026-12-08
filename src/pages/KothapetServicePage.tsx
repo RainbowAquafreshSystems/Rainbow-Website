@@ -42,10 +42,10 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-water-purifier-service-kothapet-hyderabad",
     "telephone": "+91 88855 56965",
-    "priceRange": "₹150 - ₹4500",
+    "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "16-10-27/109, 37-2RT, MCH Colony, Malakpet",
+      "streetAddress": "16-10-27/109, MCH Colony, Malakpet",
       "addressLocality": "Hyderabad",
       "addressRegion": "Telangana",
       "postalCode": "500036",
@@ -67,7 +67,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "areaServed": [
@@ -187,11 +187,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
   const faqList = [
     {
       question: "How quickly can a service engineer reach my home in Kothapet, Hyderabad?",
-      answer: "Rainbow Aquafresh Systems operates a dedicated mobile service team based near Malakpet and LB Nagar. For requests from Kothapet, Chaitanyapuri, Doctors Colony, or Victoria Memorial Home area, our certified service technician usually arrives within 30 to 90 minutes after your booking."
+      answer: "Rainbow Aquafresh Systems operates a dedicated mobile service team based near Malakpet and LB Nagar. For requests from Kothapet, Chaitanyapuri, Doctors Colony, or Victoria Memorial Home area, our certified service technician usually arrives subject to technician availability after your booking."
     },
     {
       question: "What is the cost of an RO service visit in Kothapet?",
-      answer: "Our standard on-site diagnostic and visiting fee is a flat ₹150. If you proceed with any repair, filter replacement, or motor servicing during the visit, this diagnostic fee is completely waived! Basic routine servicing starts at ₹350–₹500."
+      answer: "Our standard on-site diagnostic and visiting fee is a flat ₹300. Confirm applicable charges with our team before booking. Basic routine servicing starts at ₹350–₹500."
     },
     {
       question: "Do you service all brands of water purifiers in Kothapet?",
@@ -207,7 +207,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     },
     {
       question: "What is included in the Rainbow Aquafresh RO AMC plan in Kothapet?",
-      answer: "Our Comprehensive Annual Maintenance Contract (AMC) includes 3 mandatory periodic preventative maintenance visits, 1 complete set of filter replacements (spun pre-filter, sediment filter, carbon block), membrane sanitization, unlimited emergency breakdown calls, and full coverage for electrical components like SMPS and booster pump."
+      answer: "Contact our team to confirm AMC visit schedules, parts coverage, exclusions and pricing before enrollment."
     },
     {
       question: "Do you supply genuine spare parts and copper booster pumps in Kothapet?",
@@ -282,7 +282,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-slate-200 pt-2">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                  <span>30-Min Doorstep SLA</span>
+                  <span>30-Min Doorstep Service</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -290,7 +290,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Wrench className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>Flat ₹150 Visit Fee</span>
+                  <span>Flat ₹300 Visit Fee</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
@@ -318,14 +318,14 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="lg:col-span-4">
               <div className="bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl border border-slate-100 relative">
                 <div className="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl rounded-tr-3xl uppercase tracking-wider">
-                  Same Day Booking
+                  Request booking
                 </div>
                 
                 <div className="flex items-center gap-2 mb-2">
                   <Droplets className="w-6 h-6 text-blue-600" />
                   <h2 className="text-xl font-bold text-slate-900">Request Kothapet RO Call</h2>
                 </div>
-                <p className="text-xs text-slate-500 mb-6 font-medium">Certified technicians available in Kothapet right now.</p>
+                <p className="text-xs text-slate-500 mb-6 font-medium">Experienced technicians available in Kothapet right now.</p>
 
                 <div className="space-y-4 text-xs">
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
@@ -335,11 +335,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
                     <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Inspection Fee:</span>
-                    <p className="font-bold text-blue-700">₹150 (Waived on Repair Approval!)</p>
+                    <p className="font-bold text-blue-700">₹300</p>
                   </div>
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Guaranteed Support:</span>
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Service support:</span>
                     <p className="font-bold text-slate-800">Free Digital TDS Check + 1-Yr Spare Warranty</p>
                   </div>
 
@@ -433,9 +433,9 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold">
                 <Clock className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Express 30–90 Min Doorstep SLA</h3>
+              <h3 className="text-base font-bold text-slate-900">Express Doorstep Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our service vehicles are dispatched directly from Malakpet and LB Nagar branches. When you report an RO breakdown in Kothapet, our engineer reaches your location within 30 to 90 minutes.
+                Our service vehicles are dispatched directly from Malakpet and LB Nagar branches. When you report an RO breakdown in Kothapet, our engineer reaches your location subject to technician availability.
               </p>
             </div>
 
@@ -443,7 +443,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">100% Genuine Spare Guarantee</h3>
+              <h3 className="text-base font-bold text-slate-900">Spare part compatibility</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 We strictly install food-grade ABS filter housings, high-rejection USA Filmtec RO membranes, 100 GPD copper booster pumps, and original SMPS power supplies with 1-year warranty cards.
               </p>
@@ -453,9 +453,9 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="w-10 h-10 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center font-bold">
                 <Wrench className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Transparent ₹150 Diagnostic Fee</h3>
+              <h3 className="text-base font-bold text-slate-900">Transparent ₹300 Diagnostic Fee</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                No hidden charges or inflated estimates. Our visiting diagnostic fee is just ₹150. If you authorize the service or replacement, the inspection fee is completely waived!
+                No hidden charges or inflated estimates. Our visiting diagnostic fee is just ₹300. Confirm applicable charges with our team before booking.
               </p>
             </div>
 
@@ -514,7 +514,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fast Repair</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹150</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">From ₹300</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">1. Emergency RO Repair & Troubleshooting</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -565,16 +565,16 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Annual Contract</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹1,999/yr</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">Request quote</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">4. RO Annual Maintenance Contract (AMC)</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Enjoy hassle-free pure water all year long with our comprehensive AMC contracts. Our plans cover 3 mandatory preventive service visits, free filter replacements, and unlimited emergency breakdown calls with zero additional labor fees. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
+                Contact us for current AMC coverage and pricing. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
               </p>
               <ul className="text-xs text-slate-700 space-y-1.5 font-medium">
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Maintenance Visits per Year</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Replacement of Spun, Sediment & Carbon Filters</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Spare Electrical Part Coverage (Comprehensive AMC)</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Discuss planned maintenance visits</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
               </ul>
             </div>
 
@@ -769,96 +769,12 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
       </section>
 
       {/* SECTION 7: AMC PLANS COMPARISON TABLE */}
-      <section className="py-16 bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          
-          <div className="max-w-3xl space-y-2">
-            <span className="text-blue-600 font-bold text-xs uppercase tracking-wider font-mono">Affordable Protection</span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              RO Annual Maintenance Contract (AMC) Plans in Kothapet
-            </h2>
-            <p className="text-slate-600 text-sm">
-              Protect your water purifier with our popular AMC plans tailored for Kothapet households:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            {/* AMC Plan 1 */}
-            <div className="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Basic Maintenance</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Basic RO Service Plan</h3>
-                <p className="text-xs text-slate-500 mt-1">Ideal for purifiers under 2 years old with good water pressure.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">₹1,999 <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Service Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 2 Free Spun Pre-Filter Replacements</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Sediment & Carbon Cleaning</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Breakdown Labor Charges</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Subscribe Basic AMC
-              </button>
-            </div>
-
-            {/* AMC Plan 2 */}
-            <div className="bg-gradient-to-b from-blue-900 to-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-blue-500/30 flex flex-col justify-between space-y-6 shadow-xl relative scale-[1.02]">
-              <div className="absolute top-0 right-8 bg-blue-500 text-white text-[10px] font-extrabold px-3 py-1 rounded-b-xl uppercase tracking-wider">
-                Most Popular
-              </div>
-              <div>
-                <span className="bg-blue-500/30 text-blue-300 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Comprehensive Coverage</span>
-                <h3 className="text-xl font-bold text-white mt-3">Comprehensive RO AMC</h3>
-                <p className="text-xs text-slate-300 mt-1">Complete peace of mind with full electrical part & membrane coverage.</p>
-                <div className="mt-4 text-2xl font-black text-white">₹3,499 <span className="text-xs font-normal text-slate-300">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-200 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> 3 Periodic Service Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> 1 Free Genuine RO Membrane Replacement</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Free Pre-Filter, Sediment & Carbon Filters</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Free Pump, SMPS & SV Electrical Repairs</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-sky-400 shrink-0" /> Unlimited Free Breakdown Calls</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 rounded-xl transition-all text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30"
-              >
-                Subscribe Comprehensive
-              </button>
-            </div>
-
-            {/* AMC Plan 3 */}
-            <div className="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Commercial Solutions</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Commercial RO AMC</h3>
-                <p className="text-xs text-slate-500 mt-1">Customized for 25 LPH, 50 LPH & 100 LPH plants in offices & hostels.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">Custom Quote <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Monthly Preventive Servicing Inspections</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Jumbo Filter Cartridge & Media Replacement</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Dosing Pump & Raw Water Pump Overhaul</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Guaranteed 4-Hour Emergency SLA Response</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Request Commercial Quote
-              </button>
-            </div>
-
-          </div>
-
+      <section className="py-16 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 space-y-4">
+          <h2 className="text-2xl font-extrabold">RO Annual Maintenance Contract (AMC)</h2>
+          <p>Contact us for current AMC pricing, visit schedules, parts coverage and exclusions based on your purifier or plant.</p>
+          <a href="/ro-amc-service" className="text-blue-700 font-bold">Explore RO AMC services →</a>
+          <button onClick={onOpenBooking} className="block bg-blue-600 text-white rounded-xl px-6 py-3">Request AMC quotation</button>
         </div>
       </section>
 
@@ -990,11 +906,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8 relative z-10">
           
           <span className="bg-blue-500/20 text-blue-300 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider inline-block border border-blue-400/30">
-            Pure Water Guarantee Across Kothapet
+            RO Service Across Kothapet
           </span>
 
           <h2 className="text-3xl sm:text-4xl font-black text-white tracking-tight leading-tight">
-            Schedule Same-Day RO Water Purifier Service in Kothapet Today!
+            Request RO Water Purifier Service in Kothapet Today!
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-normal">
@@ -1004,7 +920,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
           {/* Business contact card block */}
           <div className="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/10 max-w-2xl mx-auto space-y-4 text-xs">
             <div className="text-sky-300 font-mono uppercase font-bold text-xs">Rainbow Aquafresh Systems • Head Branch</div>
-            <p className="text-slate-200">16-10-27/109, 37-2RT, MCH Colony, Malakpet, Hyderabad – 500036</p>
+            <p className="text-slate-200">16-10-27/109, MCH Colony, Malakpet, Hyderabad – 500036</p>
             
             <div className="flex flex-col sm:flex-row justify-center gap-4 text-sm font-bold pt-2">
               <a 

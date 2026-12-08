@@ -320,7 +320,7 @@ export const DOMESTIC_PRODUCTS: Product[] = [
       'Hot | Cold | Normal Water',
       '6 Stage Advanced Purification',
       'RO + UV + UF + TDS Controller',
-      '100% Pure & Healthy Water',
+      'Water purification',
       'Advanced Safety Protection',
       '10 Litre Storage Tank',
       'Stainless Steel Hot Water Tank',
@@ -421,7 +421,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'RO Repair',
     description: 'Expert diagnostics for all purifier brands. Resolve pump vibrations, high rejection overflow, power adapter breakdown, leakage issues, or complete system startup failure.',
     iconName: 'AlertTriangle',
-    priceRange: 'Diagnostics at ₹150 (Waived on repair)',
+    priceRange: 'Diagnostics at ₹300',
     commonSigns: ['Wastewater running non-stop', 'No water coming out', 'Buzzer/alarm sounding', 'Vibrating/loud pump noise']
   },
   {
@@ -429,13 +429,13 @@ export const SERVICES: ServiceItem[] = [
     title: 'General Maintenance',
     description: 'Thorough inspection, chemical cleaning of filters, checking pressure settings, clearing mineral scaling, and system sanitization for consistent tasting pure water.',
     iconName: 'Activity',
-    priceRange: 'Starting from ₹299',
+    priceRange: 'Starting from ₹300',
     commonSigns: ['Slight taste difference', 'Slow water flow speed', 'Water looking slightly cloudy', '6+ months since last check']
   },
   {
     id: 'filter-replacement',
     title: 'Filter Replacement',
-    description: 'Genuine replacements of sediment pre-filters, activated inline carbon blocks, ultrafiltration threads, and high-performance RO membranes to maintain 100% safety.',
+    description: 'Genuine replacements of sediment pre-filters, activated inline carbon blocks, ultrafiltration threads, and high-performance RO membranes to maintain filtration performance.',
     iconName: 'RefreshCw',
     priceRange: 'Variable by cartridge choice',
     commonSigns: ['Spurred filter change light', 'Bad odor in purified water', 'Yellowing of outer prefilter', 'Completed 8000+ Litres']
@@ -445,7 +445,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'RO AMC Plans (Annual Contract)',
     description: 'Enjoy peace of mind with our Annual Maintenance Contracts. Includes periodic filter replacements, scheduled maintenance visits, emergency calls, and unlimited wear-tear coverage.',
     iconName: 'Shield',
-    priceRange: 'Plans start at ₹1,999/Year (Includes Spares)',
+    priceRange: 'Contact for AMC plan coverage and pricing',
     commonSigns: ['Want hassle-free pure water', 'Avoid sudden expensive breakdown bills', 'Commercial site SLA compliance']
   },
   {
@@ -467,7 +467,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'commercial-amc',
     title: 'Commercial RO Maintenance',
-    description: 'Dedicated business service for 25 LPH up to 10k LPH heavy skids. Involves antiscalant dosing, membrane backwashing, SS pump servicing, and prompt 4-hour SLA reaction times in Hyderabad.',
+    description: 'Dedicated business service for 100–10,000 LPH heavy skids. Involves antiscalant dosing, membrane backwashing, SS pump servicing, and scheduled service support in Hyderabad.',
     iconName: 'Settings',
     priceRange: 'Custom quotation on-site',
     commonSigns: ['Office RO system failure', 'Flow rate drops in commercial line', 'Weekly compliance safety testing']
@@ -558,7 +558,7 @@ export const GOOGLE_REVIEWS: CustomerReview[] = [
 export const CONTACT_INFO = {
   companyName: 'Rainbow Aquafresh Systems',
   tagline: 'Complete Water Purifier Solutions',
-  address: '16-10-27/109, 37-2RT, MCH Colony, Old Malakpet, Hyderabad, Telangana 500036',
+  address: '16-10-27/109, MCH Colony, Malakpet, Hyderabad, Telangana 500036',
   phones: ['+91 8885556965', '+91 8341256965'],
   rawPhones: ['+918885556965', '+918341256965'],
   whatsapp: '+918885556965',
@@ -669,7 +669,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <li><strong>5. Power Supply Adapter Trips or Smells:</strong> Indicates SMPS power supply adapter failure due to voltage fluctuations.</li>
       </ol>
 
-      <p><strong>Need Immediate RO Repair in Hyderabad?</strong> Call Rainbow Aquafresh Systems at <strong>+91 8885556965</strong> or submit our 1-click lead form for a certified engineer visit within 2 hours across Malakpet, Kothapet, Dilsukhnagar, Madhapur, and Kukatpally.</p>
+      <p><strong>Need Immediate RO Repair in Hyderabad?</strong> Call Rainbow Aquafresh Systems at <strong>+91 8885556965</strong> or submit our 1-click lead form for a certified engineer visit subject to technician availability across Malakpet, Kothapet, Dilsukhnagar, Madhapur, and Kukatpally.</p>
     `
   }
 ];

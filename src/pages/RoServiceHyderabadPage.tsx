@@ -46,10 +46,10 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-service-hyderabad",
     "telephone": "+91 88855 56965",
-    "priceRange": "₹150 - ₹4500",
+    "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "16-10-27/109, 37-2RT, MCH Colony, Malakpet",
+      "streetAddress": "16-10-27/109, MCH Colony, Malakpet",
       "addressLocality": "Hyderabad",
       "addressRegion": "Telangana",
       "postalCode": "500036",
@@ -71,7 +71,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
         "Saturday",
         "Sunday"
       ],
-      "opens": "08:00",
+      "opens": "06:00",
       "closes": "21:00"
     },
     "areaServed": [
@@ -178,11 +178,11 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
   const faqList = [
     {
       question: "How fast can a Rainbow Aquafresh service engineer reach my home in Hyderabad?",
-      answer: "We operate localized service units across Central, East, West, North, and South Hyderabad. Upon receiving your service request or booking, our certified service technician usually arrives at your doorstep within 30 to 90 minutes anywhere in Greater Hyderabad, including IT corridors like Madhapur, Gachibowli, and Kondapur as well as residential hubs like Malakpet, Kothapet, Kukatpally, and Secunderabad."
+      answer: "We operate localized service units across Central, East, West, North, and South Hyderabad. Upon receiving your service request or booking, our certified service technician usually arrives at your doorstep subject to technician availability anywhere in Greater Hyderabad, including IT corridors like Madhapur, Gachibowli, and Kondapur as well as residential hubs like Malakpet, Kothapet, Kukatpally, and Secunderabad."
     },
     {
       question: "What is the inspection or diagnostic fee for RO service in Hyderabad?",
-      answer: "Our standard on-site door visit and diagnostic fee across Hyderabad is a flat ₹150. If you authorize any repair work, spare part replacement, or filter change during the technician's visit, this ₹150 diagnostic fee is completely waived! Routine minor servicing starts from ₹350–₹500."
+      answer: "Our standard on-site door visit and diagnostic fee across Hyderabad is a flat ₹300. Confirm applicable charges with our team before booking. Routine minor servicing starts from ₹350–₹500."
     },
     {
       question: "Do you service all brands of water purifiers in Hyderabad?",
@@ -198,7 +198,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     },
     {
       question: "What is covered in the Rainbow Aquafresh RO Annual Maintenance Contract (AMC)?",
-      answer: "Our comprehensive AMC plans include 3 mandatory periodic preventative servicing visits per year, 1 full set of filter replacements (spun pre-filter, sediment filter, carbon block cartridge), membrane sanitization, unlimited free breakdown calls, and full warranty coverage for electrical spare parts including the 100 GPD booster pump and SMPS power supply."
+      answer: "Contact our team to confirm AMC visit schedules, parts coverage, exclusions and pricing before enrollment."
     },
     {
       question: "Do you supply genuine spare parts with warranty in Hyderabad?",
@@ -259,7 +259,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             
             <div className="lg:col-span-8 space-y-6">
               <div className="inline-flex items-center gap-2 bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider backdrop-blur-md">
-                <MapPin className="w-3.5 h-3.5 text-blue-400" /> Hyderabad & Secunderabad • 30-Min Doorstep SLA
+                <MapPin className="w-3.5 h-3.5 text-blue-400" /> Hyderabad & Secunderabad • 30-Min Doorstep Service
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.15]">
@@ -273,7 +273,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-slate-200 pt-2">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                  <span>30-90 Min Response</span>
+                  <span>availability-based Response</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -281,7 +281,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Wrench className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>Flat ₹150 Visit Fee</span>
+                  <span>Flat ₹300 Visit Fee</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
@@ -309,7 +309,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             <div className="lg:col-span-4">
               <div className="bg-white text-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl border border-slate-100 relative">
                 <div className="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl rounded-tr-3xl uppercase tracking-wider">
-                  Same Day Booking
+                  Request booking
                 </div>
                 
                 <div className="flex items-center gap-2 mb-2">
@@ -326,7 +326,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
                     <span className="text-[10px] uppercase font-bold text-slate-400 block font-mono">Doorstep Inspection Fee:</span>
-                    <p className="font-bold text-blue-700">Flat ₹150 (Waived on Repair Approval!)</p>
+                    <p className="font-bold text-blue-700">Flat ₹300</p>
                   </div>
 
                   <div className="bg-slate-50 p-3 rounded-xl border border-slate-200/80 space-y-1">
@@ -427,9 +427,9 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold">
                 <Clock className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Express 30–90 Min Doorstep SLA</h3>
+              <h3 className="text-base font-bold text-slate-900">Express Doorstep Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                We maintain dedicated service engineers stationed across Central, East, West, North, and South Hyderabad. When you request a call, our technician reaches your home within 30 to 90 minutes.
+                We maintain dedicated service engineers stationed across Central, East, West, North, and South Hyderabad. When you request a call, our technician reaches your home subject to technician availability.
               </p>
             </div>
 
@@ -437,7 +437,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">100% Genuine Spare Guarantee</h3>
+              <h3 className="text-base font-bold text-slate-900">Spare part compatibility</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 We strictly fit food-grade ABS housings, USA Filmtec RO membranes, 100 GPD 100% copper booster pumps, and original SMPS power supplies backed by written 1-year replacement warranties.
               </p>
@@ -447,9 +447,9 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <div className="w-10 h-10 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center font-bold">
                 <Wrench className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-bold text-slate-900">Flat ₹150 Diagnostic Fee</h3>
+              <h3 className="text-base font-bold text-slate-900">Flat ₹300 Diagnostic Fee</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                No hidden costs or bloated estimates. Our doorstep inspection fee is a flat ₹150. If you proceed with the repair or replacement, this diagnostic fee is completely waived!
+                No hidden costs or bloated estimates. Our doorstep inspection fee is a flat ₹300. Confirm applicable charges with our team before booking.
               </p>
             </div>
 
@@ -469,7 +469,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               </div>
               <h3 className="text-base font-bold text-slate-900">Multi-Brand Expertise</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Whether you own a Rainbow Aquafresh system, Kent, Aquaguard, Pureit, Livpure, A.O. Smith, Blue Star, LG, or custom assembled purifier, our certified technicians repair all models effortlessly.
+                Whether you own a Rainbow Aquafresh system, Kent, Aquaguard, Pureit, Livpure, A.O. Smith, Blue Star, LG, or custom assembled purifier, our experienced technicians repair all models effortlessly.
               </p>
             </div>
 
@@ -508,7 +508,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Fast Repair</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹150</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">From ₹300</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">1. Emergency RO Repair & Breakdown Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -559,16 +559,16 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
             <div className="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 space-y-4 hover:border-blue-300 transition-all">
               <div className="flex items-center justify-between">
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Annual Contract</span>
-                <span className="text-xs font-bold text-slate-500 font-mono">From ₹1,999/yr</span>
+                <span className="text-xs font-bold text-slate-500 font-mono">Request quote</span>
               </div>
               <h3 className="text-xl font-bold text-slate-900">4. RO Annual Maintenance Contract (AMC)</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Enjoy complete peace of mind with our annual maintenance contracts. Our plans cover 3 mandatory preventive service visits per year, free filter replacements, and unlimited breakdown calls with zero additional labor fees. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
+                Contact us for current AMC coverage and pricing. Explore our <a href="/ro-amc-service" className="text-blue-600 font-bold hover:underline">RO AMC Packages</a>.
               </p>
               <ul className="text-xs text-slate-700 space-y-1.5 font-medium">
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Mandatory Preventive Maintenance Visits</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Replacement of Spun, Sediment & Carbon Filters</li>
-                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Spare Electrical Part Coverage (Comprehensive AMC)</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Discuss planned maintenance visits</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
+                <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Confirm filter and spare part coverage</li>
               </ul>
             </div>
 
@@ -729,94 +729,11 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
 
       {/* SECTION 6: AMC PLANS COMPARISON TABLE */}
       <section className="py-16 bg-slate-50 border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          
-          <div className="max-w-3xl space-y-2">
-            <span className="text-blue-600 font-bold text-xs uppercase tracking-wider font-mono">Annual Protection</span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              RO Annual Maintenance Contract (AMC) Plans
-            </h2>
-            <p className="text-slate-600 text-sm">
-              Protect your water purifier year-round with our budget-friendly AMC plans tailored for Hyderabad homes:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            {/* AMC Plan 1 */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Basic Maintenance</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Basic RO Service Plan</h3>
-                <p className="text-xs text-slate-500 mt-1">Ideal for newer purifiers with stable water pressure.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">₹1,999 <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Service Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 2 Free Spun Pre-Filter Replacements</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Sediment & Carbon Cleaning</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Breakdown Labor Charges</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Select Basic Plan
-              </button>
-            </div>
-
-            {/* AMC Plan 2 */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border-2 border-blue-600 shadow-xl flex flex-col justify-between space-y-6 relative">
-              <div className="absolute -top-3.5 right-6 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                Most Popular
-              </div>
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">Full Filter AMC</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Standard RO AMC Plan</h3>
-                <p className="text-xs text-slate-500 mt-1">Includes 100% complete filter and membrane replacement.</p>
-                <div className="mt-4 text-2xl font-black text-blue-700">₹2,999 <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 3 Periodic Servicing Visits per Year</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 1 New 80/100 GPD High-Rejection RO Membrane</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 1 Full Set Sediment & Carbon Filter Cartridges</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Free Unlimited Emergency Breakdown Calls</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider shadow-md shadow-blue-600/30"
-              >
-                Select Standard Plan
-              </button>
-            </div>
-
-            {/* AMC Plan 3 */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all">
-              <div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono">100% All-Inclusive</span>
-                <h3 className="text-xl font-bold text-slate-900 mt-3">Comprehensive RO AMC Plan</h3>
-                <p className="text-xs text-slate-500 mt-1">Full coverage for filters, membrane, pump & SMPS power supply.</p>
-                <div className="mt-4 text-2xl font-black text-slate-900">₹4,250 <span className="text-xs font-normal text-slate-500">/ Year</span></div>
-                
-                <ul className="text-xs text-slate-600 space-y-2.5 mt-6 font-medium">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> All Features of Standard Filter AMC</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> 100 GPD Booster Pump Replacement Coverage</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> SMPS Adapter & Solenoid Valve Coverage</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0" /> Zero Labor & Zero Parts Cost Guarantee</li>
-                </ul>
-              </div>
-              <button
-                onClick={onOpenBooking}
-                className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs uppercase tracking-wider"
-              >
-                Select Comprehensive Plan
-              </button>
-            </div>
-
-          </div>
-
+        <div className="max-w-7xl mx-auto px-4 space-y-4">
+          <h2 className="text-2xl font-extrabold">RO Annual Maintenance Contract (AMC)</h2>
+          <p>Contact us for current AMC pricing, visit schedules, parts coverage and exclusions based on your purifier or plant.</p>
+          <a href="/ro-amc-service" className="text-blue-700 font-bold">Explore RO AMC services →</a>
+          <button onClick={onOpenBooking} className="block bg-blue-600 text-white rounded-xl px-6 py-3">Request AMC quotation</button>
         </div>
       </section>
 
@@ -883,7 +800,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               Areas We Serve Across Hyderabad & Secunderabad
             </h2>
             <p className="text-slate-600 text-sm">
-              Our mobile service units provide 30-to-90-minute doorstep RO assistance across all major Hyderabad zones:
+              Our mobile service units provide doorstep RO assistance subject to availability across all major Hyderabad zones:
             </p>
           </div>
 
@@ -983,7 +900,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
 
           <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/15 max-w-xl mx-auto space-y-3 text-xs sm:text-sm text-slate-200">
             <div className="font-bold text-white text-base">Rainbow Aquafresh Systems</div>
-            <p>16-10-27/109, 37-2RT, MCH Colony, Malakpet, Hyderabad – 500036</p>
+            <p>16-10-27/109, MCH Colony, Malakpet, Hyderabad – 500036</p>
             <p className="font-mono text-emerald-300 font-bold">Helpline: +91 88855 56965 | +91 83412 56965</p>
           </div>
 

@@ -27,7 +27,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Nagole", slug: "/ro-service-nagole-hyderabad" }
     ],
     faqs: [
-      { question: "How quickly can an RO technician reach my home in Dilsukhnagar?", answer: "Our mobile technician team covers Dilsukhnagar, Gaddiannaram, and P&T Colony daily. Technicians typically reach within 60 to 90 minutes of booking." },
+      { question: "How quickly can an RO technician reach my home in Dilsukhnagar?", answer: "Our mobile technician team covers Dilsukhnagar, Gaddiannaram, and P&T Colony daily. Technicians typically reach subject to technician availability." },
       { question: "What is the typical TDS level in Dilsukhnagar water?", answer: "Groundwater in Dilsukhnagar ranges from 900 to 1,800 PPM. Our multi-stage RO systems reduce this to an optimal 80-120 PPM for sweet, healthy drinking water." },
       { question: "Do you repair Kent and Aquaguard purifiers in Dilsukhnagar?", answer: "Yes, we service all brands including Kent, Aquaguard, Livpure, Pureit, AO Smith, and custom assembled RO units with genuine spare parts." }
     ]
@@ -49,8 +49,8 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
     ],
     faqs: [
       { question: "Why is water flowing slowly from my RO in LB Nagar?", answer: "High borewell mineral load frequently chokes the 5-micron pre-filter and scales the RO membrane. Our technician tests pump pressure and replaces exhausted filters on-site." },
-      { question: "What is the service charge for RO inspection in LB Nagar?", answer: "Our general service and 12-point health inspection fee is ₹299, covering TDS testing, pipe leak checks, and electrical diagnostic." },
-      { question: "Do you provide RO AMC for apartments in LB Nagar?", answer: "Yes, we offer comprehensive Annual Maintenance Contracts starting at ₹1,999/year with 3 periodic services and filter replacements." }
+      { question: "What is the service charge for RO inspection in LB Nagar?", answer: "Our general service and 12-point health inspection fee is ₹300, covering TDS testing, pipe leak checks, and electrical diagnostic." },
+      { question: "Do you provide RO AMC for apartments in LB Nagar?", answer: "Contact us for current AMC options, visit schedules and pricing." }
     ]
   },
   "kukatpally": {
@@ -71,7 +71,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
     faqs: [
       { question: "How often should I change RO filters in Kukatpally?", answer: "Due to high TDS in Kukatpally borewell water, pre-filters should be replaced every 3-4 months, carbon blocks every 9-12 months, and RO membranes every 18-24 months." },
       { question: "Can you fix leaking RO purifiers in Kukatpally?", answer: "Yes, we carry genuine food-grade push-fit connectors, elbow joints, and housing O-rings to resolve all leakage issues immediately." },
-      { question: "Do you install commercial RO plants for hostels in Kukatpally?", answer: "Yes, we manufacture and install 50 to 2000 LPH commercial RO plants for student hostels, schools, and hospitals across Kukatpally." }
+      { question: "Do you install commercial RO plants for hostels in Kukatpally?", answer: "Yes, we manufacture and install 100–10,000 LPH commercial RO plants for student hostels, schools, and hospitals across Kukatpally." }
     ]
   },
   "miyapur": {
@@ -89,7 +89,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Gachibowli", slug: "/ro-service-gachibowli-hyderabad" }
     ],
     faqs: [
-      { question: "How fast can an RO technician reach Miyapur?", answer: "Our technician team is stationed across Miyapur and Allwyn Colony, providing doorstep service within 60 to 90 minutes." },
+      { question: "How fast can an RO technician reach Miyapur?", answer: "Our technician team is stationed across Miyapur and Allwyn Colony, providing doorstep service subject to technician availability." },
       { question: "What causes vibrating humming noise in RO purifiers in Miyapur?", answer: "Loud vibrating sounds usually indicate worn booster pump bearings or inlet water pressure drops. Our technician can repair or replace the pump motor." },
       { question: "Do you supply genuine membranes for high-TDS water in Miyapur?", answer: "Yes, we install original 80 GPD and 100 GPD Filmtec/Vontron TFC membranes engineered specifically for 2000+ PPM groundwater." }
     ]
@@ -111,7 +111,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
     faqs: [
       { question: "Do you service under-the-counter RO purifiers in Gachibowli?", answer: "Yes, we specialize in under-sink RO systems, alkaline water units, and multi-stage purifiers in high-rise gated communities." },
       { question: "Why is pressure regulator valve needed in Gachibowli apartments?", answer: "Multi-story buildings have high water column pressure that can crack filter housings. We install pressure-reducing valves (PRV) for safety." },
-      { question: "Can I get weekend RO service in Gachibowli?", answer: "Yes, our technicians are available 7 days a week from 8:00 AM to 9:00 PM." }
+      { question: "Can I get weekend RO service in Gachibowli?", answer: "Yes, our technicians are available 7 days a week from 6:00 AM to 9:00 PM." }
     ]
   },
   "kondapur": {
@@ -129,7 +129,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Kukatpally", slug: "/ro-service-kukatpally-hyderabad" }
     ],
     faqs: [
-      { question: "How can I book an urgent RO repair in Kondapur?", answer: "Call us at +91 8885556965 or message on WhatsApp. We dispatch a technician to your address within 60-90 minutes." },
+      { question: "How can I book an urgent RO repair in Kondapur?", answer: "Call us at +91 8885556965 or message on WhatsApp. We dispatch a technician to your address subject to technician availability." },
       { question: "Do you replace UV sterilization lamps in Kondapur?", answer: "Yes, we carry original 11W and 16W Philips germicidal UV lamps with electronic chokes." }
     ]
   },
@@ -288,7 +288,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Ramanthapur", slug: "/ro-service-ramanthapur-hyderabad" }
     ],
     faqs: [
-      { question: "Can you install water purifiers in Tarnaka flats?", answer: "Yes, we handle new RO installations, wall mounting, and under-sink plumbing within 90 minutes." }
+      { question: "Can you install water purifiers in Tarnaka flats?", answer: "Yes, we handle new RO installations, wall mounting, and under-sink plumbing subject to technician availability." }
     ]
   },
   "vanasthalipuram": {
@@ -375,7 +375,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Dilsukhnagar", slug: "/ro-service-dilsukhnagar-hyderabad" }
     ],
     faqs: [
-      { question: "How quickly can I get RO service in Ramanthapur?", answer: "Technicians reach within 60 to 90 minutes anywhere in Ramanthapur and Amberpet." }
+      { question: "How quickly can I get RO service in Ramanthapur?", answer: "Technicians reach subject to technician availability anywhere in Ramanthapur and Amberpet." }
     ]
   }
 };

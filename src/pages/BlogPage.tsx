@@ -179,10 +179,10 @@ export const BlogPage: React.FC = () => {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600" /> Free Digital TDS & Hardness Test with Any Service
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600" /> Certified Technicians Stationed Across All Hyderabad Zones
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600" /> Service Technicians Stationed Across All Hyderabad Zones
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600" /> 100% Genuine USA Filmtec & Copper Spares Guaranteed
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600" /> RO filter and spare part enquiries
                   </div>
                 </div>
               </div>

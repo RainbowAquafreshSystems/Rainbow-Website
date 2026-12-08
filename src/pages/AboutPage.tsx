@@ -37,7 +37,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
     },
     {
       question: "What range of services does Rainbow Aquafresh Systems provide?",
-      answer: "We provide end-to-end water treatment solutions including domestic RO purifier sales and assembly, multi-brand doorstep repairs, filter and membrane replacements, annual maintenance contracts (AMC), turnkey commercial RO plants (50 LPH to 2,000 LPH), industrial water treatment systems, and whole-house automatic water softeners."
+      answer: "We provide end-to-end water treatment solutions including domestic RO purifier sales and assembly, multi-brand doorstep repairs, filter and membrane replacements, annual maintenance contracts (AMC), turnkey commercial RO plants (100–10,000 LPH), industrial water treatment systems, and whole-house automatic water softeners."
     },
     {
       question: "Are your technicians in-house employees or subcontractors?",
@@ -45,7 +45,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
     },
     {
       question: "Do you provide written warranties on repairs and spare parts?",
-      answer: "Yes. Every component replaced by our engineers—including booster pumps, SMPS adapters, and RO membranes—comes with an official 6 to 12-month written warranty alongside verified digital TDS testing."
+      answer: "Yes. Every component replaced by our engineers—including booster pumps, SMPS adapters, and RO membranes—comes with applicable product-specific warranty terms alongside verified digital TDS testing."
     },
     {
       question: "What areas do you serve across Hyderabad and Telangana?",
@@ -110,7 +110,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 Solving Hyderabad's Complex Water Challenges Since 2004
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                What began as a specialized technical repair and assembly workshop in Malakpet has grown into a premier water treatment network serving more than 50,000 households, gated communities, hospitals, academic institutions, and manufacturing facilities across Greater Hyderabad, Telangana, and Andhra Pradesh.
+                What began as a specialized technical repair and assembly workshop in Malakpet has grown into a premier water treatment network serving households, gated communities, hospitals, academic institutions, and manufacturing facilities across Greater Hyderabad, Telangana, and Andhra Pradesh.
               </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 In Hyderabad, drinking water sources vary wildly. Municipal Krishna or Godavari supplies carry seasonal turbidity and chlorine, while deep borewells across Malakpet, Dilsukhnagar, LB Nagar, Kukatpally, Gachibowli, Miyapur, and Secunderabad face extreme Total Dissolved Solids (TDS) exceeding 1,200 to 2,500 PPM accompanied by aggressive calcium and magnesium hardness.
@@ -127,13 +127,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 <p className="text-[11px] text-slate-500">Unbroken track record across Telangana</p>
               </div>
               <div className="bg-green-50 p-6 rounded-2xl border border-green-100 text-center space-y-2">
-                <div className="text-3xl sm:text-4xl font-extrabold text-green-600">50,000+</div>
-                <div className="text-xs font-bold text-slate-700 uppercase">Happy Customers</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-green-600">Homes & Businesses</div>
+                <div className="text-xs font-bold text-slate-700 uppercase">Customer Segments</div>
                 <p className="text-[11px] text-slate-500">Residential & commercial clients</p>
               </div>
               <div className="bg-purple-50 p-6 rounded-2xl border border-purple-100 text-center space-y-2">
-                <div className="text-3xl sm:text-4xl font-extrabold text-purple-600">60-90m</div>
-                <div className="text-xs font-bold text-slate-700 uppercase">Doorstep SLA</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-purple-600">availability-based</div>
+                <div className="text-xs font-bold text-slate-700 uppercase">Doorstep Service</div>
                 <p className="text-[11px] text-slate-500">Rapid on-site emergency support</p>
               </div>
               <div className="bg-amber-50 p-6 rounded-2xl border border-amber-100 text-center space-y-2">
@@ -165,7 +165,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm mb-1.5">Malakpet Workshop</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our central assembly, testing, and component overhaul workshop at 37-2RT, MCH Colony, Malakpet, Hyderabad.
+                  Our central assembly, testing, and component overhaul workshop at MCH Colony, Malakpet, Hyderabad.
                 </p>
               </div>
 
@@ -195,7 +195,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm mb-1.5">Commercial Fabrication</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Dedicated team fabricating SS-304 frames and assembling commercial RO plants from 50 to 2,000 LPH.
+                  Dedicated team fabricating SS-304 frames and assembling commercial RO plants from 100–10,000 LPH.
                 </p>
               </div>
             </div>
@@ -230,7 +230,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 <div>
                   <h3 className="text-lg font-bold text-slate-900 mb-2">2. Commercial RO Plants</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                    Skid-mounted commercial plants (50 LPH to 2,000 LPH) with SS-304 frames, FRP vessels, and industrial 4040/8040 membranes for schools, hospitals, and restaurants.
+                    Skid-mounted commercial plants (100–10,000 LPH) with SS-304 frames, FRP vessels, and industrial 4040/8040 membranes for schools, hospitals, and restaurants.
                   </p>
                 </div>
                 <a href="/commercial-ro-plants" className="text-xs font-bold text-blue-600 hover:text-blue-700 flex items-center gap-1">
@@ -254,7 +254,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 <div>
                   <h3 className="text-lg font-bold text-slate-900 mb-2">4. Annual Maintenance Contracts</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                    Worry-free maintenance contracts starting at ₹1,999/yr covering periodic service visits, free consumable filters, membrane coverage, and zero labor fees.
+                    Worry-free maintenance contracts with coverage and pricing confirmed before enrollment.
                   </p>
                 </div>
                 <a href="/ro-amc-service" className="text-xs font-bold text-blue-600 hover:text-blue-700 flex items-center gap-1">
@@ -300,7 +300,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 <div className="w-12 h-12 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center">
                   <Users className="w-6 h-6" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Certified In-House Engineers</h3>
+                <h3 className="text-xl font-bold text-slate-900">Experienced Service Engineers</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   We never outsource service calls to untrained freelancers. Our field technicians are full-time, background-verified employees who undergo rigorous technical training in electro-mechanical diagnostics and water chemistry.
                 </p>
@@ -322,7 +322,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="text-xl font-bold text-slate-900">Factory-Sealed Spares & Warranty</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  We procure original components directly from certified manufacturers. Every replacement—from booster pumps to TFC membranes—comes with a clear 6 to 12-month written warranty for your peace of mind.
+                  We procure original components directly from suppliers. Every replacement—from booster pumps to TFC membranes—comes with a clear applicable product-specific warranty terms for your peace of mind.
                 </p>
               </div>
             </div>
@@ -344,7 +344,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm">Office Address</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  16-10-27/109, 37-2RT, MCH Colony, Malakpet, Hyderabad, Telangana 500036, India
+                  16-10-27/109, MCH Colony, Malakpet, Hyderabad, Telangana 500036, India
                 </p>
               </div>
 
@@ -365,7 +365,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm">Working Hours</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Monday to Sunday: 8:00 AM – 9:00 PM<br />
+                  Monday to Sunday: 6:00 AM – 9:00 PM<br />
                   Emergency Doorstep Dispatch: 365 Days
                 </p>
               </div>

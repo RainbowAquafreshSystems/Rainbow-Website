@@ -46,10 +46,10 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
       "Original spare parts replacement with warranty",
       "Sanitization and final pressure calibration"
     ],
-    pricingRange: "₹299 Inspection Fee | Transparent Spare Costs",
-    warranty: "6 to 12 Months Replacement Warranty",
+    pricingRange: "₹300 Inspection Fee | Transparent Spare Costs",
+    warranty: "Confirm applicable parts and service warranty before booking",
     faqs: [
-      { question: "How soon can a technician attend to this service?", answer: "Our certified technicians reach your doorstep within 60 to 90 minutes anywhere in Hyderabad." }
+      { question: "How soon can a technician attend to this service?", answer: "Our experienced technicians reach your doorstep subject to technician availability anywhere in Hyderabad." }
     ],
     relatedServices: [
       { name: "RO Repair Service", slug: "/ro-repair-hyderabad" },
@@ -114,7 +114,7 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3.5 rounded-xl border border-white/10 col-span-2 sm:col-span-1">
                   <div className="text-xs text-slate-400 font-medium">Response SLA</div>
-                  <div className="text-base sm:text-lg font-black text-sky-400 mt-0.5">60-90 Mins</div>
+                  <div className="text-base sm:text-lg font-black text-sky-400 mt-0.5">availability-based</div>
                 </div>
               </div>
 
@@ -350,7 +350,7 @@ export const SpecificServicePage: React.FC<SpecificServicePageProps> = ({ servic
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                 Doorstep Service Coverage in Hyderabad
               </h2>
-              <p className="text-xs text-slate-500 mt-1">60 to 90-minute mobile dispatch to your doorstep:</p>
+              <p className="text-xs text-slate-500 mt-1">Doorstep service subject to availability:</p>
             </div>
             <div className="flex flex-wrap justify-center gap-2">
               {srv.coverageAreas.map((area, idx) => (

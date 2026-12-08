@@ -31,7 +31,7 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
     slug: `commercial-ro-plant-${plantKey}-hyderabad`,
     title: `${plantKey.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())} in Hyderabad`,
     shortTitle: plantKey.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
-    capacityRange: "50 LPH to 2000 LPH",
+    capacityRange: "100–10,000 LPH",
     badge: "Turnkey Skid-Mounted Systems",
     description: "Rainbow Aquafresh Systems engineers, manufactures, and installs high-capacity commercial reverse osmosis plants across Hyderabad.",
     applications: [
@@ -275,7 +275,7 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
             Get a Customized Commercial RO Proposal
           </h2>
           <p className="text-sm text-blue-100 max-w-2xl mx-auto mb-6">
-            Our water engineers provide free raw water testing and sizing proposals within 24 hours.
+            Contact our team to discuss water testing and plant sizing.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a

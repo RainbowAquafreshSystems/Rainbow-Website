@@ -96,7 +96,7 @@ export const InstallationPage: React.FC<InstallationPageProps> = ({ onOpenBookin
               We Install & Re-Install All Leading RO Brands
             </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              Our certified technicians are trained on the wiring, hydraulic diagrams, and membrane configurations of every major water purifier brand in India.
+              Our experienced technicians are trained on the wiring, hydraulic diagrams, and membrane configurations of every major water purifier brand in India.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {["Kent RO", "Aquaguard", "Pureit (HUL)", "Livpure", "Havells", "Blue Star", "A.O. Smith", "Xiaomi Mi", "LG / Panasonic"].map((brand, idx) => (
@@ -118,11 +118,11 @@ export const InstallationPage: React.FC<InstallationPageProps> = ({ onOpenBookin
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-green-400 shrink-0 mt-0.5" />
-                <span><strong>Zero Water Leakage Guarantee:</strong> High-pressure threaded joints sealed with food-grade Teflon tape.</span>
+                <span><strong>Leak inspection:</strong> High-pressure threaded joints sealed with food-grade Teflon tape.</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-green-400 shrink-0 mt-0.5" />
-                <span><strong>4-Hour On-Site SLA:</strong> Technicians available across Malakpet, Dilsukhnagar, Banjara Hills, Gachibowli, Kukatpally, and all Hyderabad areas.</span>
+                <span><strong>On-site service booking:</strong> Technicians available across Malakpet, Dilsukhnagar, Banjara Hills, Gachibowli, Kukatpally, and all Hyderabad areas.</span>
               </li>
             </ul>
           </div>

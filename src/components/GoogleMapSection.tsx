@@ -99,7 +99,7 @@ export const GoogleMapSection: React.FC<GoogleMapSectionProps> = ({
               <ShieldCheck className="w-4 h-4 text-blue-600 shrink-0" /> Fast Doorstep Service SLA
             </div>
             <p className="text-blue-800/90 text-[11px] leading-normal">
-              Technicians stationed in Malakpet, Kothapet, Dilsukhnagar, LB Nagar, Madhapur & Kukatpally arrive within 30 to 90 minutes.
+              Technicians stationed in Malakpet, Kothapet, Dilsukhnagar, LB Nagar, Madhapur & Kukatpally arrive subject to technician availability.
             </p>
           </div>
         </div>
