@@ -463,6 +463,14 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             <li>Compliance with BIS 10500 and FSSAI commercial drinking water norms.</li>
           </ul>
         </section>
+        <section style="margin-bottom: 40px;">
+          <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Specialized commercial RO solutions in Hyderabad</h2>
+          <ul style="list-style-type: disc; padding-left: 24px; color: #334155; line-height: 1.8;">
+            <li><a href="/commercial-ro-plant-installation-hyderabad">Commercial RO plant installation and commissioning</a></li>
+            <li><a href="/commercial-ro-plant-amc-maintenance-hyderabad">Commercial RO plant AMC and preventive maintenance</a></li>
+            <li><a href="/industrial-ro-plant-manufacturers-hyderabad">Industrial RO plant solutions and quotations</a></li>
+          </ul>
+        </section>
         ${COMMON_FOOTER}
       </main>
     `
