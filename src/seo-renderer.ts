@@ -479,7 +479,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <section style="margin-bottom: 40px;">
           <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">RO Water Purifier Repair Service in Hyderabad</h1>
           <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Is your water purifier leaking, vibrating loudly, or refusing to dispense water? Rainbow Aquafresh Systems provides emergency, same-day RO breakdown repair across all areas in Hyderabad and Secunderabad.
+            Is your water purifier leaking, vibrating loudly, or refusing to dispense water? Rainbow Aquafresh Systems offers doorstep RO repair in Hyderabad and Secunderabad. Our office confirms the earliest available visit, subject to technician availability. The diagnostic fee is ₹300.
           </p>
           <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
             Our mobile technicians carry all standard replacement parts—including booster pumps, SMPS adapters, solenoid valves, float switches, and TFC membranes—to assess and repair faults where possible.
@@ -503,9 +503,9 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             We believe in honest, upfront pricing. Our technician begins with a comprehensive 12-point inspection, identifies the root cause, and provides a clear cost estimate before starting any work. Ask our team about applicable product-specific warranty terms before purchase.
           </p>
           <ul style="list-style-type: disc; padding-left: 24px; color: #334155; margin-bottom: 20px; line-height: 1.8;">
-            <li>availability-based doorstep arrival across Greater Hyderabad.</li>
+            <li>Visit timing is confirmed by our office based on technician availability.</li>
             <li>Digital TDS calibration before and after the repair.</li>
-            <li>Zero hidden labor or travel surcharges.</li>
+            <li>Any applicable visit, labour or travel charges are explained before work begins.</li>
           </ul>
         </section>
         ${COMMON_FOOTER}
