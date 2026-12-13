@@ -13,20 +13,20 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
         {/* Header */}
         <div className="bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-blue-50 text-center max-w-4xl mx-auto">
           <span className="bg-red-100 text-red-700 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-4 inline-block">
-            Emergency Breakdown Support
+            Doorstep RO Repair & Diagnostics
           </span>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
             RO Water Purifier Repair Service in Hyderabad
           </h1>
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
-            Is your RO leaking, making loud vibrating noises, or running wastewater continuously? Rainbow Aquafresh Systems provides same-day emergency RO repair across all areas in Hyderabad. Honest diagnostic fee of just ₹300.
+            Is your RO leaking, making loud vibrating noises, or running wastewater continuously? Rainbow Aquafresh Systems offers doorstep RO repair in Hyderabad. Our office confirms the earliest available visit, subject to technician availability. Diagnostic fee: ₹300.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <button
               onClick={onOpenBooking}
               className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-red-600/30 transition transform hover:-translate-y-0.5"
             >
-              Book Emergency Repair <ArrowRight className="w-5 h-5" />
+              Book a Repair Visit <ArrowRight className="w-5 h-5" />
             </button>
             <a
               href="tel:+918885556965"
@@ -53,10 +53,10 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
                 <Droplets className="w-8 h-8 text-blue-600 mb-4" />
                 <h3 className="text-lg font-bold text-slate-900 mb-2">Continuous Wastewater Running</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  If drain water flows non-stop even when the storage tank is full, it indicates a faulty Solenoid Valve (SV), defective check valve, or failed auto-shutoff sensor. We replace defective valves with food-grade components instantly.
+                  If drain water flows non-stop even when the storage tank is full, it indicates a faulty Solenoid Valve (SV), defective check valve, or failed auto-shutoff sensor. We assess the fault and explain the suitable repair or replacement before work begins.
                 </p>
               </div>
-              <div className="mt-4 pt-4 border-t border-slate-100 text-xs font-bold text-blue-600">Fixed within 30 mins</div>
+              <div className="mt-4 pt-4 border-t border-slate-100 text-xs font-bold text-blue-600">Repair time depends on the fault and parts required</div>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
@@ -64,10 +64,10 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
                 <Wrench className="w-8 h-8 text-amber-500 mb-4" />
                 <h3 className="text-lg font-bold text-slate-900 mb-2">Loud Pump Vibration & Noise</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  A rattling or screeching booster pump signals worn-out internal diaphragm bearings or low input water pressure. We repair or replace 75 GPD / 100 GPD copper booster pumps with 1-year warranty.
+                  A rattling or screeching booster pump signals worn-out internal diaphragm bearings or low input water pressure. We inspect 75 GPD / 100 GPD booster pumps and explain compatible repair or replacement options. Applicable parts warranty is confirmed before work begins.
                 </p>
               </div>
-              <div className="mt-4 pt-4 border-t border-slate-100 text-xs font-bold text-amber-600">100% Copper Replacement</div>
+              <div className="mt-4 pt-4 border-t border-slate-100 text-xs font-bold text-amber-600">Compatible Pump Options</div>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
