@@ -3248,11 +3248,11 @@ export default function App() {
                     <span>Primary: +91 8341256965</span>
                   </a>
                   <a
-                    href="tel:+918341256965"
+                    href="tel:+918885556965"
                     className="text-xs font-bold text-slate-650 hover:text-slate-800 bg-slate-50 hover:bg-slate-100 border border-slate-200 px-3 py-2 rounded-xl transition-all flex items-center gap-1.5"
                   >
                     <Phone className="w-3.5 h-3.5 text-slate-500 shrink-0" />
-                    <span>Secondary: +91 8341256965</span>
+                    <span>Secondary: +91 8885556965</span>
                   </a>
                 </div>
               </form>
