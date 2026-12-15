@@ -102,11 +102,11 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
-                  href="tel:+918885556965"
+                  href="tel:+918341256965"
                   className="inline-flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-blue-600/30 transition-all text-sm group"
                 >
                   <PhoneCall className="w-4 h-4 group-hover:rotate-12 transition-transform" />
-                  Call Now: +91 8885556965
+                  Call Now: +91 8341256965
                 </a>
                 <a
                   href="https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20need%20RO%20service%20in%20"
@@ -363,10 +363,10 @@ export const LocationServicePage: React.FC<LocationServicePageProps> = ({ locati
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="bg-white text-blue-600 hover:bg-blue-50 font-bold px-6 py-3.5 rounded-xl shadow-md text-sm transition-all flex items-center gap-2"
             >
-              <Phone className="w-4 h-4" /> Call +91 8885556965
+              <Phone className="w-4 h-4" /> Call +91 8341256965
             </a>
             <a
               href="https://wa.me/918885556965"

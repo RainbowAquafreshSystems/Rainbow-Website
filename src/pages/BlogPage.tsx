@@ -86,7 +86,7 @@ export const BlogPage: React.FC = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900 text-sm">Published by Rainbow Aquafresh Systems Technical Desk</h4>
-                    <p className="text-xs text-slate-600">Over 20+ years of hands-on water purification & TDS testing expertise in Hyderabad.</p>
+                    <p className="text-xs text-slate-600">Over 25 years of hands-on water purification & TDS testing expertise in Hyderabad.</p>
                   </div>
                 </div>
 
@@ -94,7 +94,7 @@ export const BlogPage: React.FC = () => {
                   href={`tel:${CONTACT_INFO.rawPhones[0]}`}
                   className="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-5 py-3 rounded-xl shadow-md transition shrink-0 flex items-center gap-2"
                 >
-                  <Phone className="w-4 h-4" /> Call +91 8885556965
+                  <Phone className="w-4 h-4" /> Call +91 8341256965
                 </a>
               </div>
             </article>

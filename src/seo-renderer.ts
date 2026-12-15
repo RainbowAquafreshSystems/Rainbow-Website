@@ -75,7 +75,7 @@ const COMMON_FOOTER = `
 export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   "/": {
     title: "Rainbow Aquafresh Systems | RO Service & Sales Hyderabad",
-    description: "Rainbow Aquafresh Systems provides RO water purifier sales, installation, repair, AMC and commercial RO plant solutions in Hyderabad. Call +91 8341256965.",
+    description: "Rainbow Aquafresh Systems brings 25 years of Hyderabad experience in RO sales, installation, repair, AMC and commercial RO plants. Call +91 8341256965.",
     keywords: "RO Water Purifier Hyderabad, RO Service Hyderabad, RO Repair Near Me, Water Purifier Service Hyderabad, Commercial RO Plant Hyderabad, RO Installation Hyderabad, Rainbow Aquafresh Systems",
     canonical: "https://www.rainbowafs.com/",
     h1: "RO Water Purifier Sales, Installation & Repair in Hyderabad",

@@ -41,7 +41,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     "image": "https://www.rainbowafs.com/assets/images/young_indian_lady_drinking_water_1782205858892.jpg",
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-water-purifier-service-kothapet-hyderabad",
-    "telephone": "+91 88855 56965",
+    "telephone": "+91 83412 56965",
     "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
@@ -110,7 +110,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     "provider": {
       "@type": "LocalBusiness",
       "name": "Rainbow Aquafresh Systems",
-      "telephone": "+91 88855 56965"
+      "telephone": "+91 83412 56965"
     },
     "areaServed": {
       "@type": "Place",
@@ -219,11 +219,11 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
     },
     {
       question: "Do you handle Commercial RO Plants for hostels, schools, and offices in Kothapet?",
-      answer: "Yes! Kothapet has numerous educational institutes, coaching centers, hospitals, and commercial complexes. We manufacture, install, and maintain commercial RO water plants ranging from 25 LPH, 50 LPH, 100 LPH, up to 1000 LPH with stainless steel skids and automatic dosing pumps."
+      answer: "Yes! Kothapet has numerous educational institutes, coaching centers, hospitals, and commercial complexes. We manufacture, install, and maintain commercial RO water plants ranging from 100 LPH, 250 LPH, 500 LPH, up to 1000 LPH with stainless steel skids and automatic dosing pumps."
     },
     {
       question: "How can I book same-day RO service in Kothapet with Rainbow Aquafresh?",
-      answer: "You can call us directly on +91 88855 56965 or +91 83412 56965. You can also send a direct message on WhatsApp for instant doorstep engineer assignment."
+      answer: "You can call us directly on +91 83412 56965 or +91 83412 56965. You can also send a direct message on WhatsApp for instant doorstep engineer assignment."
     }
   ];
 
@@ -294,7 +294,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span>20+ Yrs Hyderabad EEAT</span>
+                  <span>25 Years Hyderabad EEAT</span>
                 </div>
               </div>
 
@@ -306,10 +306,10 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                   <Wrench className="w-5 h-5" /> Book Service Online Now
                 </button>
                 <a
-                  href="tel:+918885556965"
+                  href="tel:+918341256965"
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-600/30 transition-all flex items-center justify-center gap-2 text-sm cursor-pointer hover:scale-[1.02]"
                 >
-                  <PhoneCall className="w-5 h-5" /> Call Technician: +91 88855 56965
+                  <PhoneCall className="w-5 h-5" /> Call Technician: +91 83412 56965
                 </a>
               </div>
             </div>
@@ -384,7 +384,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               However, families and business owners in Kothapet face unique drinking water challenges. Ground water drawn from deep borewells in the Saroornagar catchment belt frequently records Total Dissolved Solids (TDS) levels ranging from <strong className="text-slate-800 font-semibold">750 ppm to over 1600 ppm</strong>. High concentrations of calcium hardness, magnesium, fluorides, and dissolved salts impart a bitter taste, leave white chalky scaling on kitchen utensils, and pose long-term health risks if consumed untreated. Even areas receiving municipal Krishna or Manjeera surface water experience seasonal pipe turbidities, chlorine odors, and silt contamination during monsoon months.
             </p>
             <p className="text-slate-600 text-base leading-relaxed">
-              This is where <a href="/" className="text-blue-600 font-bold hover:underline">Rainbow Aquafresh Systems</a> steps in. With over two decades of localized expertise in Hyderabad, we deliver end-to-end, trustworthy <strong className="text-slate-900 font-semibold">RO Water Purifier Service in Kothapet</strong>. From instant 30-minute breakdown repairs to precision digital TDS calibration, genuine membrane replacements, domestic RO installations, and commercial water treatment plants, our team ensures your family consumes 100% pure, mineral-enriched drinking water every single day.
+              This is where <a href="/" className="text-blue-600 font-bold hover:underline">Rainbow Aquafresh Systems</a> steps in. With 25 years of localized expertise in Hyderabad, we deliver end-to-end, trustworthy <strong className="text-slate-900 font-semibold">RO Water Purifier Service in Kothapet</strong>. From instant 30-minute breakdown repairs to precision digital TDS calibration, genuine membrane replacements, domestic RO installations, and commercial water treatment plants, our team ensures your family consumes 100% pure, mineral-enriched drinking water every single day.
             </p>
           </div>
 
@@ -790,7 +790,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
                 Commercial RO Plants for Schools, Hostels & Offices in Kothapet
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Kothapet and adjacent Chaitanyapuri host dozens of junior colleges, coaching institutions, private hospitals, corporate offices, and student hostels requiring thousands of liters of safe drinking water daily. Rainbow Aquafresh Systems manufactures and maintains high-performance Commercial RO Plants ranging from <strong className="text-slate-800 font-semibold">25 LPH, 50 LPH, 100 LPH, 250 LPH, up to 1000 LPH</strong> capacity.
+                Kothapet and adjacent Chaitanyapuri host dozens of junior colleges, coaching institutions, private hospitals, corporate offices, and student hostels requiring thousands of liters of safe drinking water daily. Rainbow Aquafresh Systems manufactures and maintains high-performance Commercial RO Plants ranging from <strong className="text-slate-800 font-semibold">100 LPH, 250 LPH, 500 LPH, up to 1000 LPH</strong> capacity.
               </p>
               <p className="text-slate-600 text-sm leading-relaxed">
                 Built with heavy-duty SS 304 food-grade skids, automatic multiport backwash valves, antiscalant dosing pumps, and high-pressure raw water pumps, our commercial plants operate reliably even under heavy 20-hour continuous duties. Check our full <a href="/commercial-ro-plants" className="text-blue-600 font-bold hover:underline">Commercial RO Plants Range</a>.
@@ -799,7 +799,7 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
               <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-bold text-slate-800">
                 <div className="bg-white p-3 rounded-xl border border-slate-200 flex items-center gap-2">
                   <Building className="w-4 h-4 text-blue-600 shrink-0" />
-                  <span>25 LPH – 100 LPH Compact Plants</span>
+                  <span>100 LPH – 250 LPH Compact Plants</span>
                 </div>
                 <div className="bg-white p-3 rounded-xl border border-slate-200 flex items-center gap-2">
                   <Building className="w-4 h-4 text-blue-600 shrink-0" />
@@ -924,16 +924,16 @@ export const KothapetServicePage: React.FC<KothapetServicePageProps> = ({ onOpen
             
             <div className="flex flex-col sm:flex-row justify-center gap-4 text-sm font-bold pt-2">
               <a 
-                href="tel:+918885556965" 
+                href="tel:+918341256965" 
                 className="bg-emerald-500 hover:bg-emerald-400 text-white px-6 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg"
               >
-                <PhoneCall className="w-4 h-4" /> Call +91 88855 56965
+                <PhoneCall className="w-4 h-4" /> Call +91 83412 56965
               </a>
               <a 
-                href="tel:+918341256965" 
+                href="tel:+918885556965" 
                 className="bg-blue-600 hover:bg-blue-500 text-white px-6 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg"
               >
-                <PhoneCall className="w-4 h-4" /> Call +91 83412 56965
+                <PhoneCall className="w-4 h-4" /> Call +91 88855 56965
               </a>
             </div>
           </div>

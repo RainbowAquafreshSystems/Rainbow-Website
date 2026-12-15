@@ -52,8 +52,8 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     setOpenFaq(openFaq === idx ? null : idx);
   };
 
-  const contactPhone1 = "8885556965";
-  const contactPhone2 = "8341256965";
+  const contactPhone1 = "8341256965";
+  const contactPhone2 = "8885556965";
   const whatsappNumber = "918885556965";
 
   const faqs = [
@@ -115,7 +115,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     },
     {
       q: "How can I book an RO filter replacement service with Rainbow Aquafresh?",
-      a: "You can book instantly by calling us at +91 8885556965 or sending a message on WhatsApp. You can also click the 'Book Service Now' button on this page to schedule a technician visit at your convenient time."
+      a: "You can book instantly by calling us at +91 8341256965 or sending a message on WhatsApp. You can also click the 'Book Service Now' button on this page to schedule a technician visit at your convenient time."
     }
   ];
 
@@ -140,7 +140,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
     "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner.jpg",
     "@id": "https://www.rainbowafs.com/#organization",
     "url": "https://www.rainbowafs.com/ro-filter-replacement-hyderabad",
-    "telephone": "+918885556965",
+    "telephone": "+918341256965",
     "priceRange": "₹350 - ₹2500",
     "address": {
       "@type": "PostalAddress",
@@ -666,14 +666,14 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               Why Choose Rainbow Aquafresh Systems for RO Filter Replacement?
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm">
-              Hyderabad’s most trusted water purifier service provider with 20+ years of technical excellence and thousands of satisfied families.
+              Hyderabad’s most trusted water purifier service provider with 25 years of technical excellence and thousands of satisfied families.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-2">
             <div className="bg-slate-800/70 p-6 rounded-2xl border border-slate-700 space-y-2">
               <Award className="w-8 h-8 text-blue-400" />
-              <h3 className="text-lg font-bold text-white">20+ Years Experience</h3>
+              <h3 className="text-lg font-bold text-white">25 Years Experience</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Deep expertise in Hyderabad groundwater chemistry, TDS dynamics, and multi-stage RO filtration mechanics.
               </p>
@@ -760,7 +760,7 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
               <span className="w-8 h-8 rounded-full bg-blue-600 text-white font-extrabold flex items-center justify-center text-sm mb-3">1</span>
               <h3 className="text-base font-extrabold text-slate-900">Step 1: Book Service</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Schedule your appointment online or call +91 8885556965 to discuss a convenient appointment anywhere in Hyderabad.
+                Schedule your appointment online or call +91 8341256965 to discuss a convenient appointment anywhere in Hyderabad.
               </p>
             </div>
 
@@ -894,13 +894,13 @@ export const FilterReplacementPage: React.FC<FilterReplacementPageProps> = ({ on
             <div className="bg-white p-2 rounded-2xl border border-slate-200 shadow-2xs group overflow-hidden">
               <img
                 src={comm50}
-                alt="50 LPH Commercial RO Plant Filter Cartridge Change in Hyderabad Restaurant"
+                alt="Commercial RO Plant Filter Cartridge Change in Hyderabad Restaurant"
                 width="300"
                 height="300"
                 loading="lazy"
                 className="w-full h-40 object-cover rounded-xl group-hover:scale-105 transition-transform duration-300"
               />
-              <p className="text-[11px] font-bold text-slate-700 mt-2 text-center truncate">Commercial 50 LPH Filter</p>
+              <p className="text-[11px] font-bold text-slate-700 mt-2 text-center truncate">Commercial RO Filter</p>
             </div>
 
             <div className="bg-white p-2 rounded-2xl border border-slate-200 shadow-2xs group overflow-hidden">
