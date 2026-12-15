@@ -342,7 +342,7 @@ export default function App() {
   const [commercialEnquiryForm, setCommercialEnquiryForm] = useState({
     name: '',
     mobile: '',
-    capacity: '25 LPH',
+    capacity: '100 LPH',
     msg: ''
   });
 
@@ -601,7 +601,7 @@ export default function App() {
     } else {
       setAreaSearchResult({
         name: 'Custom Zone / Outer Area',
-        notes: 'We frequently service outer Hyderabad zones too! Contact +91 8885556965 to speak directly with an expert.'
+        notes: 'We frequently service outer Hyderabad zones too! Contact +91 8341256965 to speak directly with an expert.'
       });
     }
   };
@@ -712,7 +712,7 @@ export default function App() {
                 <div className="flex flex-col justify-center">
                   
                   <span className="bg-blue-100 text-blue-700 text-[11px] font-bold px-3.5 py-1.5 rounded-full w-fit mb-3.5 uppercase tracking-wider flex items-center gap-1.5 self-start">
-                    <Award className="w-3.5 h-3.5 text-blue-600" /> 20+ Years Excellence
+                    <Award className="w-3.5 h-3.5 text-blue-600" /> 25 Years Excellence
                   </span>
                   
                   <p className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 leading-[1.15] mb-3 tracking-tight">
@@ -798,7 +798,7 @@ export default function App() {
               <span className="text-xs font-black uppercase tracking-widest text-blue-700 block mb-1">EXPERIENCE EXCELLENCE</span>
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-2 tracking-tight">Why Choose Rainbow Aquafresh Systems</h2>
               <p className="text-slate-500 font-normal mt-3 text-sm leading-relaxed">
-                Celebrating over two decades of pristine customer services in the Hyderabad water purification marketplace. We value complete clarity, high-grade spares, and transparent communication.
+                Celebrating 25 years of water purification service in the Hyderabad market. We value complete clarity, high-grade spares, and transparent communication.
               </p>
             </div>
 
@@ -809,7 +809,7 @@ export default function App() {
                   <div className="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600">
                     <Award className="w-5 h-5" />
                   </div>
-                  <h4 className="font-extrabold text-slate-900 text-base">20+ Years Experience</h4>
+                  <h4 className="font-extrabold text-slate-900 text-base">25 Years Experience</h4>
                   <p className="text-xs text-slate-500 leading-relaxed font-normal">Operational robust knowledge since 2006. We understand different regional mineral hardiness across Hyderabad.</p>
                 </div>
                 <span className="text-[10px] uppercase font-bold text-blue-600 mt-5 tracking-wider font-mono">Expert Standard</span>
@@ -1336,7 +1336,7 @@ export default function App() {
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black tracking-tight text-slate-900 mt-2">Need high-volume RO purifiers?</h3>
                 <p className="text-xs sm:text-sm text-slate-500 max-w-xl font-normal leading-relaxed">
-                  We manufacture custom industrial grade Stainless Steel RO Plants starting from 25 LPH to 1000 LPH, perfect for Hyderabad hostels, multi-floor offices, and food processing mills.
+                  We manufacture custom industrial grade Stainless Steel RO Plants starting from 100 LPH to 1000 LPH, perfect for Hyderabad hostels, multi-floor offices, and food processing mills.
                 </p>
               </div>
               <button
@@ -3072,7 +3072,7 @@ export default function App() {
         <div className="pointer-events-auto">
           <a
             id="floating-call-button"
-            href="tel:+918885556965"
+            href="tel:+918341256965"
             className="flex items-center gap-2 bg-blue-650 hover:bg-blue-700 text-white font-black px-4.5 py-3 rounded-full shadow-lg shadow-blue-500/20 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 active:scale-95 group border border-blue-400/20"
           >
             <Phone className="w-4 h-4 text-white fill-white group-hover:rotate-12 transition-transform shrink-0" />
@@ -3241,11 +3241,11 @@ export default function App() {
                 <p className="text-[10px] text-center text-slate-400 font-bold uppercase tracking-widest mt-1">Or Call Support Lines Directly</p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-1.5 pt-2 border-t border-slate-100">
                   <a
-                    href="tel:+918885556965"
+                    href="tel:+918341256965"
                     className="text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50/50 hover:bg-blue-100 border border-blue-100 px-3 py-2 rounded-xl transition-all flex items-center gap-1.5"
                   >
                     <Phone className="w-3.5 h-3.5 animate-pulse text-blue-500 shrink-0" />
-                    <span>Primary: +91 8885556965</span>
+                    <span>Primary: +91 8341256965</span>
                   </a>
                   <a
                     href="tel:+918341256965"
@@ -3441,10 +3441,10 @@ export default function App() {
                       Whether you run a manufacturing facility, a hostel, a school, or a corporate workspace, clean water is a fundamental requirement. A standard domestic filter is insufficient for high-volume requirements. This is where a custom **Commercial RO Plant** becomes indispensable.
                     </p>
                     <p className="mt-2 leading-relaxed">
-                      Our commercial systems start from 25 LPH up to 5000 LPH, using heavy-duty booster pumps and high-flux multi-port media vessels. Investing in proper industrial systems reduces plumbing scale blockages, keeps cafeteria food fresh and safe, and protects boiler equipment from calcification.
+                      Our commercial systems start from 100 LPH up to 5000 LPH, using heavy-duty booster pumps and high-flux multi-port media vessels. Investing in proper industrial systems reduces plumbing scale blockages, keeps cafeteria food fresh and safe, and protects boiler equipment from calcification.
                     </p>
                     <p className="mt-2 leading-relaxed text-blue-700 font-bold">
-                      Ready to upgrade? Call +91 8885556965 to book a free on-site water quality assessment and commercial layout drafting today!
+                      Ready to upgrade? Call +91 8341256965 to book a free on-site water quality assessment and commercial layout drafting today!
                     </p>
                   </div>
                 </div>
