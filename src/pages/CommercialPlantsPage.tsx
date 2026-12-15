@@ -29,10 +29,10 @@ export const CommercialPlantsPage: React.FC<CommercialPlantsPageProps> = ({ onOp
               Request Plant Quotation <ArrowRight className="w-5 h-5" />
             </button>
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl shadow-md transition"
             >
-              <Phone className="w-5 h-5" /> Speak to Engineer: +91 8885556965
+              <Phone className="w-5 h-5" /> Speak to Engineer: +91 8341256965
             </a>
           </div>
         </div>
@@ -51,7 +51,7 @@ export const CommercialPlantsPage: React.FC<CommercialPlantsPageProps> = ({ onOp
             <div className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-md flex flex-col justify-between">
               <div>
                 <span className="bg-blue-50 text-blue-700 font-extrabold text-xs px-3 py-1 rounded-full uppercase">Light Institutional</span>
-                <h3 className="text-2xl font-bold text-slate-900 mt-4">25 LPH & 50 LPH Plants</h3>
+                <h3 className="text-2xl font-bold text-slate-900 mt-4">100 LPH & 250 LPH Plants</h3>
                 <p className="text-slate-600 text-xs mt-3 leading-relaxed">
                   Ideal for schools, clinics, restaurants, and small corporate offices (20 to 100 persons). Compact skid mounting with commercial 300 GPD high-rejection TFC membranes and heavy-duty dual booster pumps.
                 </p>
