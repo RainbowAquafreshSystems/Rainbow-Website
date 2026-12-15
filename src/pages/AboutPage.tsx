@@ -33,7 +33,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
   const faqs = [
     {
       question: "How long has Rainbow Aquafresh Systems operated in Hyderabad?",
-      answer: "Rainbow Aquafresh Systems was established in 2004 in Malakpet, Hyderabad. For more than 20 consecutive years, we have provided residential and commercial water purification sales, repair, and annual maintenance contracts across Greater Hyderabad and Secunderabad."
+      answer: "Rainbow Aquafresh Systems has 25 years of experience in Hyderabad, providing residential and commercial water purification sales, repair, and annual maintenance contracts across Greater Hyderabad and Secunderabad."
     },
     {
       question: "What range of services does Rainbow Aquafresh Systems provide?",
@@ -70,13 +70,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
           {/* Header */}
           <div className="bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-blue-50 text-center max-w-4xl mx-auto">
             <span className="bg-blue-100 text-blue-700 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-4 inline-block">
-              20+ Years of Drinking Water Excellence (Est. 2004)
+              25 Years of Drinking Water Excellence
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
               About Rainbow Aquafresh Systems
             </h1>
             <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
-              For over two decades, Rainbow Aquafresh Systems has stood as Hyderabad's benchmark for drinking water purification engineering, sales, emergency doorstep repairs, and commercial water plant installations.
+              With 25 years of experience in the Hyderabad market, Rainbow Aquafresh Systems provides drinking water purification sales, doorstep repairs, AMC maintenance, and commercial water plant solutions.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <button
@@ -86,10 +86,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 Consult Our Engineers <ArrowRight className="w-5 h-5" />
               </button>
               <a
-                href="tel:+918885556965"
+                href="tel:+918341256965"
                 className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl shadow-md transition"
               >
-                <Phone className="w-5 h-5" /> +91 8885556965
+                <Phone className="w-5 h-5" /> +91 8341256965
               </a>
               <a
                 href="https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20have%20an%20inquiry"
@@ -107,7 +107,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
             <div className="space-y-6">
               <span className="text-blue-600 font-bold text-xs uppercase tracking-wider">Our Heritage</span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                Solving Hyderabad's Complex Water Challenges Since 2004
+                Solving Hyderabad's Complex Water Challenges for 25 Years
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 What began as a specialized technical repair and assembly workshop in Malakpet has grown into a premier water treatment network serving households, gated communities, hospitals, academic institutions, and manufacturing facilities across Greater Hyderabad, Telangana, and Andhra Pradesh.
@@ -122,7 +122,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
 
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-blue-50 p-6 rounded-2xl border border-blue-100 text-center space-y-2">
-                <div className="text-3xl sm:text-4xl font-extrabold text-blue-600">20+</div>
+                <div className="text-3xl sm:text-4xl font-extrabold text-blue-600">25+</div>
                 <div className="text-xs font-bold text-slate-700 uppercase">Years of Service</div>
                 <p className="text-[11px] text-slate-500">Unbroken track record across Telangana</p>
               </div>
@@ -354,8 +354,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm">Helpline Numbers</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Primary: <a href="tel:+918885556965" className="text-blue-600 font-bold">+91 8885556965</a><br />
-                  Alternate: <a href="tel:+918341256965" className="text-blue-600 font-bold">+91 8341256965</a>
+                  Primary: <a href="tel:+918341256965" className="text-blue-600 font-bold">+91 8341256965</a><br />
+                  Alternate: <a href="tel:+918885556965" className="text-blue-600 font-bold">+91 8885556965</a>
                 </p>
               </div>
 
