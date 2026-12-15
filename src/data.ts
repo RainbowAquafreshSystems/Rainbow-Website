@@ -343,24 +343,6 @@ export const DOMESTIC_PRODUCTS: Product[] = [
 
 export const COMMERCIAL_CAPACITIES: CommercialCapacity[] = [
   {
-    id: '25-lph',
-    capacity: '25 LPH',
-    hourlyOutput: '25 Litres Per Hour',
-    idealFor: 'Small offices, clinics, showrooms, and large villas of 10-25 people',
-    applications: ['Staff drinking water', 'Coffee machines', 'Small clinics & dental setups'],
-    features: ['Dual 150 GPD booster pumps', 'Robust twin GPD membranes', 'Sleek stainless steel skid frame', 'Compact wall-mountable setup'],
-    specs: ['Purification Stages: RO + Active Carbon + Sediment pre-filters', 'Duty Cycle: 4-6 hours daily', 'Power Consumption: 60W']
-  },
-  {
-    id: '50-lph',
-    capacity: '50 LPH',
-    hourlyOutput: '50 Litres Per Hour',
-    idealFor: 'Mid-sized corporate offices, gyms, schools, and bakeries with 25-60 people',
-    applications: ['Bulk dining drinking water', 'Kitchen cooking prep', 'High volume cafeteria counters'],
-    features: ['Heavy-duty steel support structure', 'Water flow meter integration', 'Auto flushing electronic valve', 'Dry run safety sensor system'],
-    specs: ['Purification Stages: Heavy Prefiltration + Dual RO path + Post Carbon', 'Duty Cycle: 6-8 hours daily', 'Power Consumption: 120W']
-  },
-  {
     id: '100-lph',
     capacity: '100 LPH',
     hourlyOutput: '100 Litres Per Hour',
@@ -485,7 +467,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
   { name: 'Kukatpally', pincodes: ['500072', '500085'], notes: 'Next-day installation schedules' },
   { name: 'Miyapur', pincodes: ['500049'], notes: 'Trained technician coverage area' },
   { name: 'Gachibowli', pincodes: ['500032', '500081'], notes: 'Corporate office customized AMC solutions' },
-  { name: 'Hyderabad (All Major Zones)', pincodes: [], notes: 'Contact +91 8885556965 for same-day priority service across Hyderabad!' }
+  { name: 'Hyderabad (All Major Zones)', pincodes: [], notes: 'Contact +91 8341256965 for same-day priority service across Hyderabad!' }
 ];
 
 export const GOOGLE_REVIEWS: CustomerReview[] = [
@@ -559,8 +541,8 @@ export const CONTACT_INFO = {
   companyName: 'Rainbow Aquafresh Systems',
   tagline: 'Complete Water Purifier Solutions',
   address: '16-10-27/109, MCH Colony, Malakpet, Hyderabad, Telangana 500036',
-  phones: ['+91 8885556965', '+91 8341256965'],
-  rawPhones: ['+918885556965', '+918341256965'],
+  phones: ['+91 8341256965', '+91 8885556965'],
+  rawPhones: ['+918341256965', '+918885556965'],
   whatsapp: '+918885556965',
   website: 'www.rainbowafs.com',
   instagram: 'rainbow_aquafresh_systems',
