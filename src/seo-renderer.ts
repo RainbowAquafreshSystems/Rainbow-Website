@@ -376,7 +376,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918885556965",
+          "telephone": "+918341256965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -575,7 +575,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/about": {
     title: "About Rainbow Aquafresh Systems | Hyderabad RO Experts",
-    description: "Learn about Rainbow Aquafresh Systems, Hyderabad's trusted water purification sales, repair & commercial RO specialists since 2004. Call +91 8341256965.",
+    description: "Learn about Rainbow Aquafresh Systems, Hyderabad's trusted water purification sales, repair & commercial RO specialists with 25 years of experience in Hyderabad. Call +91 8341256965.",
     keywords: "About Rainbow Aquafresh Systems, RO water purifier company Hyderabad, RO experts Hyderabad, commercial RO plant manufacturers Hyderabad, water purifier service Hyderabad",
     canonical: "https://www.rainbowafs.com/about",
     h1: "About Rainbow Aquafresh Systems",
@@ -603,12 +603,11 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "@type": "AboutPage",
         "name": "About Rainbow Aquafresh Systems",
         "url": "https://www.rainbowafs.com/about",
-        "description": "Established in 2004, Rainbow Aquafresh Systems is Hyderabad's trusted water purification sales, doorstep repair, AMC maintenance, and commercial RO plant engineering specialist.",
+        "description": "Rainbow Aquafresh Systems brings 25 years of experience in Hyderabad in water purification sales, doorstep repair, AMC maintenance, and commercial RO plant solutions.",
         "mainEntity": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "foundingDate": "2004",
-          "telephone": "+918885556965",
+          "telephone": "+918341256965",
           "email": "rainbow.afs@gmail.com",
           "url": "https://www.rainbowafs.com/",
           "image": "https://www.rainbowafs.com/assets/rainbow_aquafresh_banner_1782197155821.jpg",
@@ -642,7 +641,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             "name": "How long has Rainbow Aquafresh Systems operated in Hyderabad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Rainbow Aquafresh Systems was established in 2004 in Malakpet, Hyderabad. For over 20 continuous years, we have provided residential and commercial water purification sales, repair, and annual maintenance contracts across Greater Hyderabad."
+              "text": "Rainbow Aquafresh Systems has 25 years of experience serving residential and commercial water purification customers across Greater Hyderabad."
             }
           },
           {
@@ -693,7 +692,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <section style="margin-bottom: 40px;">
           <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">About Rainbow Aquafresh Systems</h1>
           <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Founded in 2004, <strong>Rainbow Aquafresh Systems</strong> has stood as Hyderabad's trusted benchmark for drinking water purification engineering, sales, emergency doorstep repairs, and commercial water plant installations for over two decades.
+            With 25 years of experience in the Hyderabad market, <strong>Rainbow Aquafresh Systems</strong> provides drinking water purification sales, doorstep repairs, AMC maintenance, and commercial water plant solutions.
           </p>
           <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
             What began as a specialized technical repair and assembly workshop in Malakpet has expanded into a comprehensive water treatment network serving households, residential gated communities, hospitals, academic institutions, and manufacturing facilities across Greater Hyderabad, Telangana, and Andhra Pradesh.
@@ -795,7 +794,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <div style="display: flex; flex-direction: column; gap: 16px;">
             <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">How long has Rainbow Aquafresh Systems operated in Hyderabad?</h3>
-              <p style="color: #475569; margin: 0; font-size: 14px;">Rainbow Aquafresh Systems was established in 2004 in Malakpet, Hyderabad. For over 20 continuous years, we have provided residential and commercial water purification sales, repair, and annual maintenance contracts across Greater Hyderabad.</p>
+              <p style="color: #475569; margin: 0; font-size: 14px;">Rainbow Aquafresh Systems has 25 years of experience serving residential and commercial water purification customers across Greater Hyderabad.</p>
             </div>
             <div style="border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; background: #ffffff;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">What range of services does Rainbow Aquafresh Systems provide?</h3>
@@ -1068,7 +1067,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918885556965",
+          "telephone": "+918341256965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -1437,7 +1436,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918885556965",
+          "telephone": "+918341256965",
           "url": "https://www.rainbowafs.com/",
           "address": {
             "@type": "PostalAddress",
@@ -1757,7 +1756,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": `Rainbow Aquafresh Systems - ${loc.name}`,
-        "telephone": "+918885556965",
+        "telephone": "+918341256965",
         "url": `https://www.rainbowafs.com/${loc.slug}`,
         "address": {
           "@type": "PostalAddress",
@@ -1902,7 +1901,7 @@ Object.entries(SPECIALIZED_SERVICES_DATA).forEach(([key, srv]) => {
         "provider": {
           "@type": "LocalBusiness",
           "name": "Rainbow Aquafresh Systems",
-          "telephone": "+918885556965",
+          "telephone": "+918341256965",
           "url": "https://www.rainbowafs.com/"
         },
         "areaServed": [
