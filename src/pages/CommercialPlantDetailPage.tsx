@@ -41,7 +41,7 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
       "Hotels, Restaurants & Commercial Kitchens"
     ],
     keySpecs: [
-      { label: "Capacities Available", value: "50 LPH, 100 LPH, 250 LPH, 500 LPH, 1000 LPH, 2000 LPH" },
+      { label: "Capacities Available", value: "100 LPH, 250 LPH, 500 LPH, 1000 LPH, 2000 LPH" },
       { label: "High Pressure Pump", value: "CRI / CNP Stainless Steel Vertical Multistage Pump" },
       { label: "Membranes", value: "Dow Filmtec / Hydranautics 4040 / 8040 Industrial Elements" }
     ],
@@ -108,11 +108,11 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
-                  href="tel:+918885556965"
+                  href="tel:+918341256965"
                   className="inline-flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-blue-600/30 transition-all text-sm group"
                 >
                   <PhoneCall className="w-4 h-4 group-hover:rotate-12 transition-transform" />
-                  Commercial Hotline: +91 8885556965
+                  Commercial Hotline: +91 8341256965
                 </a>
                 <a
                   href={`https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20need%20a%20quotation%20for%20${encodeURIComponent(plant.title)}`}
@@ -279,10 +279,10 @@ export const CommercialPlantDetailPage: React.FC<CommercialPlantDetailPageProps>
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="bg-white text-blue-600 hover:bg-blue-50 font-bold px-6 py-3.5 rounded-xl shadow-md text-sm transition-all flex items-center gap-2"
             >
-              <Phone className="w-4 h-4" /> Call +91 8885556965
+              <Phone className="w-4 h-4" /> Call +91 8341256965
             </a>
           </div>
         </div>
