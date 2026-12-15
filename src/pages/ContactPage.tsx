@@ -53,10 +53,10 @@ export const ContactPage: React.FC = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-blue-600/30 transition transform hover:-translate-y-0.5"
             >
-              <Phone className="w-5 h-5" /> Primary Helpline: +91 8885556965
+              <Phone className="w-5 h-5" /> Primary Helpline: +91 8341256965
             </a>
             <a
               href={`https://wa.me/918885556965?text=${encodeURIComponent('Hi Rainbow Aquafresh Systems, I want to book RO service in Hyderabad.')}`}
@@ -156,10 +156,10 @@ export const ContactPage: React.FC = () => {
                 </p>
                 <div className="pt-2 flex flex-wrap justify-center gap-3">
                   <a
-                    href="tel:+918885556965"
+                    href="tel:+918341256965"
                     className="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-xs transition"
                   >
-                    Need Urgent Help? Call +91 8885556965
+                    Need Urgent Help? Call +91 8341256965
                   </a>
                   <a
                     href={`https://wa.me/918885556965?text=${encodeURIComponent(whatsappMsg)}`}
