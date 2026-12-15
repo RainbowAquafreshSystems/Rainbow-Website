@@ -41,8 +41,8 @@ const COMMON_FOOTER = `
   <h2 style="font-size: 22px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Rainbow Aquafresh Systems — Hyderabad Customer Support</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; font-size: 14px; color: #475569; line-height: 1.6;">
     <div>
-      <p style="margin-bottom: 8px;"><strong>Primary Phone:</strong> <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a></p>
-      <p style="margin-bottom: 8px;"><strong>Alternate Support:</strong> <a href="tel:+918341256965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8341256965</a></p>
+      <p style="margin-bottom: 8px;"><strong>Primary Phone:</strong> <a href="tel:+918341256965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8341256965</a></p>
+      <p style="margin-bottom: 8px;"><strong>Alternate Support:</strong> <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a></p>
       <p style="margin-bottom: 8px;"><strong>WhatsApp Support:</strong> <a href="https://wa.me/918885556965" style="color: #16a34a; font-weight: bold; text-decoration: none;">Chat with RO Expert</a></p>
       <p style="margin-bottom: 0;"><strong>Customer Support Email:</strong> support@rainbowafs.com</p>
     </div>
@@ -58,7 +58,7 @@ const COMMON_FOOTER = `
   </div>
 </section>
 <footer style="margin-top: 30px; padding: 24px 20px; border-top: 1px solid #e2e8f0; background: #ffffff; text-align: center; font-size: 13px; color: #64748b;">
-  <p style="margin-bottom: 8px;">&copy; 2026 Rainbow Aquafresh Systems. All rights reserved. Hyderabad's Trusted Water Purification Experts Since 2004.</p>
+  <p style="margin-bottom: 8px;">&copy; 2026 Rainbow Aquafresh Systems. All rights reserved. 25 years of water purification experience in Hyderabad.</p>
   <p style="margin: 0;">
     <a href="/" style="color: #2563eb; text-decoration: none; margin: 0 8px;">Home</a> |
     <a href="/products/" style="color: #2563eb; text-decoration: none; margin: 0 8px;">Products</a> |
@@ -75,7 +75,7 @@ const COMMON_FOOTER = `
 export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   "/": {
     title: "Rainbow Aquafresh Systems | RO Service & Sales Hyderabad",
-    description: "Rainbow Aquafresh Systems provides RO water purifier sales, installation, repair, AMC and commercial RO plant solutions in Hyderabad. Call +91 8885556965.",
+    description: "Rainbow Aquafresh Systems provides RO water purifier sales, installation, repair, AMC and commercial RO plant solutions in Hyderabad. Call +91 8341256965.",
     keywords: "RO Water Purifier Hyderabad, RO Service Hyderabad, RO Repair Near Me, Water Purifier Service Hyderabad, Commercial RO Plant Hyderabad, RO Installation Hyderabad, Rainbow Aquafresh Systems",
     canonical: "https://www.rainbowafs.com/",
     h1: "RO Water Purifier Sales, Installation & Repair in Hyderabad",
@@ -85,14 +85,14 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <section style="margin-bottom: 40px;">
           <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">RO Water Purifier Sales, Installation & Repair in Hyderabad</h1>
           <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Welcome to Rainbow Aquafresh Systems, Hyderabad's premier water purification sales, doorstep repair, AMC maintenance, and commercial RO plant engineering specialist since 2004. We deliver water treatment solutions to homes, apartments, schools, hospitals, and commercial establishments across Greater Hyderabad and Secunderabad.
+            Welcome to Rainbow Aquafresh Systems, Hyderabad water purification specialist with 25 years of experience in sales, doorstep repair, AMC maintenance, and commercial RO plant solutions. We deliver water treatment solutions to homes, apartments, schools, hospitals, and commercial establishments across Greater Hyderabad and Secunderabad.
           </p>
           <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
             Hyderabad groundwater varies drastically by locality, ranging from 800 PPM to over 2,200 PPM Total Dissolved Solids (TDS) in deep borewells. Our experienced water purification technicians carry calibrated digital testing equipment and 100% genuine replacement components directly to your doorstep subject to technician availability.
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 4px; margin-bottom: 30px;">
             <p style="margin: 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Emergency Doorstep RO Helpline: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Honest ₹300 Diagnostic
+              Emergency Doorstep RO Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Honest ₹300 Diagnostic
             </p>
           </div>
         </section>
@@ -103,7 +103,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <ul style="list-style-type: disc; padding-left: 24px; color: #334155; margin-bottom: 20px; line-height: 1.8;">
             <li><strong>Domestic RO Purifier Sales & Fitting:</strong> Modern multi-stage RO+UV+UF systems equipped with copper alkaline and mineral replenishment cartridges.</li>
             <li><strong>Doorstep Breakdown Repair & Troubleshooting:</strong> Resolving water leakages, low output flow, foul taste, vibrating booster pumps, and electrical power failures subject to technician availability.</li>
-            <li><strong>Authentic Filter & Membrane Replacement:</strong> Original USA Filmtec and  75/80/100 GPD high-rejection TFC membranes, spun sediment pre-filters, and activated carbon blocks.</li>
+            <li><strong>Authentic Filter & Membrane Replacement:</strong> Original USA Filmtec and 75/80/100 GPD high-rejection TFC membranes, spun sediment pre-filters, and activated carbon blocks.</li>
             <li><strong>Annual Maintenance Contracts (AMC):</strong> Comprehensive 365-day protection plans with coverage and pricing confirmed before enrollment.</li>
             <li><strong>Commercial & Industrial RO Plants:</strong> Custom-engineered stainless steel and FRP skids from 100–10,000 LPH for institutions, hostels, and gated communities.</li>
           </ul>
@@ -155,7 +155,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/products/": {
     title: "RO Water Purifiers & Spare Parts Hyderabad | Rainbow",
-    description: "Buy domestic RO purifiers, commercial RO plants & spare membranes in Hyderabad. Original factory parts & experienced technicians. Call +91 8885556965.",
+    description: "Buy domestic RO purifiers, commercial RO plants & spare membranes in Hyderabad. Original factory parts & experienced technicians. Call +91 8341256965.",
     keywords: "RO Purifiers Hyderabad, RO Membranes Hyderabad, RO Booster Pump Hyderabad, Commercial RO Plant Price Hyderabad, RO Spare Parts Hyderabad, RO Technicians Hyderabad, Rainbow Aquafresh Systems",
     canonical: "https://www.rainbowafs.com/products/",
     h1: "RO Water Purifiers, Commercial Plants & Spare Parts in Hyderabad",
@@ -222,7 +222,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             </div>
             <div style="border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">How do I order commercial RO plant quotes for my building?</h3>
-              <p style="color: #475569; margin: 0;">Call our commercial engineering helpline at +91 8885556965 to arrange a free site inspection, raw water chemical testing, and a customized techno-commercial proposal.</p>
+              <p style="color: #475569; margin: 0;">Call our commercial engineering helpline at +91 8341256965 to arrange a free site inspection, raw water chemical testing, and a customized techno-commercial proposal.</p>
             </div>
           </div>
         </section>
@@ -232,7 +232,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-service-hyderabad": {
     title: "RO Service Hyderabad | RO Purifier Repair & Maintenance",
-    description: "Top-rated RO water purifier service in Hyderabad. Doorstep service subject to availability. All brands Kent, Aquaguard, Pureit, Livpure. Call +91 8885556965.",
+    description: "Top-rated RO water purifier service in Hyderabad. Doorstep service subject to availability. All brands Kent, Aquaguard, Pureit, Livpure. Call +91 8341256965.",
     keywords: "RO Service Hyderabad, Water Purifier Repair Hyderabad, RO Maintenance Hyderabad, RO Technician Hyderabad, Kent Service Hyderabad, Aquaguard Service Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-service-hyderabad",
     h1: "RO Water Purifier Service & Repair in Hyderabad",
@@ -288,7 +288,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-installation-hyderabad": {
     title: "RO Installation Service Hyderabad | Wall Mount & Under-Sink",
-    description: "Professional RO water purifier installation & reinstallation in Hyderabad. Fast doorstep service, certified plumbing & spares. Call +91 8885556965.",
+    description: "Professional RO water purifier installation & reinstallation in Hyderabad. Fast doorstep service, certified plumbing & spares. Call +91 8341256965.",
     keywords: "RO Installation Hyderabad, Water Purifier Installation Hyderabad, RO Wall Mount Hyderabad, RO Shifting Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-installation-hyderabad",
     h1: "RO Water Purifier Installation in Hyderabad",
@@ -338,7 +338,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-amc-service": {
     title: "RO AMC Service in Hyderabad | Rainbow Aquafresh Systems",
-    description: "RO AMC service in Hyderabad. Contact us for scheduled maintenance options and plan coverage. Call +91 8885556965.",
+    description: "RO AMC service in Hyderabad. Contact us for scheduled maintenance options and plan coverage. Call +91 8341256965.",
     keywords: "RO AMC service Hyderabad, RO annual maintenance contract Hyderabad, water purifier AMC Hyderabad, RO maintenance service Hyderabad, domestic RO AMC, commercial RO AMC",
     canonical: "https://www.rainbowafs.com/ro-amc-service",
     h1: "RO AMC Service in Hyderabad",
@@ -400,7 +400,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <nav><a href="/">Home</a> / <a href="/ro-service-hyderabad">Services</a> / RO AMC</nav>
         <h1>RO AMC Service in Hyderabad</h1>
         <p>Rainbow Aquafresh Systems offers annual maintenance contracts for domestic RO water purifiers and commercial RO plants. Contact our team to discuss maintenance requirements, visit schedules, replacement parts, exclusions and current pricing before enrollment.</p>
-        <p><a href="tel:+918885556965">88855 56965</a> | <a href="tel:+918341256965">83412 56965</a> | <a href="https://wa.me/918885556965">WhatsApp enquiry</a></p>
+        <p><a href="tel:+918341256965">88855 56965</a> | <a href="tel:+918341256965">83412 56965</a> | <a href="https://wa.me/918885556965">WhatsApp enquiry</a></p>
         <h2>Domestic RO maintenance</h2><p>Discuss preventive servicing, filter and membrane inspection, leakage checks and replacement needs based on your purifier and source water.</p>
         <h2>Commercial RO plant AMC</h2><p>For commercial systems from 100–10,000 LPH, discuss plant condition, usage, maintenance frequency and spare parts with our team.</p>
         <h2>What should I confirm before selecting an AMC?</h2><p>Confirm the number of visits, parts and labour coverage, exclusions, breakdown arrangements and contract price. Exact terms depend on the agreed plan.</p>
@@ -412,7 +412,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/commercial-ro-plants": {
     title: "Commercial RO Plants Hyderabad | 100–10,000 LPH",
-    description: "Commercial & industrial RO plant makers in Hyderabad. 100–10,000 LPH skids with SS/FRP build, installation & AMC. Call +91 8885556965.",
+    description: "Commercial & industrial RO plant makers in Hyderabad. 100–10,000 LPH skids with SS/FRP build, installation & AMC. Call +91 8341256965.",
     keywords: "Commercial RO Plant Hyderabad, Industrial RO Plant Hyderabad, 500 LPH RO Plant Hyderabad, 1000 LPH RO Plant Price Hyderabad",
     canonical: "https://www.rainbowafs.com/commercial-ro-plants",
     h1: "Commercial RO Plants in Hyderabad",
@@ -469,7 +469,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-repair-hyderabad": {
     title: "RO Repair Hyderabad | Water Purifier Breakdown Service",
-    description: "Emergency RO repair service in Hyderabad. Same day breakdown fix, experienced technicians, honest diagnostic fee. Call +91 8885556965.",
+    description: "Emergency RO repair service in Hyderabad. Same day breakdown fix, experienced technicians, honest diagnostic fee. Call +91 8341256965.",
     keywords: "RO Repair Hyderabad, Water Purifier Repair Hyderabad, RO Breakdown Hyderabad, RO Service Near Me, RO Technician Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-repair-hyderabad",
     h1: "RO Water Purifier Repair Service in Hyderabad",
@@ -514,7 +514,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-filter-replacement-hyderabad": {
     title: "RO Filter Replacement Hyderabad | Genuine Membrane Spares",
-    description: "Doorstep RO filter and membrane replacement in Hyderabad. Original Filmtec membranes, sediment pre-filters, carbon blocks. Call +91 8885556965.",
+    description: "Doorstep RO filter and membrane replacement in Hyderabad. Original Filmtec membranes, sediment pre-filters, carbon blocks. Call +91 8341256965.",
     keywords: "RO Filter Replacement Hyderabad, RO Membrane Change Hyderabad, Water Purifier Filter Price Hyderabad, Filmtec Membrane Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-filter-replacement-hyderabad",
     h1: "RO Filter & Membrane Replacement in Hyderabad",
@@ -575,7 +575,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/about": {
     title: "About Rainbow Aquafresh Systems | Hyderabad RO Experts",
-    description: "Learn about Rainbow Aquafresh Systems, Hyderabad's trusted water purification sales, repair & commercial RO specialists since 2004. Call +91 8885556965.",
+    description: "Learn about Rainbow Aquafresh Systems, Hyderabad's trusted water purification sales, repair & commercial RO specialists since 2004. Call +91 8341256965.",
     keywords: "About Rainbow Aquafresh Systems, RO water purifier company Hyderabad, RO experts Hyderabad, commercial RO plant manufacturers Hyderabad, water purifier service Hyderabad",
     canonical: "https://www.rainbowafs.com/about",
     h1: "About Rainbow Aquafresh Systems",
@@ -700,7 +700,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
             <p style="margin: 0 0 8px 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Contact Our Engineering Desk: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Alternate Line: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
+              Contact Our Engineering Desk: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Alternate Line: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
             </p>
             <p style="margin: 0; font-size: 14px; color: #1e3a8a;">
               Registered Head Office: 16-10-27/109, MCH Colony, Malakpet, Hyderabad, Telangana 500036, India | Email: <a href="mailto:rainbow.afs@gmail.com" style="color: #1d4ed8; text-decoration: underline;">rainbow.afs@gmail.com</a>
@@ -836,7 +836,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/contact": {
     title: "Contact Rainbow Aquafresh Systems | RO Service Helpline",
-    description: "Contact Rainbow Aquafresh Systems for doorstep RO service in Hyderabad. Call +91 8885556965 or visit our Malakpet office for queries.",
+    description: "Contact Rainbow Aquafresh Systems for doorstep RO service in Hyderabad. Call +91 8341256965 or visit our Malakpet office for queries.",
     keywords: "Contact Rainbow Aquafresh, RO Service Number Hyderabad, Water Purifier Phone Number",
     canonical: "https://www.rainbowafs.com/contact",
     h1: "Contact Rainbow Aquafresh Systems",
@@ -858,7 +858,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px;">
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Primary Service Helpline</h3>
-              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918885556965" style="color: #2563eb; text-decoration: none;">+91 8885556965</a></p>
+              <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918341256965" style="color: #2563eb; text-decoration: none;">+91 8341256965</a></p>
               <p style="font-size: 13px; color: #64748b; margin: 0;">Instant technician dispatch & booking</p>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
@@ -966,7 +966,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-water-purifier-service-kothapet-hyderabad": {
     title: "RO Water Purifier Service Kothapet Hyderabad | Rainbow",
-    description: "Doorstep RO service in Kothapet, Chaitanyapuri, LB Nagar & Malakpet. Availability-based booking, experienced technicians, genuine spares. Call +91 8885556965.",
+    description: "Doorstep RO service in Kothapet, Chaitanyapuri, LB Nagar & Malakpet. Availability-based booking, experienced technicians, genuine spares. Call +91 8341256965.",
     keywords: "RO Service Kothapet, Water Purifier Repair Kothapet, RO Filter Replacement Kothapet, Kent Service Kothapet",
     canonical: "https://www.rainbowafs.com/ro-water-purifier-service-kothapet-hyderabad",
     h1: "RO Water Purifier Service & Repair in Kothapet, Hyderabad",
@@ -983,7 +983,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 4px; margin-bottom: 30px;">
             <p style="margin: 0; font-weight: 700; color: #1e40af; font-size: 15px;">
-              Direct Kothapet Service Helpline: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Honest ₹300 Diagnostic Fee
+              Direct Kothapet Service Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Honest ₹300 Diagnostic Fee
             </p>
           </div>
         </section>
@@ -1030,7 +1030,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/kent-ro-service-repair-hyderabad": {
     title: "KENT RO Service & Repair in Hyderabad | Rainbow Aquafresh",
-    description: "KENT RO service & repair in Hyderabad by independent experts. Filter change, membrane replacement, UV alarm reset & motor repair. Call +91 8885556965.",
+    description: "KENT RO service & repair in Hyderabad by independent experts. Filter change, membrane replacement, UV alarm reset & motor repair. Call +91 8341256965.",
     keywords: "KENT RO service Hyderabad, KENT RO repair Hyderabad, KENT water purifier service Hyderabad, KENT RO repair near me, KENT purifier service Hyderabad, KENT filter replacement Hyderabad, KENT membrane replacement Hyderabad",
     canonical: "https://www.rainbowafs.com/kent-ro-service-repair-hyderabad",
     h1: "KENT RO Service & Repair in Hyderabad",
@@ -1191,7 +1191,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
             <p style="margin: 0 0 8px 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Doorstep Kent Service Booking: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Alternate Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
+              Doorstep Kent Service Booking: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Alternate Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
             </p>
             <p style="margin: 0; font-size: 14px; color: #1e3a8a;">
               Instant Booking via WhatsApp: <a href="https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20need%20Kent%20RO%20Service%20in%20Hyderabad" style="color: #16a34a; font-weight: bold; text-decoration: underline;">Chat with our Kent Technician Desk</a> (availability-based arrival)
@@ -1399,7 +1399,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-membrane-replacement-service-hyderabad": {
     title: "RO Membrane Replacement in Hyderabad | Rainbow Aquafresh",
-    description: "RO membrane replacement in Hyderabad. Genuine 75-100 GPD Filmtec membranes for high TDS borewell water. Digital TDS test & warranty. Call +91 8885556965.",
+    description: "RO membrane replacement in Hyderabad. Genuine 75-100 GPD Filmtec membranes for high TDS borewell water. Digital TDS test & warranty. Call +91 8341256965.",
     keywords: "RO membrane replacement Hyderabad, RO membrane cost Hyderabad, RO membrane price Hyderabad, RO membrane change service, RO high TDS water Hyderabad, RO membrane lifespan, 75 GPD membrane Hyderabad, 100 GPD membrane Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-membrane-replacement-service-hyderabad",
     h1: "RO Membrane Replacement Service in Hyderabad",
@@ -1555,7 +1555,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
             <p style="margin: 0 0 8px 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Direct Doorstep Membrane Replacement Helpline: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Alternate Line: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
+              Direct Doorstep Membrane Replacement Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Alternate Line: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a>
             </p>
             <p style="margin: 0; font-size: 14px; color: #1e3a8a;">
               Instant Booking via WhatsApp: <a href="https://wa.me/918885556965?text=Hello%20Rainbow%20Aquafresh,%20I%20need%20RO%20Membrane%20Replacement%20in%20Hyderabad" style="color: #16a34a; font-weight: bold; text-decoration: underline;">Chat with our Water Engineering Desk</a> (availability-based arrival)
@@ -1739,7 +1739,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
   const routePath = `/${loc.slug}`;
   ROUTE_SEO_CONFIG[routePath] = {
     title: `RO Service & Repair in ${loc.name}, Hyderabad | Rainbow`,
-    description: `Doorstep RO service & repair in ${loc.name}, Hyderabad. Doorstep service subject to availability, genuine filter replacement & AMC. Call +91 8885556965.`,
+    description: `Doorstep RO service & repair in ${loc.name}, Hyderabad. Doorstep service subject to availability, genuine filter replacement & AMC. Call +91 8341256965.`,
     keywords: `RO Service ${loc.name}, Water Purifier Repair ${loc.name}, RO Filter Replacement ${loc.name}, Kent Service ${loc.name}, Aquaguard Service ${loc.name}, RO Repair Hyderabad`,
     canonical: `https://www.rainbowafs.com/${loc.slug}`,
     h1: `RO Water Purifier Service & Repair in ${loc.name}, Hyderabad`,
@@ -1806,7 +1806,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 4px; margin-bottom: 30px;">
             <p style="margin: 0; font-weight: 700; color: #1e40af; font-size: 15px;">
-              Direct Technician Helpline for ${loc.name}: <a href="tel:+918885556965" style="color: #1d4ed8; text-decoration: underline;">+91 8885556965</a> | Honest ₹300 Diagnostic Fee
+              Direct Technician Helpline for ${loc.name}: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Honest ₹300 Diagnostic Fee
             </p>
           </div>
         </section>
@@ -1880,7 +1880,7 @@ Object.entries(SPECIALIZED_SERVICES_DATA).forEach(([key, srv]) => {
   }
   ROUTE_SEO_CONFIG[routePath] = {
     title,
-    description: `${srv.shortTitle} in Hyderabad. Genuine parts, experienced technicians, same-day doorstep service and warranty. Call +91 8885556965.`,
+    description: `${srv.shortTitle} in Hyderabad. Genuine parts, experienced technicians, same-day doorstep service and warranty. Call +91 8341256965.`,
     keywords: `${srv.shortTitle} Hyderabad, RO Repair Hyderabad, RO Spares Hyderabad, Water Purifier Service Hyderabad`,
     canonical: `https://www.rainbowafs.com/${srv.slug}`,
     h1: srv.title,
@@ -2011,7 +2011,7 @@ Object.entries(COMMERCIAL_PLANTS_DATA).forEach(([key, plant]) => {
   }
   ROUTE_SEO_CONFIG[routePath] = {
     title,
-    description: `${plant.shortTitle} in Hyderabad. Industrial grade SS/FRP skids, turnkey installation, commissioning & AMC. Call +91 8885556965.`,
+    description: `${plant.shortTitle} in Hyderabad. Industrial grade SS/FRP skids, turnkey installation, commissioning & AMC. Call +91 8341256965.`,
     keywords: `${plant.shortTitle} Hyderabad, Commercial RO Hyderabad, Industrial Water Treatment Hyderabad, 500 LPH Plant Price`,
     canonical: `https://www.rainbowafs.com/${plant.slug}`,
     h1: plant.title,
@@ -2182,7 +2182,7 @@ Object.entries(BLOG_ARTICLES_DATA).forEach(([key, art]) => {
               Because water quality across Hyderabad varies drastically depending on whether your home is connected to HMWSSB river supplies or deep underground borewells, regular 6-month filter inspections and periodic digital TDS testing are essential.
             </p>
             <p style="color: #334155; margin: 0;">
-              Rainbow Aquafresh Systems provides doorstep water quality audits, genuine replacement spares, and emergency breakdown repair across all Hyderabad localities subject to technician availability. Call our technical helpline at <a href="tel:+918885556965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8885556965</a> for expert assistance.
+              Rainbow Aquafresh Systems provides doorstep water quality audits, genuine replacement spares, and emergency breakdown repair across all Hyderabad localities subject to technician availability. Call our technical helpline at <a href="tel:+918341256965" style="color: #2563eb; font-weight: bold; text-decoration: none;">+91 8341256965</a> for expert assistance.
             </p>
           </section>`}
 
