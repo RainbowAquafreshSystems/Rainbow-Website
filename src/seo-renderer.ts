@@ -185,7 +185,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Commercial & Industrial RO Plants (100–10,000 LPH)</h2>
           <p style="color: #475569; margin-bottom: 16px;">Heavy-duty water purification plants engineered for continuous industrial operations:</p>
           <ul style="list-style-type: disc; padding-left: 24px; color: #334155; margin-bottom: 20px; line-height: 1.8;">
-            <li><strong>50 LPH to 100 LPH RO Skids:</strong> Ideal for corporate offices, diagnostic laboratories, dental clinics, and small cafes.</li>
+            <li><strong>100 LPH to 250 LPH RO Skids:</strong> Ideal for corporate offices, diagnostic laboratories, dental clinics, and small cafes.</li>
             <li><strong>250 LPH to 500 LPH RO Plants:</strong> Perfect for student hostels, schools, boutique hotels, and apartment blocks of 20–50 flats.</li>
             <li><strong>1000 LPH to 2000 LPH Industrial Plants:</strong> Designed for gated community central water stations, manufacturing units, and hospital dialysis centers.</li>
           </ul>
