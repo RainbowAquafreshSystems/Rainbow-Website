@@ -26,7 +26,8 @@ async function generateStaticPages() {
   }
 
   for (const [routePath, seo] of Object.entries(ROUTE_SEO_CONFIG)) {
-    // Inject Title, Description, Keywords, Canonical, and SSR Body Content
+    // Inject Title, Description, Canonical, and SSR Body Content
+    // (the meta keywords tag is intentionally not injected: Google ignores it)
     let html = baseTemplate;
 
     // Replace Title
@@ -40,15 +41,6 @@ async function generateStaticPages() {
         html = html.replace(/<meta name="description" content=".*?" \/>/i, `<meta name="description" content="${seo.description}" />`);
       } else {
         html = html.replace('</head>', `  <meta name="description" content="${seo.description}" />\n</head>`);
-      }
-    }
-
-    // Replace or insert Meta Keywords
-    if (seo.keywords) {
-      if (html.includes('<meta name="keywords"')) {
-        html = html.replace(/<meta name="keywords" content=".*?" \/>/i, `<meta name="keywords" content="${seo.keywords}" />`);
-      } else {
-        html = html.replace('</head>', `  <meta name="keywords" content="${seo.keywords}" />\n</head>`);
       }
     }
 
