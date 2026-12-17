@@ -425,7 +425,7 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'amc-services',
     title: 'RO AMC Plans (Annual Contract)',
-    description: 'Enjoy peace of mind with our Annual Maintenance Contracts. Includes periodic filter replacements, scheduled maintenance visits, emergency calls, and unlimited wear-tear coverage.',
+    description: 'Our annual maintenance contracts offer scheduled servicing. Confirm filter replacement, breakdown support, parts coverage and applicable charges before enrollment.',
     iconName: 'Shield',
     priceRange: 'Contact for AMC plan coverage and pricing',
     commonSigns: ['Want hassle-free pure water', 'Avoid sudden expensive breakdown bills', 'Commercial site SLA compliance']

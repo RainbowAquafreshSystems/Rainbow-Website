@@ -10,7 +10,7 @@ interface TestimonialsSectionProps {
 
 export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
   title = "Verified Customer Reviews Across Hyderabad",
-  subtitle = "Over 480+ local homeowners and business owners trust Rainbow Aquafresh Systems for honest pricing, genuine spares, and rapid doorstep service.",
+  subtitle = "Read customer experiences with Rainbow Aquafresh Systems’ water purifier sales and service.",
   className = ""
 }) => {
   return (
@@ -20,7 +20,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-3">
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" /> 4.9 ★ Google Rated Local Water Purifier Experts
+            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" /> <a href="https://maps.google.com/maps?cid=8528659791883364024" target="_blank" rel="noopener noreferrer" className="hover:underline">4.7 ★ on Google · 1,355 reviews as of 17 Dec 2026</a>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
             {title}
@@ -83,7 +83,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
               href={`tel:${CONTACT_INFO.rawPhones[0]}`}
               className="bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs px-5 py-3 rounded-xl shadow-lg transition"
             >
-              Call +91 8885556965
+              Call {CONTACT_INFO.phones[0]}
             </a>
             <a
               href={`https://wa.me/918885556965?text=${encodeURIComponent('Hi Rainbow Aquafresh Systems, I would like to book RO service for my location.')}`}

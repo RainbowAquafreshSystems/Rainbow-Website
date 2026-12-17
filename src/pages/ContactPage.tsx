@@ -49,7 +49,7 @@ export const ContactPage: React.FC = () => {
             Contact Rainbow Aquafresh Systems
           </h1>
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
-            Our customer support desk and technical field engineers are available 365 days a year across Hyderabad and Secunderabad. Speak directly with our team for immediate emergency repair, AMC enrollment, or commercial RO plant quotations.
+            Contact our customer support team for doorstep RO repair, AMC enrollment or commercial RO plant quotations across Hyderabad and Secunderabad. Visit timing is confirmed based on technician availability.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
@@ -126,7 +126,7 @@ export const ContactPage: React.FC = () => {
                   <h3 className="font-bold text-slate-900 text-sm">Working Hours</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mt-1">
                     <strong>Monday – Sunday:</strong> 10:00 AM – 7:00 PM<br />
-                    <em>Emergency breakdown support available 365 days</em>
+                    <em>Repair appointments subject to technician availability</em>
                   </p>
                 </div>
               </div>

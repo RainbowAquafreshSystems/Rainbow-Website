@@ -92,7 +92,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           </p>
           <div style="background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 4px; margin-bottom: 30px;">
             <p style="margin: 0; font-weight: 700; color: #1e40af; font-size: 16px;">
-              Emergency Doorstep RO Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Honest ₹300 Diagnostic
+              Doorstep RO Service Helpline: <a href="tel:+918341256965" style="color: #1d4ed8; text-decoration: underline;">+91 8341256965</a> | Honest ₹300 Diagnostic
             </p>
           </div>
         </section>
@@ -145,7 +145,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             </div>
             <div style="border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Do you provide a warranty on replaced spare parts?</h3>
-              <p style="color: #475569; margin: 0;">Yes, all our replacement booster pumps, SMPS power adapters, and TFC membranes come with a written warranty of 6 to 12 months for complete peace of mind.</p>
+              <p style="color: #475569; margin: 0;">Warranty varies by part and product. Our technician explains applicable warranty terms before work begins.</p>
             </div>
           </div>
         </section>
@@ -853,10 +853,10 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
         <section style="margin-bottom: 40px;">
           <h1 style="font-size: 36px; font-weight: 800; color: #0f172a; margin-bottom: 20px; line-height: 1.2;">Contact Rainbow Aquafresh Systems</h1>
           <p style="font-size: 18px; color: #334155; margin-bottom: 16px;">
-            Get in touch with Hyderabad's trusted water purification specialists. Our customer support desk and mobile field engineers are available 365 days a year to assist you with emergency repairs, new installations, AMC inquiries, or commercial RO plant quotations.
+            Contact Rainbow Aquafresh Systems for RO repairs, new installations, AMC inquiries and commercial RO plant quotations. Our office confirms the earliest available visit.
           </p>
           <p style="font-size: 16px; color: #475569; margin-bottom: 24px;">
-            Whether you need same-day doorstep technician dispatch in Dilsukhnagar, Kukatpally, Gachibowli, or Secunderabad, or want a custom quotation for an industrial 1000 LPH RO plant, our team is ready to serve you.
+            Request a doorstep technician visit in Dilsukhnagar, Kukatpally, Gachibowli or Secunderabad, or ask for a custom industrial RO plant quotation.
           </p>
         </section>
 
@@ -866,7 +866,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Primary Service Helpline</h3>
               <p style="font-size: 18px; font-weight: 800; color: #2563eb; margin-bottom: 6px;"><a href="tel:+918341256965" style="color: #2563eb; text-decoration: none;">+91 8341256965</a></p>
-              <p style="font-size: 13px; color: #64748b; margin: 0;">Instant technician dispatch & booking</p>
+              <p style="font-size: 13px; color: #64748b; margin: 0;">Service enquiries and appointment booking</p>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 8px;">
               <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Alternate Helpline</h3>
@@ -884,12 +884,12 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
           <h2 style="font-size: 26px; font-weight: 700; color: #0f172a; margin-bottom: 16px;">Working Hours & Response Times</h2>
           <p style="color: #475569; margin-bottom: 8px;"><strong>Monday to Sunday:</strong> 6:00 AM – 9:00 PM (365 Days a Year)</p>
           <p style="color: #475569; margin-bottom: 8px;"><strong>Average Response Time:</strong> subject to technician availability across Greater Hyderabad</p>
-          <p style="color: #475569; margin-bottom: 16px;"><strong>Emergency Breakdown Coverage:</strong> Immediate priority booking available</p>
+          <p style="color: #475569; margin-bottom: 16px;"><strong>Breakdown Repair:</strong> Contact our office to confirm visit availability</p>
           <p style="color: #475569; margin-bottom: 12px;">
             Our mobile service fleet covers all quadrants of Greater Hyderabad including Dilsukhnagar, LB Nagar, Kothapet, Kukatpally, Miyapur, Gachibowli, Kondapur, Madhapur, Hitech City, Uppal, Nagole, Secunderabad, Banjara Hills, Jubilee Hills, Manikonda, and Tarnaka.
           </p>
           <p style="color: #475569; margin: 0;">
-            All doorstep service requests include a certified digital TDS audit, upfront repair cost estimates, and written warranties on genuine replacement parts.
+            Our team explains the diagnostic fee, repair estimate and any applicable parts warranty before work begins.
           </p>
         </section>
         ${COMMON_FOOTER}
