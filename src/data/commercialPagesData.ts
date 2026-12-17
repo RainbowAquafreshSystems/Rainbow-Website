@@ -28,7 +28,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
       "Pharmaceutical & Food Processing Plants"
     ],
     keySpecs: [
-      { label: "Capacities Available", value: "50 LPH, 100 LPH, 250 LPH, 500 LPH, 1000 LPH, 2000 LPH" },
+      { label: "Capacities Available", value: "100 LPH, 100 LPH, 2100 LPH, 500 LPH, 1000 LPH, 2000 LPH" },
       { label: "Membrane Type", value: "Hydranautics / Dow Filmtec 4040 / 8040 Industrial Elements" },
       { label: "High Pressure Pump", value: "CRI / CNP Stainless Steel Vertical Multistage Pump" },
       { label: "Vessel Material", value: "FRP (Fiberglass Reinforced Polymer) or SS-304" },
@@ -42,7 +42,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
       "1 Year Comprehensive Warranty with on-site technician support"
     ],
     faqs: [
-      { question: "How to determine the right commercial RO plant capacity?", answer: "Calculate your daily drinking water demand: Multiply the number of people by 5-10 liters/day. For instance, a hostel with 200 students needs approximately 1,500-2,000 liters/day, which is easily met by a 250 LPH or 500 LPH plant operating 4-6 hours." },
+      { question: "How to determine the right commercial RO plant capacity?", answer: "Calculate your daily drinking water demand: Multiply the number of people by 5-10 liters/day. For instance, a hostel with 200 students needs approximately 1,500-2,000 liters/day, which is easily met by a 2100 LPH or 500 LPH plant operating 4-6 hours." },
       { question: "What is the timeline for commercial RO installation?", answer: "We survey the site, test water samples, and complete installation and commissioning within 2 to 4 working days." }
     ]
   },
@@ -106,7 +106,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
     slug: "apartment-gated-community-ro-plants-hyderabad",
     title: "Apartment & Gated Community Commercial RO Plants Hyderabad",
     shortTitle: "Apartment RO Plants",
-    capacityRange: "250 LPH to 2000 LPH",
+    capacityRange: "2100 LPH to 2000 LPH",
     badge: "Centralized Society Drinking Water",
     description: "Centralized commercial RO plants engineered for residential gated communities, high-rise apartment towers, and resident welfare associations (RWA). Deliver safe, sweet drinking water to every resident or centralized dispensing points at fractions of bottled water costs.",
     applications: [
@@ -172,7 +172,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
       "Sports Complexes & Playgrounds"
     ],
     keySpecs: [
-      { label: "Capacities Available", value: "100 LPH (150-300 students), 250 LPH (300-800 students), 500 LPH (800-1500 students)" },
+      { label: "Capacities Available", value: "100 LPH (150-300 students), 2100 LPH (300-800 students), 500 LPH (800-1500 students)" },
       { label: "Cooler Integration", value: "Connected to SS-304 Multi-Tap Cold Water Coolers" },
       { label: "Safety Features", value: "Child-safe rounded stainless steel edges, tamper-proof lockable panels" }
     ],
@@ -189,7 +189,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
     slug: "hotel-resort-commercial-ro-plants-hyderabad",
     title: "Hotel & Resort Commercial RO Water Plants Hyderabad",
     shortTitle: "Hotel & Resort RO Plants",
-    capacityRange: "250 LPH to 2000 LPH",
+    capacityRange: "2100 LPH to 2000 LPH",
     badge: "Hospitality Grade Taste & Glass Clarity",
     description: "Premium commercial RO plants designed for luxury hotels, boutique resorts, banquet halls, and conference centers in Hyderabad. Delivers crystal-clear ice cubes, superior coffee and tea extraction, and spotless glassware.",
     applications: [
@@ -216,7 +216,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
     slug: "restaurant-cafe-ro-water-purification-hyderabad",
     title: "Restaurant & Cafe Commercial RO Water Systems Hyderabad",
     shortTitle: "Restaurant & Cafe RO",
-    capacityRange: "50 LPH to 500 LPH",
+    capacityRange: "100 LPH to 500 LPH",
     badge: "Superior Taste for Coffee, Tea & Cooking",
     description: "Compact, high-flow commercial RO systems for restaurants, artisanal coffee cafes, bakeries, and cloud kitchens in Hyderabad. Standardizes food flavor, enhances beverage aroma, and protects expensive commercial kitchen equipment.",
     applications: [
@@ -226,7 +226,7 @@ export const COMMERCIAL_PLANTS_DATA: Record<string, CommercialPlantData> = {
       "Customer Table Drinking Water Dispensers"
     ],
     keySpecs: [
-      { label: "Capacities", value: "50 LPH (small cafe), 100 LPH (medium restaurant), 250 LPH (high-volume dining)" },
+      { label: "Capacities", value: "100 LPH (small cafe), 100 LPH (medium restaurant), 2100 LPH (high-volume dining)" },
       { label: "Dimensions", value: "Space-saving compact under-counter or wall-mounted frames" },
       { label: "Taste Enhancer", value: "Active Coconut Carbon + Calcium-Magnesium Remineralizer" }
     ],

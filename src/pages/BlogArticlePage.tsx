@@ -196,10 +196,10 @@ export const BlogArticlePage: React.FC<BlogArticlePageProps> = ({ articleKey }) 
               <p className="text-xs text-blue-100 mt-1">Get free TDS testing and doorstep advice from our water experts.</p>
             </div>
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="shrink-0 bg-white text-blue-600 hover:bg-blue-50 font-bold px-5 py-3 rounded-xl text-xs transition-all flex items-center gap-2"
             >
-              <Phone className="w-4 h-4" /> Call +91 8885556965
+              <Phone className="w-4 h-4" /> Call +91 8341256965
             </a>
           </div>
 

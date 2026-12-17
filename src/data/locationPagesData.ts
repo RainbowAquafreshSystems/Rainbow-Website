@@ -129,7 +129,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Kukatpally", slug: "/ro-service-kukatpally-hyderabad" }
     ],
     faqs: [
-      { question: "How can I book an urgent RO repair in Kondapur?", answer: "Call us at +91 8885556965 or message on WhatsApp. We dispatch a technician to your address subject to technician availability." },
+      { question: "How can I book an urgent RO repair in Kondapur?", answer: "Call us at +91 8341256965 or message on WhatsApp. We dispatch a technician to your address subject to technician availability." },
       { question: "Do you replace UV sterilization lamps in Kondapur?", answer: "Yes, we carry original 11W and 16W Philips germicidal UV lamps with electronic chokes." }
     ]
   },
@@ -219,7 +219,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Malakpet", slug: "/ro-service-malakpet-hyderabad" }
     ],
     faqs: [
-      { question: "How to schedule doorstep water purifier service in Banjara Hills?", answer: "Call +91 8885556965 or book via WhatsApp. We assign an expert technician right away." }
+      { question: "How to schedule doorstep water purifier service in Banjara Hills?", answer: "Call +91 8341256965 or book via WhatsApp. We assign an expert technician right away." }
     ]
   },
   "hitech-city": {
@@ -357,7 +357,7 @@ export const HYDERABAD_LOCATIONS_DATA: Record<string, LocationData> = {
       { name: "Ramanthapur", slug: "/ro-service-ramanthapur-hyderabad" }
     ],
     faqs: [
-      { question: "Where is Rainbow Aquafresh Systems head office in Malakpet?", answer: "Our main operations office is located at 16-10-27/109, MCH Colony, Malakpet, Hyderabad 500036. Call +91 8885556965." }
+      { question: "Where is Rainbow Aquafresh Systems head office in Malakpet?", answer: "Our main operations office is located at 16-10-27/109, MCH Colony, Malakpet, Hyderabad 500036. Call +91 8341256965." }
     ]
   },
   "ramanthapur": {

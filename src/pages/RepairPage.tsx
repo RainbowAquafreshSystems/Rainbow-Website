@@ -29,10 +29,10 @@ export const RepairPage: React.FC<RepairPageProps> = ({ onOpenBooking }) => {
               Book Emergency Repair <ArrowRight className="w-5 h-5" />
             </button>
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl shadow-md transition"
             >
-              <Phone className="w-5 h-5" /> Urgent Helpline: +91 8885556965
+              <Phone className="w-5 h-5" /> Urgent Helpline: +91 8341256965
             </a>
           </div>
         </div>

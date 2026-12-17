@@ -45,7 +45,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     "image": "https://www.rainbowafs.com/assets/images/young_lady_drinking_water_1782204286662.jpg",
     "@id": "https://www.rainbowafs.com/#localbusiness",
     "url": "https://www.rainbowafs.com/ro-service-hyderabad",
-    "telephone": "+91 88855 56965",
+    "telephone": "+91 83412 56965",
     "priceRange": "₹300 - ₹4500",
     "address": {
       "@type": "PostalAddress",
@@ -100,7 +100,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     "provider": {
       "@type": "LocalBusiness",
       "name": "Rainbow Aquafresh Systems",
-      "telephone": "+91 88855 56965",
+      "telephone": "+91 83412 56965",
       "url": "https://www.rainbowafs.com/"
     },
     "areaServed": {
@@ -210,11 +210,11 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
     },
     {
       question: "Do you provide Commercial RO Plants for offices, schools, and hostels in Hyderabad?",
-      answer: "Yes, Rainbow Aquafresh Systems manufactures, installs, and services commercial and industrial RO water plants ranging from 25 LPH, 50 LPH, 100 LPH, 250 LPH, 500 LPH, up to 2000 LPH with stainless steel skids, automatic dosing pumps, and multi-port sand/carbon media filters across Hyderabad."
+      answer: "Yes, Rainbow Aquafresh Systems manufactures, installs, and services commercial and industrial RO water plants ranging from 100 LPH, 250 LPH, 500 LPH, up to 2000 LPH with stainless steel skids, automatic dosing pumps, and multi-port sand/carbon media filters across Hyderabad."
     },
     {
       question: "How can I book doorstep RO service in Hyderabad with Rainbow Aquafresh Systems?",
-      answer: "Booking is simple! You can call us directly at +91 88855 56965 or +91 83412 56965. You can also click the 'Book Service Online' button on our website or send us an instant message on WhatsApp for immediate engineer dispatch."
+      answer: "Booking is simple! You can call us directly at +91 83412 56965 or +91 83412 56965. You can also click the 'Book Service Online' button on our website or send us an instant message on WhatsApp for immediate engineer dispatch."
     }
   ];
 
@@ -285,7 +285,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2">
                   <Award className="w-4 h-4 text-purple-400 shrink-0" />
-                  <span>20+ Years EEAT</span>
+                  <span>25 Years EEAT</span>
                 </div>
               </div>
 
@@ -297,10 +297,10 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
                   <Wrench className="w-5 h-5" /> Book Doorstep Service
                 </button>
                 <a
-                  href="tel:+918885556965"
+                  href="tel:+918341256965"
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-600/30 transition-all flex items-center justify-center gap-2 text-sm cursor-pointer hover:scale-[1.02]"
                 >
-                  <PhoneCall className="w-5 h-5" /> Call Technician: +91 88855 56965
+                  <PhoneCall className="w-5 h-5" /> Call Technician: +91 83412 56965
                 </a>
               </div>
             </div>
@@ -381,7 +381,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               <a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold underline">World Health Organization (WHO Guidelines)</a>, ideal drinking water must maintain a TDS level between 80 ppm and 150 ppm with an optimal pH range of 7.2 to 8.5.
             </p>
             <p className="text-slate-600 text-base leading-relaxed">
-              This is where <a href="/" className="text-blue-600 font-bold hover:underline">Rainbow Aquafresh Systems</a> excels. As Hyderabad’s premier localized water purification provider based in Malakpet, we bring over two decades of hands-on expertise to every neighborhood. Whether you need an emergency breakdown repair, filter replacement, new machine installation, routine AMC service, or a commercial RO plant, our team ensures your drinking water is pure, crystal-clear, and healthfully mineralized.
+              This is where <a href="/" className="text-blue-600 font-bold hover:underline">Rainbow Aquafresh Systems</a> excels. As Hyderabad’s premier localized water purification provider based in Malakpet, we bring 25 years of hands-on expertise to every neighborhood. Whether you need an emergency breakdown repair, filter replacement, new machine installation, routine AMC service, or a commercial RO plant, our team ensures your drinking water is pure, crystal-clear, and healthfully mineralized.
             </p>
           </div>
 
@@ -754,7 +754,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
             
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-2">
-              <span className="bg-blue-100 text-blue-800 font-bold px-2 py-0.5 rounded font-mono text-[10px]">25 & 50 LPH</span>
+              <span className="bg-blue-100 text-blue-800 font-bold px-2 py-0.5 rounded font-mono text-[10px]">100 & 250 LPH</span>
               <h3 className="text-base font-bold text-slate-900">Offices & Small Cafes</h3>
               <p className="text-slate-600 leading-relaxed">
                 Ideal for 20–50 employees. Compact wall-mount or table-top stainless steel frame with dual booster pumps. Explore <a href="/commercial-ro-plants" className="text-blue-600 font-bold hover:underline">Commercial RO Plants</a>.
@@ -901,7 +901,7 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
           <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/15 max-w-xl mx-auto space-y-3 text-xs sm:text-sm text-slate-200">
             <div className="font-bold text-white text-base">Rainbow Aquafresh Systems</div>
             <p>16-10-27/109, MCH Colony, Malakpet, Hyderabad – 500036</p>
-            <p className="font-mono text-emerald-300 font-bold">Helpline: +91 88855 56965 | +91 83412 56965</p>
+            <p className="font-mono text-emerald-300 font-bold">Helpline: +91 83412 56965 | +91 83412 56965</p>
           </div>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
@@ -912,10 +912,10 @@ export const RoServiceHyderabadPage: React.FC<RoServiceHyderabadPageProps> = ({ 
               Book Service Online
             </button>
             <a
-              href="tel:+918885556965"
+              href="tel:+918341256965"
               className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-600/30 transition-all text-sm uppercase tracking-wider cursor-pointer hover:scale-[1.02] flex items-center justify-center gap-2"
             >
-              <PhoneCall className="w-4 h-4" /> Call +91 88855 56965
+              <PhoneCall className="w-4 h-4" /> Call +91 83412 56965
             </a>
           </div>
 
