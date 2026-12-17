@@ -10,7 +10,7 @@ interface TestimonialsSectionProps {
 
 export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
   title = "Verified Customer Reviews Across Hyderabad",
-  subtitle = "Over 480+ local homeowners and business owners trust Rainbow Aquafresh Systems for honest pricing, genuine spares, and rapid doorstep service.",
+  subtitle = "Read customer experiences with Rainbow Aquafresh Systems’ water purifier sales and service.",
   className = ""
 }) => {
   return (
@@ -20,7 +20,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-3">
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" /> 4.9 ★ Google Rated Local Water Purifier Experts
+            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" /> 4.7 ★ on Google · 1,355 reviews as of 17 Dec 2026
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
             {title}

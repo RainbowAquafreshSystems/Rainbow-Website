@@ -291,11 +291,11 @@ export default function App() {
     },
     {
       question: "What is covered under the RO AMC (Annual Maintenance Contract) plan?",
-      answer: "Our AMC plans cover scheduled periodic servicing visits, unlimited breakdown support, free filter cleaning, and optional spare parts replacement, providing complete peace of mind."
+      answer: "Our AMC plans offer scheduled servicing. Confirm the visit schedule, breakdown support, filter coverage and any additional charges before enrollment."
     },
     {
       question: "What is the warranty on new RO water purifiers?",
-      answer: "We offer up to 1-year comprehensive warranty on all domestic water purifiers, along with free delivery and installation across Hyderabad."
+      answer: "Warranty, delivery and installation terms depend on your selected purifier model and package. Our team confirms the applicable terms before purchase."
     }
   ];
 
@@ -729,10 +729,10 @@ export default function App() {
                       <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-ping shrink-0" /> Sales (Top Models)
                     </div>
                     <div className="flex items-center gap-1.5 text-slate-600 font-bold bg-slate-50/80 py-2 px-2.5 rounded-xl border border-slate-100 shadow-xs">
-                      <Wrench className="w-3.5 h-3.5 text-blue-600 shrink-0" /> Free Install
+                      <Wrench className="w-3.5 h-3.5 text-blue-600 shrink-0" /> Installation Options
                     </div>
                     <div className="flex items-center gap-1.5 text-slate-600 font-bold bg-slate-50/80 py-2 px-2.5 rounded-xl border border-slate-100 shadow-xs">
-                      <Zap className="w-3.5 h-3.5 text-blue-600 shrink-0" /> Same Day Repair
+                      <Zap className="w-3.5 h-3.5 text-blue-600 shrink-0" /> Doorstep RO Repair
                     </div>
                     <div className="flex items-center gap-1.5 text-slate-600 font-bold bg-slate-50/80 py-2 px-2.5 rounded-xl border border-slate-100 shadow-xs">
                       <CheckCircle className="w-3.5 h-3.5 text-blue-600 shrink-0" /> AMC Secure
@@ -820,8 +820,8 @@ export default function App() {
                   <div className="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600">
                     <Clock className="w-5 h-5" />
                   </div>
-                  <h4 className="font-extrabold text-slate-900 text-base">Same Day Service</h4>
-                  <p className="text-xs text-slate-500 leading-relaxed font-normal">Quick site assessment and immediate resolution. Most household repair works completed after diagnosis and subject to parts availability.</p>
+                  <h4 className="font-extrabold text-slate-900 text-base">Scheduled Doorstep Service</h4>
+                  <p className="text-xs text-slate-500 leading-relaxed font-normal">Our office confirms visit availability; repair timing depends on diagnosis and the parts required.</p>
                 </div>
                 <span className="text-[10px] uppercase font-bold text-blue-600 mt-5 tracking-wider font-mono">Contact to schedule</span>
               </div>
@@ -927,7 +927,7 @@ export default function App() {
               <div className="pt-2 border-t border-slate-100 space-y-2">
                 <h4 className="font-extrabold text-slate-900 text-base">Annual Maintenance Contracts (AMC) & Commercial Solutions</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  To guarantee year-round access to pure water, Rainbow Aquafresh Systems offers comprehensive Annual Maintenance Contracts (AMC). Our plans cover scheduled preventative servicing visits, quarterly filter cartridge replacement, free emergency breakdown calls, and zero hidden service charges. For educational institutions, hostels, restaurants, offices, and apartment complexes, we engineer turnkey Commercial RO Plants from 100–10,000 LPH with stainless steel skids and automated backwash valves.
+                  Rainbow Aquafresh Systems offers annual maintenance contracts (AMC) for scheduled preventive servicing. Confirm the visit schedule, filter and breakdown coverage, and applicable charges before enrollment. For educational institutions, hostels, restaurants, offices, and apartment complexes, we engineer turnkey Commercial RO Plants from 100–10,000 LPH with stainless steel skids and automated backwash valves.
                 </p>
               </div>
             </div>
@@ -2901,7 +2901,7 @@ export default function App() {
                       <p className="text-slate-655 mt-0.5">
                         {CONTACT_INFO.phones.join(' OR ')}
                       </p>
-                      <span className="text-[11px] text-slate-450 block mt-1 tracking-wider uppercase font-mono">Available: 24/7 Priority Emergency support</span>
+                      <span className="text-[11px] text-slate-450 block mt-1 tracking-wider uppercase font-mono">Contact us to confirm available service appointments</span>
                     </div>
                   </div>
 
@@ -2933,8 +2933,8 @@ export default function App() {
                         <Star key={i} className="w-4.5 h-4.5 fill-current" />
                       ))}
                     </div>
-                    <p className="text-xs text-slate-800 font-bold mt-1">4.9 Star Verified Client Rating</p>
-                    <p className="text-[10px] text-slate-400">Based on 280+ total reviews in Malakpet</p>
+                    <p className="text-xs text-slate-800 font-bold mt-1">4.7 out of 5 on Google</p>
+                    <p className="text-[10px] text-slate-400">1,355 reviews as of 17 Dec 2026</p>
                   </div>
                   <CheckCircle className="w-10 h-10 text-blue-600 opacity-60 shrink-0" />
                 </div>
@@ -3144,9 +3144,9 @@ export default function App() {
                 </button>
                 <div className="flex items-center gap-1.5">
                   <Wrench className="w-4.5 h-4.5 text-sky-200" />
-                  <span className="text-[10px] uppercase font-black tracking-widest text-sky-100">Same-Day Priority Booking</span>
+                  <span className="text-[10px] uppercase font-black tracking-widest text-sky-100">Request a Service Appointment</span>
                 </div>
-                <h3 className="text-xl font-extrabold mt-1 tracking-tight">Rapid RO Service Scheduler</h3>
+                <h3 className="text-xl font-extrabold mt-1 tracking-tight">RO Service Scheduler</h3>
                 <p className="text-xs text-blue-100 mt-1 leading-normal font-medium">Connects with our service team instantly via WhatsApp on submission.</p>
               </div>
 
