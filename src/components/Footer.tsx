@@ -329,7 +329,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenBlog, onOpenA
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed font-normal">
-              Hyderabad’s premier RO Water Purifier Sales, Service, and Installation agency with over 20+ years of trust-tested water quality experience.
+              Hyderabad’s premier RO Water Purifier Sales, Service, and Installation agency with 25 years of water quality experience in Hyderabad.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a

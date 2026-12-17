@@ -75,7 +75,7 @@ export default function Header() {
                 href={`tel:${CONTACT_INFO.rawPhones[0]}`}
                 className="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full flex items-center gap-2 shadow-md shadow-blue-100 transition-all hover:scale-[1.02]"
               >
-                <Phone className="w-4 h-4" /> <span>+91 8885556965</span>
+                <Phone className="w-4 h-4" /> <span>+91 8341256965</span>
               </a>
             </div>
 
@@ -124,7 +124,7 @@ export default function Header() {
                 href={`tel:${CONTACT_INFO.rawPhones[0]}`}
                 className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl text-center text-sm flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]"
               >
-                <Phone className="w-4.5 h-4.5" /> Call +91 8885556965
+                <Phone className="w-4.5 h-4.5" /> Call +91 8341256965
               </a>
               <a
                 href={`https://wa.me/${CONTACT_INFO.whatsapp}?text=${encodeURIComponent(
