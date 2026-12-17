@@ -853,18 +853,18 @@ export default function App() {
             {/* Extra smaller metrics support */}
             <div className="mt-10 bg-white rounded-3xl p-8 border border-blue-50 shadow-xl shadow-blue-900/5 flex flex-col sm:flex-row justify-around items-center gap-6 text-center">
               <div>
-                <p className="text-3xl font-black text-blue-600">45,000+</p>
-                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Happy Homes Serviced</p>
+                <p className="text-3xl font-black text-blue-600">Domestic RO</p>
+                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Home Purifier Sales & Service</p>
               </div>
               <div className="hidden sm:block h-12 w-px bg-blue-100/60" />
               <div>
-                <p className="text-3xl font-black text-blue-600">2,500+</p>
-                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Commercial Plants Installed</p>
+                <p className="text-3xl font-black text-blue-600">Commercial RO</p>
+                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Plant Installation & AMC</p>
               </div>
               <div className="hidden sm:block h-12 w-px bg-blue-100/60" />
               <div>
-                <p className="text-3xl font-black text-blue-600">100%</p>
-                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Genuine Hyderabad Coverage</p>
+                <p className="text-3xl font-black text-blue-600">Hyderabad</p>
+                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1.5 font-sans">Local Service Coverage</p>
               </div>
             </div>
           </div>
@@ -2591,7 +2591,7 @@ export default function App() {
                 Customer Reviews
               </h2>
               <p className="text-slate-500 mt-2 text-sm leading-relaxed font-normal">
-                Don’t just take our word for it—read our latest 5-star Google reviews from homeowners, shop managers, and factory engineers who trust us.
+                Visit our <a href="https://maps.google.com/maps?cid=8528659791883364024" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-semibold underline">official Google Business Profile</a> to read current customer reviews.
               </p>
             </div>
 

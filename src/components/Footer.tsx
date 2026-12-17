@@ -451,7 +451,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenBlog, onOpenA
               </span>
             </div>
             <p className="text-[10px] text-slate-500 leading-normal">
-              Serving our neighbors in LB Nagar, Kothapet, Dilsukhnagar, Malakpet, Nagole, Uppal & Gachibowli with 24/7 prioritized service.
+              Serving our neighbors in LB Nagar, Kothapet, Dilsukhnagar, Malakpet, Nagole, Uppal &amp; Gachibowli by appointment, subject to technician availability.
             </p>
           </div>
 
