@@ -19,9 +19,9 @@ on:
         description: 'Check the public website as well (read-only)'
         type: boolean
         default: false
-  # Daily 05:05 IST schedule deliberately disabled pending owner approval.
-  # schedule:
-  #   - cron: '35 23 * * *'
+  # Daily 05:05 IST (23:35 UTC the preceding day); active only on default branch.
+  schedule:
+    - cron: '35 23 * * *'
 permissions:
   contents: read
 concurrency:

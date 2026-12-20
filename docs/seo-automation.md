@@ -10,10 +10,10 @@ This workflow is read-only and does not deploy, publish, modify website content,
 - Once merged with separate owner approval, manual dispatch can optionally check the live site with bounded HTTPS GET requests (first 100 sitemap URLs, maximum 6-second socket timeout, same-site redirects only). This does not prove Google indexing, validates only JSON syntax (not rich-result eligibility) and does not guarantee crawlability or search ranking. Transient/network errors are recorded as unverified warnings. The job may be limited by its overall timeout.
 - Exact source baseline inspected 20 Dec 2026: 73 distinct sitemap URLs, no missing or extra configured routes, zero duplicate metadata/H1 and zero invalid canonical entries in existing metadata audit; one description length warning. The local static generator and new audit produced 73 pages with zero errors/warnings using checked-in template, not a full Vite build. Confirm the GitHub runner build separately.
 
-## Daily scheduling (not activated)
+## Daily scheduling (staged; not active until merged)
 
-The proposed schedule is 05:05 IST (23:35 UTC previous day). The cron is deliberately commented out. Enable it only after owner approval, after reviewing existing deployment settings and successful CI. GitHub Actions scheduling can run late or be inactivity-disabled; consume run timestamps rather than assuming daily success.
+The proposed schedule is 05:05 IST (23:35 UTC previous day). The cron is configured on the review branch but not active until merged into main. Cloudflare Workers Builds is configured to deploy main for every changed path, using npx wrangler deploy. Do not merge until the owner explicitly approves that automatic production redeployment, or separately approves a safe deployment-path exclusion. GitHub Actions scheduling can run late or be inactivity-disabled; consume run timestamps rather than assuming daily success.
 
 The existing ChatGPT **2. Rainbow Website SEO** task at 06:15 IST should inspect the latest completed scheduled run, verify the SHA, run time, conclusion and logs, report stale/missing runs, and use read-only fallback checks. Keep Search Console, weekly Lighthouse performance checking, article preparation and Maps/competitor work with the existing task; Lighthouse and GSC are not implemented in this workflow. Preserve the 07:00 IST reporting goal. No duplicate ChatGPT task or automatic deployment.
 
-Owner approval is required before merging, activating the cron, deploying, or incurring any charges.
+Owner approval of the audit schedule was received; separate explicit approval is required for merging because the production deploy trigger will run. Do not incur any charges.
