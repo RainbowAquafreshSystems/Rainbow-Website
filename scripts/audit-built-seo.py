@@ -22,6 +22,7 @@ class Page(HTMLParser):
         self.title, self.description, self.canonical = [], [], []
         self.robots, self.links, self.schemas = [], [], []
         self.h1 = 0
+        self.h1_text = []
         self.capture = None
         self.buffer = []
         self.feed(html)
@@ -33,6 +34,7 @@ class Page(HTMLParser):
             self.capture, self.buffer = "title", []
         elif tag == "h1":
             self.h1 += 1
+            self.capture, self.buffer = "h1", []
         elif tag == "meta" and a.get("name", "").lower() == "description":
             self.description.append(a.get("content") or "")
         elif tag == "meta" and a.get("name", "").lower() in ("robots", "googlebot"):
@@ -51,7 +53,7 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == self.capture:
             value = "".join(self.buffer).strip()
-            (self.title if tag == "title" else self.schemas).append(value)
+            (self.title if tag == "title" else self.h1_text if tag == "h1" else self.schemas).append(value)
             self.capture = None
 
 
@@ -97,6 +99,11 @@ class Audit:
             self.add("error", area, url, "Indexable sitemap page contains noindex")
         if p.h1 != 1:
             self.add("warning", area, url, f"Expected one H1; found {p.h1}")
+        if len(p.description) == 1 and len(p.description[0]) > 155:
+            self.add("warning", area, url, f"Meta description exceeds 155 characters ({len(p.description[0])}); review snippet")
+        for heading in p.h1_text:
+            if len(" ".join(heading.split())) > 70:
+                self.add("warning", area, url, "H1 exceeds 70 characters; review clarity")
         for block in p.schemas:
             try:
                 json.loads(block)
@@ -172,6 +179,7 @@ class Audit:
         targets = [SITEMAP, ORIGIN + "/robots.txt"] + urls[:100]
         if len(urls) > 100:
             self.add("warning", "live", SITEMAP, "Live URL cap: first 100 sitemap URLs only")
+        missing_headers = defaultdict(list)
         for url in targets:
             try:
                 req = Request(url, headers={"User-Agent": "Rainbow-SEO-Audit/1.0"})
@@ -200,11 +208,16 @@ class Audit:
                             if re.search(r"\b(noindex|none)\b", response.headers.get("X-Robots-Tag", ""), re.I):
                                 self.add("error", "live", url, "X-Robots-Tag prevents indexing")
                             self.inspect(body, url, "live")
+                            for header in absent_security_headers(response.headers):
+                                missing_headers[header].append(url)
             except HTTPError as e:
                 level = "error" if e.code in (404, 410) else "warning"
                 self.add(level, "live", url, f"HTTP {e.code}; verify transient errors independently")
             except (URLError, TimeoutError, OSError) as e:
                 self.add("warning", "live", url, f"Fetch unverified: {type(e).__name__}")
+
+        for header, affected in sorted(missing_headers.items()):
+            self.add("warning", "live-security", ORIGIN, f"{header} missing on {len(affected)} verified HTML URLs: " + ", ".join(affected))
 
     def report(self):
         errors = sum(f["level"] == "error" for f in self.findings)
@@ -217,6 +230,12 @@ class Audit:
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
                 out.write("## SEO audit\n\n" + lines[0] + "\n\nReview job logs for individual findings. Warnings require verification.\n")
         return int(errors > 0)
+
+
+def absent_security_headers(headers):
+    """Report the absence of expected headers, not the quality of their policies."""
+    return [name for name in ("X-Content-Type-Options", "Strict-Transport-Security", "X-Frame-Options",
+                                "Referrer-Policy", "Content-Security-Policy") if not headers.get(name, "").strip()]
 
 
 def main():

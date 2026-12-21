@@ -42,6 +42,24 @@ class AuditTest(unittest.TestCase):
         self.page()
         self.assertEqual(self.result().findings, [])
 
+    def test_long_metadata_and_heading(self):
+        self.page(h1="<h1>" + "a" * 71 + "</h1>")
+        f = self.dist / "index.html"
+        f.write_text(f.read_text().replace('content="RO services"', 'content="' + "a" * 156 + '"'))
+        a = self.result()
+        self.assertEqual([f["level"] for f in a.findings], ["warning", "warning"])
+        self.assertTrue(any("155 characters" in f["detail"] for f in a.findings))
+
+    def test_missing_security_headers(self):
+        from email.message import Message
+        headers = Message()
+        headers["x-content-type-options"] = "nosniff"
+        self.assertEqual(len(audit.absent_security_headers(headers)), 4)
+        self.assertNotIn("X-Content-Type-Options", audit.absent_security_headers(headers))
+        for name in audit.absent_security_headers(headers):
+            headers[name] = "test"
+        self.assertEqual(audit.absent_security_headers(headers), [])
+
     def test_wrong_canonical(self):
         self.page("https://rainbowafs.com/")
         self.assertTrue(any(f["level"] == "error" and "Canonical" in f["detail"] for f in self.result().findings))

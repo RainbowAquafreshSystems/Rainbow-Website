@@ -232,7 +232,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-service-hyderabad": {
     title: "RO Service Hyderabad | RO Purifier Repair & Maintenance",
-    description: "Top-rated RO water purifier service in Hyderabad. Doorstep service subject to availability. All brands Kent, Aquaguard, Pureit, Livpure. Call +91 8341256965.",
+    description: "RO purifier service in Hyderabad for Kent, Aquaguard, Pureit and Livpure. Doorstep visits subject to availability. Call +91 8341256965.",
     keywords: "RO Service Hyderabad, Water Purifier Repair Hyderabad, RO Maintenance Hyderabad, RO Technician Hyderabad, Kent Service Hyderabad, Aquaguard Service Hyderabad",
     canonical: "https://www.rainbowafs.com/ro-service-hyderabad",
     h1: "RO Water Purifier Service & Repair in Hyderabad",
@@ -583,7 +583,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/about": {
     title: "About Rainbow Aquafresh Systems | Hyderabad RO Experts",
-    description: "Learn about Rainbow Aquafresh Systems, Hyderabad's trusted water purification sales, repair & commercial RO specialists with 25 years of experience in Hyderabad. Call +91 8341256965.",
+    description: "Rainbow Aquafresh Systems: 25 years in Hyderabad. RO purifier sales, repairs, AMC and commercial water treatment. Call +91 8341256965.",
     keywords: "About Rainbow Aquafresh Systems, RO water purifier company Hyderabad, RO experts Hyderabad, commercial RO plant manufacturers Hyderabad, water purifier service Hyderabad",
     canonical: "https://www.rainbowafs.com/about",
     h1: "About Rainbow Aquafresh Systems",
@@ -973,7 +973,7 @@ export const ROUTE_SEO_CONFIG: Record<string, RouteSEO> = {
   },
   "/ro-water-purifier-service-kothapet-hyderabad": {
     title: "RO Water Purifier Service Kothapet Hyderabad | Rainbow",
-    description: "Doorstep RO service in Kothapet, Chaitanyapuri, LB Nagar & Malakpet. Availability-based booking, experienced technicians, genuine spares. Call +91 8341256965.",
+    description: "RO service in Kothapet, Chaitanyapuri, LB Nagar and Malakpet. Book a doorstep visit subject to availability. Call +91 8341256965.",
     keywords: "RO Service Kothapet, Water Purifier Repair Kothapet, RO Filter Replacement Kothapet, Kent Service Kothapet",
     canonical: "https://www.rainbowafs.com/ro-water-purifier-service-kothapet-hyderabad",
     h1: "RO Water Purifier Service & Repair in Kothapet, Hyderabad",
@@ -1746,7 +1746,7 @@ Object.entries(HYDERABAD_LOCATIONS_DATA).forEach(([key, loc]) => {
   const routePath = `/${loc.slug}`;
   ROUTE_SEO_CONFIG[routePath] = {
     title: `RO Service & Repair in ${loc.name}, Hyderabad | Rainbow`,
-    description: `Doorstep RO service & repair in ${loc.name}, Hyderabad. Doorstep service subject to availability, genuine filter replacement & AMC. Call +91 8341256965.`,
+    description: `RO service and repair in ${loc.name}, Hyderabad. Filter replacement and AMC. Doorstep visits subject to availability. Call +91 8341256965.`,
     keywords: `RO Service ${loc.name}, Water Purifier Repair ${loc.name}, RO Filter Replacement ${loc.name}, Kent Service ${loc.name}, Aquaguard Service ${loc.name}, RO Repair Hyderabad`,
     canonical: `https://www.rainbowafs.com/${loc.slug}`,
     h1: `RO Water Purifier Service & Repair in ${loc.name}, Hyderabad`,

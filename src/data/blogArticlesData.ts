@@ -17,7 +17,7 @@ export interface BlogArticleData {
 export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
   "commercial-ro-plant-buying-guide-hyderabad": {
     "slug": "commercial-ro-plant-buying-guide-hyderabad",
-    "title": "How to Choose the Right Commercial RO Plant for Apartments, Offices and Hospitals in Hyderabad",
+    "title": "Choosing a Commercial RO Plant in Hyderabad",
     "category": "Commercial RO Plants",
     "readTime": "5 min read",
     "publishDate": "December 2026",
@@ -185,7 +185,7 @@ export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
   },
   "how-often-should-ro-filters-be-changed": {
     slug: "how-often-should-ro-filters-be-changed",
-    title: "How Often Should RO Filters Be Changed? Recommended Replacement Schedule",
+    title: "How Often Should You Change RO Filters?",
     category: "Maintenance Guide",
     readTime: "5 min read",
     publishDate: "August 2026",
@@ -538,7 +538,7 @@ export const BLOG_ARTICLES_DATA: Record<string, BlogArticleData> = {
     slug: "commercial-ro-plant-amc-checklist-hyderabad",
     seoTitle: "Commercial RO Plant AMC Checklist for Hyderabad Facilities",
     seoDescription: "A practical commercial RO maintenance checklist for Hyderabad apartments, offices and institutions: service scope, records, water tests and AMC terms.",
-    title: "Commercial RO Plant Maintenance Checklist for Hyderabad Apartments and Facilities",
+    title: "Commercial RO Maintenance Checklist for Hyderabad Facilities",
     category: "Commercial RO Maintenance",
     readTime: "6 min read",
     publishDate: "December 2026",
